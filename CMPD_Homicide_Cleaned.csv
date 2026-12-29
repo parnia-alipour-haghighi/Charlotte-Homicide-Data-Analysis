@@ -1,0 +1,1062 @@
+Age,Gender,Race and Ethnicity,Case Clearance Status,Intimate Partner Violence,Weapon Category,Incident Location,Public Latitude,Public Longitude,CMPD Patrol Division,Case Clearance Date,Circumstances,Calendar Year,Calendar Month,Date Reported
+29.0,Female,Black,Open,,Vehicle,800 BROOKSHIRE BV,,,Metro,,Other/Unknown,2026,10,2026-10-18 00:00:00+00:00
+29.0,Female,Black,Open,,Vehicle,800 BROOKSHIRE BV,,,Metro,,Other/Unknown,2026,10,2026-10-18 00:00:00+00:00
+26.0,Female,White,Open,,Handgun,6900 STATESVILLE RD,35.315181,-80.840165,North,,Other/Unknown,2026,10,2026-10-07 00:00:00+00:00
+45.0,Male,Black,Open,,Handgun,300 W 30TH ST,35.250839,-80.818523,Metro,2026-10-06 00:00:00+00:00,Other/Unknown,2026,10,2026-10-06 00:00:00+00:00
+31.0,Male,Black,Open,,Handgun,200 W WOODLAWN RD,35.179949,-80.88663,Westover,,Argument,2026,10,2026-10-04 00:00:00+00:00
+36.0,Male,Black,Open,,Handgun,4100 GLENWOOD DR,35.254907,-80.889513,Metro,2026-10-01 00:00:00+00:00,Argument,2026,10,2026-10-01 00:00:00+00:00
+38.0,Male,Black,Open,,Knife,4900 ROUND POND RD,35.278487,-80.732947,University City,2026-09-26 00:00:00+00:00,Argument,2026,9,2026-09-26 00:00:00+00:00
+25.0,Male,Black,Open,,Firearm,5700 LEAKE ST,35.207584,-80.917419,Westover,,Other/Unknown,2026,9,2026-09-23 00:00:00+00:00
+26.0,Male,Black,Open,,Firearm,5700 LEAKE ST,35.207584,-80.917419,Westover,,Other/Unknown,2026,9,2026-09-23 00:00:00+00:00
+4.0,Male,Black,Open,,Firearm,900 GRASSY PATCH LN,35.291312,-80.883122,North,,Other/Unknown,2026,9,2026-09-20 00:00:00+00:00
+,,,Open,,,1300 LASALLE ST,35.260916,-80.842714,Metro,,,2026,9,2026-09-18 00:00:00+00:00
+34.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Handgun,300 E 5TH ST,35.227041,-80.840856,Central,2026-09-13 00:00:00+00:00,Other/Unknown,2026,9,2026-09-13 00:00:00+00:00
+22.0,Male,Black,Open,,Handgun,9600 N TRYON ST,35.315198,-80.740491,University City,2026-09-17 00:00:00+00:00,Argument,2026,9,2026-09-13 00:00:00+00:00
+17.0,Male,Black,Open,,Handgun,9300 KITTANSETT DR,35.315791,-80.741479,University City,2026-09-13 00:00:00+00:00,Argument,2026,9,2026-09-13 00:00:00+00:00
+0.0,Male,Black,Open,,Physical,100 KINGS BRANCH WY,35.148132,-80.891642,Steele Creek,2026-09-17 00:00:00+00:00,Other/Unknown,2026,9,2026-09-10 00:00:00+00:00
+23.0,Male,Hispanic,Open,,Handgun,3400 MARVIN RD,35.197039,-80.800365,Providence,,Other/Unknown,2026,9,2026-09-07 00:00:00+00:00
+33.0,Male,Hispanic,Open,,Handgun,700 W TRADE ST,35.231244,-80.847784,Central,2026-09-07 00:00:00+00:00,Argument,2026,9,2026-09-06 00:00:00+00:00
+57.0,Male,White,Open,,Handgun,1600 MONTFORD DR,35.17062,-80.849729,Westover,,Other/Unknown,2026,8,2026-08-22 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,2100 YAGER CREEK DR,35.142523,-80.927117,Steele Creek,2026-08-28 00:00:00+00:00,Other/Unknown,2026,8,2026-08-20 00:00:00+00:00
+33.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Firearm,3000 MILTON RD,35.237039,-80.739383,Hickory Grove,2026-08-31 00:00:00+00:00,Other/Unknown,2026,8,2026-08-20 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest by Another Agency,Intimate Partner,Knife,9100 MONROE RD,35.147127,-80.744685,Independence,2026-08-19 00:00:00+00:00,Domestic,2026,8,2026-08-18 00:00:00+00:00
+34.0,Female,Black,Open,,Firearm,8800 AIR PARK WEST DR,35.244121,-80.984056,Freedom,,Other/Unknown,2026,8,2026-08-08 00:00:00+00:00
+37.0,Male,Black,Open,,Handgun,600 E TRADE ST,35.222915,-80.83802,Central,2026-08-02 00:00:00+00:00,Robbery,2026,8,2026-08-02 00:00:00+00:00
+32.0,Male,Black,Cleared by Arrest,,Firearm,3600 BARDOT DR,35.286523,-80.872081,North,2026-08-09 00:00:00+00:00,Other/Unknown,2026,8,2026-08-02 00:00:00+00:00
+,Male,Hispanic,Open,,Rifle,2300 DUNLAVIN WY,35.224702,-80.779509,Eastway,2026-07-30 00:00:00+00:00,Argument,2026,7,2026-07-29 00:00:00+00:00
+23.0,Male,Black,Open,,Handgun,7500 KINGS RIDGE DR,35.140406,-80.877565,Steele Creek,,Other/Unknown,2026,7,2026-07-25 00:00:00+00:00
+33.0,Male,Black,Open,,Handgun,1400 EASTCREST DR,35.212953,-80.794612,Eastway,2026-07-15 00:00:00+00:00,Other/Unknown,2026,7,2026-07-14 00:00:00+00:00
+14.0,Male,Black,Cleared by Arrest,,Firearm,1000 LEWISTON AV,35.261429,-80.900148,Freedom,2026-07-15 00:00:00+00:00,Other/Unknown,2026,7,2026-07-14 00:00:00+00:00
+29.0,Female,Black,Open,Intimate Partner,Unknown,1000 BLYTHE BV,35.204113,-80.837559,Providence,2026-08-16 00:00:00+00:00,Domestic,2026,7,2026-07-13 00:00:00+00:00
+15.0,Female,Black,Cleared by Arrest by Another Agency,,Firearm,2600 E INDEPENDENCE BV,35.206127,-80.795135,Providence,2026-07-23 00:00:00+00:00,Argument,2026,7,2026-07-10 00:00:00+00:00
+20.0,Male,Black,Open,,Firearm,2700 N TRYON ST,35.24881,-80.815814,Metro,2026-07-24 00:00:00+00:00,Robbery,2026,7,2026-07-10 00:00:00+00:00
+20.0,Male,Black,Open,,Firearm,8200 UNIVERSITY CITY BV,35.293641,-80.748001,University City,2026-07-16 00:00:00+00:00,Other/Unknown,2026,7,2026-07-07 00:00:00+00:00
+27.0,Female,Black,Open,,Handgun,900 WABASH AV,35.264761,-80.89837,Freedom,2026-07-02 00:00:00+00:00,Argument,2026,6,2026-06-28 00:00:00+00:00
+23.0,Female,Black,Cleared by Arrest by Another Agency,Intimate Partner,Knife,1100 SCALEYBARK RD,35.175325,-80.860319,Westover,2026-06-22 00:00:00+00:00,Domestic,2026,6,2026-06-19 00:00:00+00:00
+51.0,Female,Black,Open,,Unknown,6800 CIERA NICHOLE CT,35.292807,-80.927153,Freedom,2026-06-21 00:00:00+00:00,Domestic,2026,6,2026-06-18 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,5800 HICKORY GROVE RD,35.222825,-80.731049,Hickory Grove,2026-07-30 00:00:00+00:00,Other/Unknown,2026,6,2026-06-14 00:00:00+00:00
+37.0,Female,Black,Open,Intimate Partner,Unknown,4800 ABERCROMBY ST,35.307534,-80.689387,University City,2026-07-31 00:00:00+00:00,Domestic,2026,6,2026-06-12 00:00:00+00:00
+27.0,Male,Asian,Open,,Knife,1000 W TRADE ST,35.235471,-80.853721,Central,2026-06-18 00:00:00+00:00,Other/Unknown,2026,6,2026-06-10 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,3900 BRISTOL DR,35.231404,-80.900788,Freedom,2026-06-04 00:00:00+00:00,Robbery,2026,6,2026-06-03 00:00:00+00:00
+44.0,Male,Black,Open,,Handgun,900 N PINE ST,35.234477,-80.839433,Central,,Other/Unknown,2026,5,2026-05-22 00:00:00+00:00
+38.0,Female,Black,Cleared by Arrest by Another Agency,,Handgun,3100 N DAVIDSON ST,35.246474,-80.806664,Eastway,2026-05-21 00:00:00+00:00,Argument,2026,5,2026-05-21 00:00:00+00:00
+16.0,Male,Black,Open,,Rifle,6700 N TRYON ST,35.278252,-80.766135,North Tryon,2026-05-21 00:00:00+00:00,Other/Unknown,2026,5,2026-05-19 00:00:00+00:00
+50.0,Male,Black,Open,,Handgun,8100 PAW CLUB DR,35.258996,-80.959141,Freedom,2026-05-17 00:00:00+00:00,Domestic,2026,5,2026-05-17 00:00:00+00:00
+37.0,Male,Black,Open,,Firearm,1200 WELDON AV,35.248125,-80.784691,North Tryon,,Other/Unknown,2026,5,2026-05-15 00:00:00+00:00
+,Male,Black,Open,,Firearm,4900 ROZZELLES FERRY RD,35.270929,-80.888595,Freedom,,Other/Unknown,2026,5,2026-05-10 00:00:00+00:00
+34.0,Male,Black,Open,,Firearm,4900 ROZZELLES FERRY RD,35.270929,-80.888595,Freedom,,Other/Unknown,2026,5,2026-05-10 00:00:00+00:00
+0.0,Male,Hispanic,Open,,Physical,3700 N SHARON AMITY RD,35.209868,-80.757146,Hickory Grove,2026-05-13 00:00:00+00:00,Domestic,2026,5,2026-05-03 00:00:00+00:00
+19.0,Female,White,Open,Intimate Partner,Unknown,6600 YATESWOOD DR,35.200455,-80.733738,Hickory Grove,2026-05-05 00:00:00+00:00,Domestic,2026,5,2026-05-01 00:00:00+00:00
+38.0,Male,Black,Open,,Handgun,100 E MCCULLOUGH DR,35.300454,-80.753286,University City,2026-07-22 00:00:00+00:00,Other/Unknown,2026,4,2026-04-09 00:00:00+00:00
+58.0,Female,Black,Cleared by Arrest by Another Agency,Intimate Partner,Firearm,5700 CARDINGTON CT,35.313995,-80.879949,North,2026-04-06 00:00:00+00:00,Domestic,2026,4,2026-04-06 00:00:00+00:00
+76.0,Male,Black,Open,,Unknown,6900 THE PLAZA,35.255099,-80.74131,North Tryon,,Other/Unknown,2026,4,2026-04-01 00:00:00+00:00
+35.0,Female,Black,Open,,Firearm,3100 HIGH GLEN DR,35.330545,-80.786402,University City,,Other/Unknown,2026,3,2026-03-27 00:00:00+00:00
+85.0,Male,White,Open,,Knife,1200 MAPLE SHADE LN,35.139022,-80.743431,Independence,2026-03-25 00:00:00+00:00,Domestic,2026,3,2026-03-24 00:00:00+00:00
+20.0,Male,Black,Open,,Rifle,5900 HUCKS RD,35.353263,-80.8198,North,2026-05-16 00:00:00+00:00,Other/Unknown,2026,3,2026-03-22 00:00:00+00:00
+31.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Handgun,5800 ALBEMARLE RD,35.203408,-80.746262,Hickory Grove,2026-03-26 00:00:00+00:00,Argument,2026,3,2026-03-22 00:00:00+00:00
+24.0,Male,Black,Open,,Handgun,700 BELMEADE DR,35.298268,-80.992338,Freedom,2026-03-20 00:00:00+00:00,Other/Unknown,2026,3,2026-03-17 00:00:00+00:00
+23.0,Female,White,Open,,Vehicle/Vessel,1400 THE PLAZA,35.221598,-80.810546,Eastway,2026-03-23 00:00:00+00:00,Other/Unknown,2026,3,2026-03-12 00:00:00+00:00
+26.0,Female,Hispanic,Open,Intimate Partner,Firearm,4300 CENTRAL AV,35.21443,-80.772902,Eastway,2026-03-11 00:00:00+00:00,Domestic,2026,3,2026-03-10 00:00:00+00:00
+26.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Handgun,2100 ALMA CT,35.266384,-80.837353,Metro,2026-03-08 00:00:00+00:00,Argument,2026,3,2026-03-06 00:00:00+00:00
+38.0,Male,Black,Open,,Handgun,7400 THE PLAZA,35.258278,-80.736219,Hickory Grove,2026-02-19 00:00:00+00:00,Argument,2026,2,2026-02-19 00:00:00+00:00
+33.0,Female,Black,Open,Intimate Partner,Firearm,700 LAWTON RD,35.274892,-80.881887,Freedom,2026-02-16 00:00:00+00:00,Domestic,2026,2,2026-02-15 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,100 ATANDO AV,35.251883,-80.810268,North Tryon,2026-08-25 00:00:00+00:00,Other/Unknown,2026,2,2026-02-09 00:00:00+00:00
+45.0,Male,Black,Open,,Handgun,3500 DAVID COX RD,35.334067,-80.790188,University City,2026-02-19 00:00:00+00:00,Robbery,2026,2,2026-02-09 00:00:00+00:00
+22.0,Female,Black,Open,,Handgun,3000 TIMBER HOLLOW DR,35.21443,-80.772902,Eastway,2026-02-08 00:00:00+00:00,Drugs,2026,2,2026-02-08 00:00:00+00:00
+50.0,Female,White,Open,,Handgun,9700 CALLABRIDGE CT,35.327594,-80.943262,North,2026-02-06 00:00:00+00:00,Other/Unknown,2026,2,2026-02-06 00:00:00+00:00
+37.0,Female,Hispanic,Open,,Physical,7400 HARRISBURG RD,35.214323,-80.68727,Hickory Grove,2026-02-27 00:00:00+00:00,Drugs,2026,2,2026-02-04 00:00:00+00:00
+26.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Firearm,2400 ELMIN ST,35.21219,-80.900694,Westover,2026-01-27 00:00:00+00:00,Other/Unknown,2026,1,2026-01-25 00:00:00+00:00
+23.0,Female,Black,Open,Intimate Partner,Handgun,14000 WHISTLING TEAL DR,35.348431,-80.728534,University City,2026-01-25 00:00:00+00:00,Domestic,2026,1,2026-01-24 00:00:00+00:00
+34.0,Male,Hispanic,Open,,Handgun,4300 CENTRAL AV,35.21443,-80.772902,Eastway,2026-03-31 00:00:00+00:00,Other/Unknown,2026,1,2026-01-24 00:00:00+00:00
+23.0,Male,Black,Open,,Handgun,300 ALPHA MILL LN,35.232004,-80.830116,Central,2026-01-23 00:00:00+00:00,Other/Unknown,2026,1,2026-01-14 00:00:00+00:00
+20.0,Male,Black,Open,,Handgun,700 REMOUNT RD,35.21071,-80.874742,Westover,,Other/Unknown,2026,1,2026-01-11 00:00:00+00:00
+24.0,Male,Black,Open,,Handgun,3000 CAROL AV,35.242393,-80.874061,Metro,2026-01-27 00:00:00+00:00,Drugs,2026,1,2026-01-05 00:00:00+00:00
+18.0,Male,Hispanic,Open,,Vehicle/Vessel,3200 SHAMROCK DR,35.235905,-80.773762,Eastway,2026-03-06 00:00:00+00:00,Other/Unknown,2026,1,2026-01-04 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest by Another Agency,,Knife,2400 BOOKER AV,35.253254,-80.859108,Metro,2025-12-29 00:00:00+00:00,Argument,2025,12,2025-12-23 00:00:00+00:00
+16.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Knife,1500 KIRK FARM LN,35.289581,-80.734115,University City,2025-12-23 00:00:00+00:00,Argument,2025,12,2025-12-23 00:00:00+00:00
+18.0,Male,Hispanic,Open,,Handgun,800 FARMHURST DR,35.146618,-80.893357,Steele Creek,2026-01-08 00:00:00+00:00,Argument,2025,12,2025-12-20 00:00:00+00:00
+16.0,Male,Hispanic,Open,,Handgun,800 FARMHURST DR,35.146618,-80.893357,Steele Creek,2026-01-08 00:00:00+00:00,Argument,2025,12,2025-12-20 00:00:00+00:00
+6.0,Female,Black,Cleared by Arrest by Another Agency,,Other Weapon,7600 GWYNNE HILL RD,35.218351,-80.682548,Hickory Grove,2026-02-04 00:00:00+00:00,Domestic,2025,12,2025-12-16 00:00:00+00:00
+44.0,Male,Black,Open,,Firearm,2300 N SHARON AMITY RD,35.191853,-80.770205,Providence,2025-12-18 00:00:00+00:00,Other/Unknown,2025,12,2025-12-15 00:00:00+00:00
+31.0,Female,Black,Open,Intimate Partner,,2300 SANDERS AV,35.252156,-80.857739,Metro,2025-12-12 00:00:00+00:00,Domestic,2025,12,2025-12-11 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest by Another Agency,,Knife,5100 REAGAN DR,35.27568,-80.805432,North Tryon,2025-12-19 00:00:00+00:00,Argument,2025,12,2025-12-10 00:00:00+00:00
+28.0,Male,Black,Open,,Firearm,4800 TUCKASEEGEE RD,35.247994,-80.906739,Freedom,,Other/Unknown,2025,12,2025-12-04 00:00:00+00:00
+26.0,Male,Black,Exceptionally Cleared,,Handgun,100 ATANDO AV,35.251883,-80.810268,North Tryon,2025-11-30 00:00:00+00:00,Argument,2025,11,2025-11-30 00:00:00+00:00
+34.0,Male,Asian,Open,,Handgun,1600 THRIFTWOOD DR,35.256593,-80.902726,Freedom,,Drugs,2025,11,2025-11-25 00:00:00+00:00
+39.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,200 W WOODLAWN RD,35.179949,-80.88663,Westover,2025-12-22 00:00:00+00:00,Other/Unknown,2025,11,2025-11-22 00:00:00+00:00
+31.0,Male,Black,Open,,Handgun,400 N ALEXANDER ST,35.224762,-80.833306,Central,2026-04-29 00:00:00+00:00,Other/Unknown,2025,11,2025-11-14 00:00:00+00:00
+68.0,Female,White,Open,,Knife,1100 CENTRAL AV,35.221501,-80.819546,Eastway,2025-11-07 00:00:00+00:00,Other/Unknown,2025,11,2025-11-06 00:00:00+00:00
+19.0,Female,Hispanic,Cleared by Arrest,,,1200 REMOUNT RD,35.211953,-80.875219,Westover,2026-08-19 00:00:00+00:00,Other/Unknown,2025,11,2025-11-04 00:00:00+00:00
+0.0,Male,Hispanic,Open,,Physical,800 FARMHURST DR,35.146618,-80.893357,Steele Creek,2025-11-06 00:00:00+00:00,Domestic,2025,11,2025-11-02 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,4200 OAKWOOD RD,35.293657,-80.825647,North,2025-11-06 00:00:00+00:00,Other/Unknown,2025,11,2025-11-02 00:00:00+00:00
+,Male,Black,Cleared by Arrest by Another Agency,,Handgun,4200 OAKWOOD RD,35.293657,-80.825647,North,2025-11-06 00:00:00+00:00,Other/Unknown,2025,11,2025-11-02 00:00:00+00:00
+17.0,Female,Black,Open,,Handgun,6100 OLD PLANK RD,35.287241,-80.899937,North,,Other/Unknown,2025,11,2025-11-01 00:00:00+00:00
+23.0,Male,White,Open,,Firearm,6100 SOUTH BV,35.152699,-80.876319,Westover,,Argument,2025,10,2025-10-27 00:00:00+00:00
+54.0,Male,White,Cleared by Arrest by Another Agency,,Blunt Trauma,3000 CENTRAL AV,35.217966,-80.794421,Eastway,2025-10-31 00:00:00+00:00,Argument,2025,10,2025-10-25 00:00:00+00:00
+34.0,Male,Black,Exceptionally Cleared,,Handgun,300 N HOSKINS RD,35.267441,-80.879131,Freedom,2025-10-31 00:00:00+00:00,Other/Unknown,2025,10,2025-10-23 00:00:00+00:00
+38.0,Male,Black,Exceptionally Cleared,,Handgun,300 N HOSKINS RD,35.267441,-80.879131,Freedom,2025-10-31 00:00:00+00:00,Other/Unknown,2025,10,2025-10-23 00:00:00+00:00
+41.0,Male,Black,Open,,Firearm,4600 WILKINSON BV,35.228201,-80.914478,Freedom,2025-10-19 00:00:00+00:00,Argument,2025,10,2025-10-19 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,100 PARK FAIRFAX DR,35.264101,-80.91808,Freedom,2026-01-20 00:00:00+00:00,Other/Unknown,2025,10,2025-10-18 00:00:00+00:00
+68.0,Male,White,Open,,Handgun,5600 N GRAHAM ST,35.288192,-80.799737,North Tryon,2025-10-18 00:00:00+00:00,Argument,2025,10,2025-10-18 00:00:00+00:00
+50.0,Male,Hispanic,Open,,Blunt Trauma,1300 WEMBLEY DR,35.212795,-80.79266,Eastway,2025-12-02 00:00:00+00:00,Other/Unknown,2025,10,2025-10-18 00:00:00+00:00
+37.0,Male,Black,Open,,Handgun,100 N CRIGLER ST,35.262909,-80.881811,Freedom,2025-11-06 00:00:00+00:00,Other/Unknown,2025,10,2025-10-14 00:00:00+00:00
+45.0,Female,Black,Open,,Handgun,4400 BARCLAY DOWNS DR,35.153751,-80.836076,Providence,,Other/Unknown,2025,10,2025-10-13 00:00:00+00:00
+19.0,Male,Black,Exceptionally Cleared,,Handgun,5000 BEATTIES FORD RD,35.302332,-80.856287,North,2025-10-28 00:00:00+00:00,Other/Unknown,2025,10,2025-10-12 00:00:00+00:00
+53.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,4800 WALLINGFORD ST,35.180969,-80.883591,Westover,2025-10-21 00:00:00+00:00,Robbery,2025,10,2025-10-10 00:00:00+00:00
+51.0,Male,Hispanic,Open,,Handgun,1300 WINDING BRANCH CT,35.285443,-80.869422,North,2025-11-25 00:00:00+00:00,Other/Unknown,2025,10,2025-10-08 00:00:00+00:00
+32.0,Male,Hispanic,Open,,Cutting Instrument & Handgun,6300 BARRINGTON DR,35.248503,-80.745772,North Tryon,2025-10-14 00:00:00+00:00,Other/Unknown,2025,10,2025-10-06 00:00:00+00:00
+54.0,Male,White,Cleared by Arrest by Another Agency,,Handgun,4400 EDDLEMAN RD,35.251797,-80.897173,Freedom,2025-10-03 00:00:00+00:00,Argument,2025,10,2025-10-02 00:00:00+00:00
+54.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Handgun,4400 EDDLEMAN RD,35.251797,-80.897173,Freedom,2025-10-03 00:00:00+00:00,Argument,2025,10,2025-10-02 00:00:00+00:00
+16.0,Male,Hispanic,Open,,Handgun,900 METROPOLITAN AV,35.214375,-80.834814,Central,2025-10-02 00:00:00+00:00,Other/Unknown,2025,10,2025-10-01 00:00:00+00:00
+31.0,Male,Black,Open,,Firearm,8800 HOLLOW CREEK CR,35.371915,-80.735237,University City,,Other/Unknown,2025,9,2025-09-27 00:00:00+00:00
+,Female,Black,Cleared by Arrest by Another Agency,,Handgun,1600 DEBOER AV,35.140933,-80.915293,Steele Creek,2025-09-26 00:00:00+00:00,Argument,2025,9,2025-09-26 00:00:00+00:00
+16.0,Male,Hispanic,Open,,Handgun,400 EAST TODD LN,35.278199,-80.903456,Freedom,2025-09-26 00:00:00+00:00,Other/Unknown,2025,9,2025-09-21 00:00:00+00:00
+26.0,Male,Black,Open,,Handgun,200 N CALDWELL ST,35.224565,-80.837927,Central,,Other/Unknown,2025,9,2025-09-21 00:00:00+00:00
+20.0,Male,Black,Open,,Handgun,100 BREVARD CT,35.225652,-80.846481,Central,2025-09-18 00:00:00+00:00,Argument,2025,9,2025-09-18 00:00:00+00:00
+4.0,Male,Black,Cleared by Arrest,,Handgun,2200 CIGAR CT,35.121639,-80.963441,Steele Creek,2025-10-28 00:00:00+00:00,Other/Unknown,2025,9,2025-09-17 00:00:00+00:00
+35.0,Male,Black,Open,,Handgun,5600 ALBEMARLE RD,35.20343,-80.755567,Independence,2025-09-16 00:00:00+00:00,Other/Unknown,2025,9,2025-09-16 00:00:00+00:00
+18.0,Male,Hispanic,Open,,Handgun,200 ATANDO AV,35.251883,-80.810268,North Tryon,,Other/Unknown,2025,9,2025-09-07 00:00:00+00:00
+29.0,Male,Black,Open,,Handgun,4100 HYDE PARK DR,35.315081,-80.864309,North,2025-10-15 00:00:00+00:00,Other/Unknown,2025,9,2025-09-02 00:00:00+00:00
+48.0,Male,Black,Open,,Handgun,200 HOSKINS MILL LN,35.264145,-80.884979,Freedom,2025-08-30 00:00:00+00:00,Drugs,2025,8,2025-08-28 00:00:00+00:00
+,,,Open,,,1800 CAMDEN RD,35.212574,-80.858829,Central,,,2025,8,2025-08-22 00:00:00+00:00
+16.0,Male,Black,Cleared by Arrest,,Firearm,4900 HILLSBORO AV,35.260451,-80.784093,North Tryon,2025-09-05 00:00:00+00:00,Other/Unknown,2025,8,2025-08-17 00:00:00+00:00
+34.0,Female,Black,Cleared by Arrest by Another Agency,,Firearm,10200 REINDEER WAY LN,35.362029,-80.860364,North,2025-08-20 00:00:00+00:00,Argument,2025,8,2025-08-07 00:00:00+00:00
+44.0,Male,Black,Open,,Knife,1900 TERRYBROOK LN,35.242368,-80.785017,Eastway,2025-08-11 00:00:00+00:00,Drugs,2025,8,2025-08-03 00:00:00+00:00
+39.0,Male,Black,Open,,Handgun,6200 SOUTH BV,35.152699,-80.876319,Westover,2025-08-03 00:00:00+00:00,Argument,2025,8,2025-08-02 00:00:00+00:00
+65.0,Male,White,Cleared by Arrest by Another Agency,,Physical,4600 CORONADO DR,35.197829,-80.761623,Independence,2025-07-28 00:00:00+00:00,Argument,2025,7,2025-07-28 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,300 N COLLEGE ST,35.227841,-80.839745,Central,2025-07-17 00:00:00+00:00,Argument,2025,7,2025-07-13 00:00:00+00:00
+0.0,Female,White,Open,,Drugs,300 ORCHARD TRACE LN,35.281109,-80.766606,North Tryon,2025-09-02 00:00:00+00:00,Other/Unknown,2025,7,2025-07-07 00:00:00+00:00
+18.0,Male,White,Open,,Handgun,200 N CALDWELL ST,35.224565,-80.837927,Central,,Other/Unknown,2025,7,2025-07-05 00:00:00+00:00
+27.0,Male,Black,Open,,Handgun,200 N CALDWELL ST,35.224565,-80.837927,Central,,Other/Unknown,2025,7,2025-07-05 00:00:00+00:00
+35.0,Female,Black,Exceptionally Cleared,Intimate Partner,Handgun,7300 PEBBLESTONE DR,35.163079,-80.746121,Independence,2025-07-08 00:00:00+00:00,Domestic,2025,7,2025-07-02 00:00:00+00:00
+15.0,Male,Black,Cleared by Arrest,,Handgun,1000 MERRICK ST,35.262621,-80.776264,North Tryon,2025-08-26 00:00:00+00:00,Other/Unknown,2025,6,2025-06-26 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,1900 MILTON RD,35.246702,-80.75251,North Tryon,2025-07-17 00:00:00+00:00,Other/Unknown,2025,6,2025-06-24 00:00:00+00:00
+47.0,Female,Black,Cleared by Arrest by Another Agency,,Handgun,3300 MAGNOLIA HILL DR,35.229021,-80.771338,Eastway,2025-07-10 00:00:00+00:00,Argument,2025,6,2025-06-14 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,11100 HYDE POINTE CT,35.329867,-80.735711,University City,2025-07-18 00:00:00+00:00,Other/Unknown,2025,6,2025-06-11 00:00:00+00:00
+17.0,Female,Black,Cleared by Arrest,,Firearm,4000 N GRAHAM ST,35.270289,-80.813854,North Tryon,2025-11-19 00:00:00+00:00,Gang,2025,5,2025-05-31 00:00:00+00:00
+25.0,Male,Black,Open,,Handgun,9300 BROKEN PINE LN,35.373778,-80.796176,North,2025-05-31 00:00:00+00:00,Argument,2025,5,2025-05-31 00:00:00+00:00
+46.0,Male,Black,Cleared by Arrest by Another Agency,,Shotgun,4000 N GRAHAM ST,35.270289,-80.813854,North Tryon,2025-05-29 00:00:00+00:00,Argument,2025,5,2025-05-24 00:00:00+00:00
+16.0,Male,Black,Open,,Handgun,1800 STROUD PARK CT,35.24813,-80.841376,Metro,2025-05-24 00:00:00+00:00,Argument,2025,5,2025-05-23 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Handgun,1200 SPRING ST,35.245482,-80.844184,Metro,2025-08-26 00:00:00+00:00,Drugs,2025,5,2025-05-18 00:00:00+00:00
+17.0,Male,Black,Open,,Rifle,100 WINDING PATH WY,35.226141,-80.825708,Eastway,,Other/Unknown,2025,5,2025-05-18 00:00:00+00:00
+27.0,Male,Black,Open,,Handgun,2400 FREEDOM DR,35.2331,-80.876256,Metro,,Argument,2025,5,2025-05-17 00:00:00+00:00
+67.0,Male,Black,Open,,Handgun,2200 BRIARGROVE DR,35.243344,-80.749041,North Tryon,,Other/Unknown,2025,5,2025-05-15 00:00:00+00:00
+24.0,Male,Black,Open,,Handgun,1200 LUCKY PENNY ST,35.249642,-80.897401,Freedom,2025-05-14 00:00:00+00:00,Other/Unknown,2025,5,2025-05-12 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,1100 W SUGAR CREEK RD,35.275338,-80.793494,North Tryon,2025-05-09 00:00:00+00:00,Argument,2025,5,2025-05-08 00:00:00+00:00
+26.0,Male,Black,Open,,Handgun,300 ARCHDALE DR,35.148429,-80.893188,Steele Creek,2025-06-26 00:00:00+00:00,Argument,2025,5,2025-05-05 00:00:00+00:00
+18.0,Male,Black,Open,,Handgun,1100 BROWNS AV,35.258004,-80.899023,Freedom,,Other/Unknown,2025,5,2025-05-03 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,200 DRURY DR,35.258679,-80.804787,North Tryon,2025-06-02 00:00:00+00:00,Other/Unknown,2025,5,2025-05-03 00:00:00+00:00
+28.0,Male,Hispanic,Open,,Handgun,500 BRANCH WAY CT,35.136583,-80.88556,Steele Creek,,Argument,2025,5,2025-05-03 00:00:00+00:00
+22.0,Male,Black,Open,,Handgun,7800 UNIVERSITY CITY BV,35.291507,-80.753773,University City,2025-04-24 00:00:00+00:00,Argument,2025,4,2025-04-23 00:00:00+00:00
+25.0,Male,Hispanic,Open,,Rifle,5300 S TRYON ST,35.173208,-80.898704,Westover,2025-06-13 00:00:00+00:00,Argument,2025,4,2025-04-19 00:00:00+00:00
+23.0,Male,Hispanic,Open,,Firearm,200 EASTWAY DR,35.257226,-80.777828,North Tryon,2025-08-18 00:00:00+00:00,Argument,2025,4,2025-04-13 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest,,Knife,200 W WOODLAWN RD,35.179949,-80.88663,Westover,2025-04-29 00:00:00+00:00,Argument,2025,4,2025-04-13 00:00:00+00:00
+21.0,Male,Black,Open,,Handgun,7100 WALLACE RD,35.175842,-80.750431,Independence,2025-04-16 00:00:00+00:00,Argument,2025,4,2025-04-10 00:00:00+00:00
+20.0,Male,Black,Open,,Firearm,2600 ROYSTON RD,35.234663,-80.881962,Metro,2025-04-03 00:00:00+00:00,Drugs,2025,3,2025-03-30 00:00:00+00:00
+33.0,Male,Black,Open,,Handgun,3000 TIMBER HOLLOW DR,35.21443,-80.772902,Eastway,,Argument,2025,3,2025-03-25 00:00:00+00:00
+20.0,Male,Black,Open,Intimate Partner,Knife,3400 BURKLAND DR,35.195986,-80.804218,Providence,2025-03-24 00:00:00+00:00,Domestic,2025,3,2025-03-24 00:00:00+00:00
+28.0,Female,Black,Cleared by Arrest by Another Agency,,Handgun,1200 LUCKY PENNY ST,35.249642,-80.897401,Freedom,2025-03-16 00:00:00+00:00,Argument,2025,3,2025-03-01 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,2400 LUCENA ST,35.251664,-80.828518,Metro,2025-04-22 00:00:00+00:00,Drugs,2025,2,2025-02-20 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Knife,300 E TRADE ST,35.226243,-80.841973,Central,2025-02-28 00:00:00+00:00,Other/Unknown,2025,2,2025-02-20 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,3400 FREEDOM DR,35.246834,-80.895051,Metro,2025-02-08 00:00:00+00:00,Argument,2025,2,2025-02-08 00:00:00+00:00
+20.0,Female,Hispanic,Cleared by Arrest,,Handgun,2000 VINTON ST,35.254357,-80.853608,Metro,2025-05-09 00:00:00+00:00,Drugs,2025,2,2025-02-08 00:00:00+00:00
+27.0,Female,Black,Open,,Handgun,400 STITT RD,35.259517,-80.774886,North Tryon,2025-02-07 00:00:00+00:00,Argument,2025,2,2025-02-07 00:00:00+00:00
+61.0,Male,Black,Open,,Shotgun,2500 CATALINA AV,35.250476,-80.821466,Metro,2025-05-06 00:00:00+00:00,Other/Unknown,2025,1,2025-01-22 00:00:00+00:00
+15.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,400 W 8TH ST,35.232845,-80.841714,Central,2025-01-23 00:00:00+00:00,Other/Unknown,2025,1,2025-01-22 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest by Another Agency,Intimate Partner,Handgun,5700 LEAKE ST,35.207584,-80.917419,Westover,2025-01-22 00:00:00+00:00,Domestic,2025,1,2025-01-21 00:00:00+00:00
+,Male,Black,Cleared by Arrest,,Handgun,8700 HOLLOW CREEK CR,35.37182,-80.737311,University City,2025-03-12 00:00:00+00:00,Drugs,2025,1,2025-01-18 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,5600 BROOKSHIRE BV,35.278918,-80.894779,North,2025-01-27 00:00:00+00:00,Drugs,2025,1,2025-01-14 00:00:00+00:00
+40.0,Female,White,Open,,Vehicle,7700 E W T HARRIS BV,35.214447,-80.724402,Hickory Grove,2025-02-26 00:00:00+00:00,Other/Unknown,2025,1,2025-01-11 00:00:00+00:00
+29.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Handgun,26000 S I-85 HY,35.31202,-80.758829,University City,2025-01-16 00:00:00+00:00,Other/Unknown,2025,1,2025-01-09 00:00:00+00:00
+,,,Open,,,8200 DAVE MCKINNEY AV,35.286632,-80.758558,University City,,,2024,12,2024-12-30 00:00:00+00:00
+35.0,Male,Black,Open,,Handgun,7800 UNIVERSITY CITY BV,35.291507,-80.753773,University City,,Robbery,2024,12,2024-12-29 00:00:00+00:00
+31.0,Male,White,Cleared by Arrest,,Rifle,10300 OLD CAMDEN RD,35.212861,-80.578117,Hickory Grove,2025-02-14 00:00:00+00:00,Argument,2024,12,2024-12-29 00:00:00+00:00
+18.0,Male,Black,Open,,Firearm,3200 NOBLES AV,35.209929,-80.917217,Westover,2025-01-15 00:00:00+00:00,Other/Unknown,2024,12,2024-12-29 00:00:00+00:00
+19.0,Female,Black,Cleared by Arrest by Another Agency,,Handgun,4800 SHAMROCK DR,35.225067,-80.745799,Hickory Grove,2025-01-23 00:00:00+00:00,Drugs,2024,12,2024-12-25 00:00:00+00:00
+65.0,Male,White,Cleared by Arrest by Another Agency,,Physical,2000 ARBOR CREST CT,35.340965,-80.753713,University City,2024-12-22 00:00:00+00:00,Domestic,2024,12,2024-12-22 00:00:00+00:00
+28.0,Male,Black,Open,,Handgun,3800 PERENNIAL TERRACE DR,35.256606,-80.801685,North Tryon,2024-12-18 00:00:00+00:00,Drugs,2024,12,2024-12-17 00:00:00+00:00
+43.0,Female,Black,Cleared by Arrest by Another Agency,,Handgun,300 ARCHDALE DR,35.148429,-80.893188,Steele Creek,2024-12-14 00:00:00+00:00,Argument,2024,12,2024-12-13 00:00:00+00:00
+25.0,Male,Hispanic,Open,,Handgun & Rifle,600 ARCHDALE DR,35.152993,-80.889219,Steele Creek,2024-12-10 00:00:00+00:00,Other/Unknown,2024,12,2024-12-09 00:00:00+00:00
+25.0,Male,Black,Open,,Handgun,1400 W TRADE ST,35.236411,-80.857799,Metro,2024-12-13 00:00:00+00:00,Drugs,2024,12,2024-12-07 00:00:00+00:00
+17.0,Male,Hispanic,Open,,Handgun,6200 SOUTH BV,35.152699,-80.876319,Westover,,Other/Unknown,2024,12,2024-12-01 00:00:00+00:00
+23.0,Male,White,Open,,Vehicle,400 W MOREHEAD ST,35.224116,-80.854374,Providence,2024-12-02 00:00:00+00:00,Other/Unknown,2024,12,2024-12-01 00:00:00+00:00
+19.0,Male,Hispanic,Open,,Firearm,4100 REVOLUTION PARK DR,35.196448,-80.888472,Westover,,Other/Unknown,2024,11,2024-11-30 00:00:00+00:00
+44.0,Male,Black,Cleared by Arrest by Another Agency,,Physical,2300 WEST BV,35.21147,-80.900711,Westover,2024-11-29 00:00:00+00:00,Argument,2024,11,2024-11-28 00:00:00+00:00
+53.0,Male,Black,Open,,Handgun,1400 TOM HUNTER RD,35.277965,-80.789604,North Tryon,2024-12-24 00:00:00+00:00,Other/Unknown,2024,11,2024-11-19 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,400 W ARROWHEAD DR,35.271305,-80.770086,North Tryon,2024-12-13 00:00:00+00:00,Argument,2024,11,2024-11-19 00:00:00+00:00
+33.0,Female,Black,Cleared by Arrest by Another Agency,Intimate Partner,Handgun,5400 STRIVE ST,35.367631,-80.742761,University City,2024-11-13 00:00:00+00:00,Domestic,2024,11,2024-11-13 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,2200 YORKHILLS DR,35.150203,-80.922886,Steele Creek,2025-03-14 00:00:00+00:00,Other/Unknown,2024,11,2024-11-12 00:00:00+00:00
+17.0,Male,Hispanic,Open,,Firearm,1600 EASTCREST DR,35.212953,-80.794612,Eastway,,Robbery,2024,11,2024-11-10 00:00:00+00:00
+17.0,Male,Black,Open,,Handgun,300 S CHURCH ST,35.226138,-80.847028,Central,,Other/Unknown,2024,11,2024-11-02 00:00:00+00:00
+18.0,Male,White,Cleared by Arrest by Another Agency,,Handgun,12800 JAMES BLAKENEY AV,35.037834,-80.801171,South,2024-10-28 00:00:00+00:00,Drugs,2024,10,2024-10-25 00:00:00+00:00
+25.0,Male,Hispanic,Cleared by Arrest,,Handgun,1100 OAKLAWN AV,35.246574,-80.839974,Metro,2025-04-14 00:00:00+00:00,Drugs,2024,10,2024-10-23 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest by Another Agency,,Knife,400 FALLING WATERS CT,35.288942,-80.755384,University City,2024-10-25 00:00:00+00:00,Argument,2024,10,2024-10-16 00:00:00+00:00
+56.0,Male,Black,Open,,Handgun,2900 REID AV,35.211543,-80.898677,Westover,,Other/Unknown,2024,10,2024-10-15 00:00:00+00:00
+25.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Handgun,3600 N SHARON AMITY RD,35.20857,-80.757573,Eastway,2024-10-19 00:00:00+00:00,Other/Unknown,2024,10,2024-10-14 00:00:00+00:00
+32.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,100 WINDING PATH WY,35.226141,-80.825708,Eastway,2024-11-05 00:00:00+00:00,Argument,2024,10,2024-10-08 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,400 PEACHTREE DR,35.29079,-80.891952,Westover,2024-11-12 00:00:00+00:00,Argument,2024,10,2024-10-07 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,100 TOM HUNTER RD,35.276999,-80.766363,North Tryon,2024-10-24 00:00:00+00:00,Other/Unknown,2024,10,2024-10-03 00:00:00+00:00
+25.0,Male,Black,Open,,Handgun,1700 EASTCREST DR,35.212953,-80.794612,Eastway,2024-12-24 00:00:00+00:00,Other/Unknown,2024,9,2024-09-26 00:00:00+00:00
+19.0,Male,Black,Open,,Firearm,1600 HOLLOW DR,35.161735,-80.752153,Independence,,Other/Unknown,2024,9,2024-09-15 00:00:00+00:00
+62.0,Female,Black,Exceptionally Cleared,Intimate Partner,Handgun,9200 KINGS PARADE BV,35.137852,-80.931316,Steele Creek,2025-08-23 00:00:00+00:00,Domestic,2024,9,2024-09-13 00:00:00+00:00
+23.0,Male,Hispanic,Open,,Handgun,1000 TIMBER LAKE DR,35.199327,-80.704084,Hickory Grove,,Other/Unknown,2024,9,2024-09-12 00:00:00+00:00
+15.0,Male,Black,Cleared by Arrest,,Handgun,600 SILVERLEAF RD,35.144026,-80.886522,Steele Creek,2024-10-22 00:00:00+00:00,Other/Unknown,2024,9,2024-09-10 00:00:00+00:00
+23.0,Female,Black,Cleared by Arrest by Another Agency,Intimate Partner,Handgun,8100 WOODWAY OAK CR,35.157166,-80.729782,Independence,2024-09-18 00:00:00+00:00,Domestic,2024,9,2024-09-06 00:00:00+00:00
+47.0,Female,Black,Cleared by Arrest by Another Agency,,Blunt Trauma,4200 TRAILER DR,35.277328,-80.811387,North,2024-08-18 00:00:00+00:00,Other/Unknown,2024,8,2024-08-17 00:00:00+00:00
+17.0,Male,White,Cleared by Arrest by Another Agency,,Firearm,14300 WYNHOLLOW DOWNS LN,35.053283,-80.868653,South,2024-10-11 00:00:00+00:00,Drugs,2024,8,2024-08-13 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,2200 CARONIA ST,35.207256,-80.894649,Westover,2024-08-11 00:00:00+00:00,Drugs,2024,8,2024-08-11 00:00:00+00:00
+23.0,Male,Hispanic,Open,,Handgun,8900 ARLINGTON CHURCH RD,35.191776,-80.604787,Hickory Grove,,Gang,2024,8,2024-08-10 00:00:00+00:00
+57.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Handgun,3500 SHAMROCK DR,35.234203,-80.768402,North Tryon,2024-09-03 00:00:00+00:00,Robbery,2024,8,2024-08-02 00:00:00+00:00
+27.0,Male,Hispanic,Open,,Knife,800 SHADOW ELM DR,35.180483,-80.863178,Westover,2024-08-01 00:00:00+00:00,Argument,2024,7,2024-07-29 00:00:00+00:00
+38.0,Male,Black,Open,,Handgun,1300 PARKWOOD AV,35.233001,-80.811938,Eastway,,Other/Unknown,2024,7,2024-07-26 00:00:00+00:00
+79.0,Male,Black,Cleared by Arrest by Another Agency,,Knife,1000 BOBBY LN,35.190744,-80.791401,Providence,2024-07-25 00:00:00+00:00,Domestic,2024,7,2024-07-24 00:00:00+00:00
+21.0,Male,Black,Open,,Handgun,8900 RACHEL FREEMAN WY,35.162797,-80.974576,Steele Creek,2024-10-04 00:00:00+00:00,Other/Unknown,2024,7,2024-07-22 00:00:00+00:00
+18.0,Male,Black,Open,,Firearm,8300 FOUR SISTERS LN,35.254691,-80.682981,Hickory Grove,2024-12-30 00:00:00+00:00,Other/Unknown,2024,7,2024-07-18 00:00:00+00:00
+32.0,Female,White,Open,,Knife,5500 WERBURGH ST,35.155237,-80.849451,Providence,2025-03-24 00:00:00+00:00,Other/Unknown,2024,7,2024-07-14 00:00:00+00:00
+19.0,Male,Black,Open,,Handgun,6100 CARVER BV,35.30717,-80.804894,University City,2024-08-29 00:00:00+00:00,Drugs,2024,7,2024-07-09 00:00:00+00:00
+58.0,Male,Black,Cleared by Arrest,,Firearm,3800 STATESVILLE AV,35.269684,-80.837565,Metro,2024-07-11 00:00:00+00:00,Other/Unknown,2024,7,2024-07-09 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,1500 PARKER DR,35.220564,-80.880836,Westover,2024-11-19 00:00:00+00:00,Drugs,2024,7,2024-07-08 00:00:00+00:00
+37.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Handgun,8900 CINNABAY DR,35.344885,-80.869551,North,2024-07-08 00:00:00+00:00,Domestic,2024,7,2024-07-08 00:00:00+00:00
+36.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,7300 REA RD,35.065458,-80.816762,South,2024-07-17 00:00:00+00:00,Other/Unknown,2024,7,2024-07-08 00:00:00+00:00
+63.0,Female,Black,Exceptionally Cleared,Intimate Partner,Handgun,4000 JOHN DALE LN,35.298652,-80.81749,North,2025-01-14 00:00:00+00:00,Domestic,2024,7,2024-07-02 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,9000 FAIRES RD,35.258207,-80.678316,University City,2024-06-25 00:00:00+00:00,Argument,2024,6,2024-06-23 00:00:00+00:00
+,Female,Other/Unknown,Open,,Arson,1600 SHARON RD WEST,35.117583,-80.875923,Steele Creek,,Other/Unknown,2024,6,2024-06-21 00:00:00+00:00
+35.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,4300 OLD INTERSTATE RD,35.275334,-80.807793,North Tryon,2024-07-11 00:00:00+00:00,Robbery,2024,6,2024-06-20 00:00:00+00:00
+27.0,Female,Hispanic,Cleared by Arrest by Another Agency,,Handgun,4100 GLENWOOD DR,35.254907,-80.889513,Metro,2024-07-02 00:00:00+00:00,Other/Unknown,2024,6,2024-06-16 00:00:00+00:00
+36.0,Male,Black,Cleared by Arrest by Another Agency,,Physical,500 N GRAHAM ST,35.233707,-80.842685,Central,2024-07-05 00:00:00+00:00,Argument,2024,6,2024-06-14 00:00:00+00:00
+32.0,Male,Black,Cleared by Arrest by Another Agency,,Knife,800 FARMHURST DR,35.146618,-80.893357,Steele Creek,2024-06-15 00:00:00+00:00,Other/Unknown,2024,6,2024-06-13 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,600 N TRYON ST,35.231598,-80.836839,Central,2024-08-02 00:00:00+00:00,Argument,2024,6,2024-06-08 00:00:00+00:00
+18.0,Male,Hispanic,Open,,Handgun,1000 ECHO GLEN RD,35.27135,-80.784225,North Tryon,,Other/Unknown,2024,6,2024-06-02 00:00:00+00:00
+39.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,100 TOM HUNTER RD,35.276999,-80.766363,North Tryon,2024-07-23 00:00:00+00:00,Argument,2024,6,2024-06-02 00:00:00+00:00
+54.0,Male,Hispanic,Open,,Firearm,100 KINGSFORD DR,35.137438,-80.890621,Steele Creek,,Other/Unknown,2024,5,2024-05-27 00:00:00+00:00
+23.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Handgun,6100 WINGED ELM CT,35.198371,-80.750014,Independence,2024-06-03 00:00:00+00:00,Argument,2024,5,2024-05-26 00:00:00+00:00
+14.0,Male,Black,Cleared by Arrest,,Handgun,200 ANN ELIZABETH DR,35.270956,-80.759158,North Tryon,2024-05-23 00:00:00+00:00,Argument,2024,5,2024-05-22 00:00:00+00:00
+20.0,Male,Black,Open,,Firearm,7500 N TRYON ST,35.289561,-80.757992,University City,,Other/Unknown,2024,5,2024-05-22 00:00:00+00:00
+,Male,Other/Unknown,Exceptionally Cleared,Intimate Partner,Handgun,8600 HANKINS RD,35.339105,-80.832734,North,2024-05-24 00:00:00+00:00,Domestic,2024,5,2024-05-21 00:00:00+00:00
+,Male,Hispanic,Cleared by Arrest by Another Agency,,Handgun,2200 KILBORNE DR,35.226362,-80.772586,Eastway,2024-09-01 00:00:00+00:00,Argument,2024,5,2024-05-12 00:00:00+00:00
+51.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,9600 ALBEMARLE RD,35.210913,-80.682482,Hickory Grove,2024-10-09 00:00:00+00:00,Argument,2024,5,2024-05-05 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,5100 HOOVER DR,35.295401,-80.814588,North,2024-05-04 00:00:00+00:00,Argument,2024,5,2024-05-02 00:00:00+00:00
+46.0,Unknown,Other/Unknown,Exceptionally Cleared,,Rifle,5500 GALWAY DR,35.243063,-80.756515,North Tryon,2024-04-29 00:00:00+00:00,Other/Unknown,2024,4,2024-04-29 00:00:00+00:00
+42.0,Unknown,Other/Unknown,Exceptionally Cleared,,Rifle,5500 GALWAY DR,35.243063,-80.756515,North Tryon,2024-04-29 00:00:00+00:00,Other/Unknown,2024,4,2024-04-29 00:00:00+00:00
+31.0,Unknown,Other/Unknown,Exceptionally Cleared,,Rifle,5500 GALWAY DR,35.243063,-80.756515,North Tryon,2024-04-29 00:00:00+00:00,Other/Unknown,2024,4,2024-04-29 00:00:00+00:00
+48.0,Unknown,Other/Unknown,Exceptionally Cleared,,Rifle,5500 GALWAY DR,35.243063,-80.756515,North Tryon,2024-04-29 00:00:00+00:00,Other/Unknown,2024,4,2024-04-29 00:00:00+00:00
+21.0,Male,White,Cleared by Arrest by Another Agency,Intimate Partner,Handgun,7800 DOUGLAS DR,35.183607,-80.939423,Steele Creek,2024-05-28 00:00:00+00:00,Domestic,2024,4,2024-04-28 00:00:00+00:00
+45.0,Male,Black,Cleared by Arrest by Another Agency,Intimate Partner,Handgun,4800 S TRYON ST,35.180732,-80.889296,Westover,2024-04-19 00:00:00+00:00,Domestic,2024,4,2024-04-19 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Handgun,7500 BOSWELL RD,35.21762,-80.680608,Hickory Grove,2024-05-28 00:00:00+00:00,Drugs,2024,4,2024-04-12 00:00:00+00:00
+21.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Handgun,8000 HOLLY HILL RD,35.217574,-80.704108,Hickory Grove,2024-05-09 00:00:00+00:00,Other/Unknown,2024,4,2024-04-12 00:00:00+00:00
+37.0,Male,Black,Open,,Handgun,1400 FONTANA AV,35.246603,-80.843687,Metro,,Other/Unknown,2024,4,2024-04-11 00:00:00+00:00
+21.0,Male,Hispanic,Cleared by Arrest,,Handgun,2600 DRUID HILLS WY,35.255672,-80.829683,Metro,2026-02-24 00:00:00+00:00,Robbery,2024,4,2024-04-07 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,9600 UNIVERSITY CITY BV,35.305861,-80.724234,University City,2024-04-18 00:00:00+00:00,Drugs,2024,3,2024-03-31 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Handgun,200 N HOSKINS RD,35.266616,-80.881964,Freedom,2024-03-30 00:00:00+00:00,Robbery,2024,3,2024-03-29 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,7400 BLYTHWOOD LN,35.19599,-80.720047,Independence,2024-03-29 00:00:00+00:00,Argument,2024,3,2024-03-28 00:00:00+00:00
+36.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,2300 TODDVILLE RD,35.254228,-80.927493,Freedom,2024-04-06 00:00:00+00:00,Robbery,2024,3,2024-03-26 00:00:00+00:00
+44.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,100 N CRIGLER ST,35.262909,-80.881811,Freedom,2024-06-21 00:00:00+00:00,Robbery,2024,3,2024-03-22 00:00:00+00:00
+53.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,8000 SCOTTVIEW DR,35.242279,-80.97636,Freedom,2024-03-22 00:00:00+00:00,Domestic,2024,3,2024-03-21 00:00:00+00:00
+31.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,300 BRADFORD DR,35.258187,-80.897111,Freedom,2024-08-17 00:00:00+00:00,Argument,2024,3,2024-03-17 00:00:00+00:00
+26.0,Female,Black,Cleared by Arrest by Another Agency,,Handgun,4300 SUNSET RD,35.305,-80.858292,North,2024-03-18 00:00:00+00:00,Argument,2024,3,2024-03-17 00:00:00+00:00
+58.0,Male,Black,Cleared by Arrest by Another Agency,,Vehicle,3800 BROOKSHIRE BV,35.2631,-80.879755,Freedom,2024-11-05 00:00:00+00:00,Other/Unknown,2024,3,2024-03-16 00:00:00+00:00
+0.0,Male,Black,Cleared by Arrest by Another Agency,Intimate Partner,Unknown,400 ORCHARD TRACE LN,35.281109,-80.766606,North Tryon,2024-03-16 00:00:00+00:00,Domestic,2024,3,2024-03-15 00:00:00+00:00
+4.0,Female,Black,Cleared by Arrest by Another Agency,Intimate Partner,Unknown,400 ORCHARD TRACE LN,35.281109,-80.766606,North Tryon,2024-03-16 00:00:00+00:00,Domestic,2024,3,2024-03-15 00:00:00+00:00
+22.0,Female,Black,Cleared by Arrest by Another Agency,Intimate Partner,Unknown,400 ORCHARD TRACE LN,35.281109,-80.766606,North Tryon,2024-03-16 00:00:00+00:00,Domestic,2024,3,2024-03-15 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,4500 TANAGER PARK DR,35.304057,-80.847862,North,2024-12-24 00:00:00+00:00,Drugs,2024,3,2024-03-14 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,11600 RED HICKORY LN,35.144425,-80.963087,Steele Creek,2024-04-01 00:00:00+00:00,Other/Unknown,2024,3,2024-03-12 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Firearm,400 FAIRWOOD AV,35.202459,-80.871961,Westover,2024-04-02 00:00:00+00:00,Robbery,2024,3,2024-03-09 00:00:00+00:00
+46.0,Female,White,Cleared by Arrest,,Knife,400 N TRYON ST,35.229505,-80.839786,Central,2024-03-04 00:00:00+00:00,Argument,2024,3,2024-03-04 00:00:00+00:00
+24.0,Male,White,Open,,Handgun,1400 W TRADE ST,35.236411,-80.857799,Metro,,Other/Unknown,2024,2,2024-02-29 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest,,Handgun,3800 WILKINSON BV,35.224963,-80.904405,Freedom,2024-03-07 00:00:00+00:00,Other/Unknown,2024,2,2024-02-15 00:00:00+00:00
+32.0,Female,White,Cleared by Arrest by Another Agency,,Handgun,13900 CASTLE NOOK DR,35.084761,-80.983942,Steele Creek,2024-02-20 00:00:00+00:00,Other/Unknown,2024,2,2024-02-14 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Rifle,2500 LITTLE ROCK RD,35.245803,-80.936935,Freedom,2024-02-26 00:00:00+00:00,Other/Unknown,2024,2,2024-02-14 00:00:00+00:00
+39.0,Male,Black,Exceptionally Cleared,,Firearm,8800 CAMDEN CREEK LN,35.13909,-80.940683,Steele Creek,2024-04-10 00:00:00+00:00,Other/Unknown,2024,2,2024-02-13 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,4500 SOUTH BV,35.182094,-80.875778,Westover,2024-02-11 00:00:00+00:00,Argument,2024,2,2024-02-11 00:00:00+00:00
+47.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,3500 ODUM AV,35.258781,-80.877722,Metro,2024-02-05 00:00:00+00:00,Argument,2024,2,2024-02-04 00:00:00+00:00
+21.0,Female,Hispanic,Cleared by Arrest by Another Agency,Intimate Partner,Physical,8400 STRIDER DR,35.172252,-80.729466,Independence,2024-02-20 00:00:00+00:00,Domestic,2024,2,2024-02-01 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Firearm,1100 MAYFIELD TERRACE DR,35.254231,-80.863599,Metro,2024-03-09 00:00:00+00:00,Other/Unknown,2024,2,2024-02-01 00:00:00+00:00
+26.0,Male,Hispanic,Exceptionally Cleared,,Handgun & Rifle,8500 LODGE SOUTH CR,35.138948,-80.885049,Steele Creek,2024-01-30 00:00:00+00:00,Argument,2024,1,2024-01-27 00:00:00+00:00
+32.0,Male,Black,Exceptionally Cleared,,Handgun & Rifle,8500 LODGE SOUTH CR,35.138948,-80.885049,Steele Creek,2024-01-30 00:00:00+00:00,Argument,2024,1,2024-01-27 00:00:00+00:00
+25.0,Male,Black,Exceptionally Cleared,,Handgun & Rifle,8500 LODGE SOUTH CR,35.138948,-80.885049,Steele Creek,2024-01-30 00:00:00+00:00,Argument,2024,1,2024-01-27 00:00:00+00:00
+21.0,Female,Hispanic,Cleared by Arrest by Another Agency,,Handgun,1100 LAKEMIST DR,35.149801,-80.880268,Steele Creek,2024-02-12 00:00:00+00:00,Argument,2024,1,2024-01-25 00:00:00+00:00
+26.0,Female,Hispanic,Cleared by Arrest by Another Agency,,Handgun,7900 TURQUOISE DR,35.245641,-80.713565,Hickory Grove,2024-08-29 00:00:00+00:00,Robbery,2024,1,2024-01-19 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Firearm,1200 EASTWAY DR,35.240042,-80.778169,North Tryon,2024-02-28 00:00:00+00:00,Other/Unknown,2024,1,2024-01-16 00:00:00+00:00
+54.0,Male,Black,Cleared by Arrest,,Physical,5200 SWEARNGAN RD,35.289506,-80.881572,North,2024-01-05 00:00:00+00:00,Argument,2024,1,2024-01-04 00:00:00+00:00
+16.0,Female,Black,Exceptionally Cleared,,Handgun,4400 MERLANE DR,35.273394,-80.792091,North Tryon,2024-06-25 00:00:00+00:00,Other/Unknown,2023,12,2023-12-27 00:00:00+00:00
+17.0,Male,Black,Open,,Firearm,16200 LONG TALON WY,35.077946,-80.993394,Steele Creek,2024-03-09 00:00:00+00:00,Other/Unknown,2023,12,2023-12-27 00:00:00+00:00
+40.0,Male,Black,Open,,Firearm,1600 FLAGLER LN,35.297303,-80.902464,North,,Other/Unknown,2023,12,2023-12-24 00:00:00+00:00
+19.0,Female,Hispanic,Open,Intimate Partner,Knife,6400 HERMSLEY RD,35.164856,-80.991962,Steele Creek,2023-12-23 00:00:00+00:00,Domestic,2023,12,2023-12-23 00:00:00+00:00
+,Male,Hispanic,Open,,Handgun,3900 W TYVOLA RD,35.20216,-80.912142,Westover,,Other/Unknown,2023,12,2023-12-19 00:00:00+00:00
+36.0,Female,White,Exceptionally Cleared,,Handgun,4000 MEADOWRIDGE DR,35.096025,-80.841511,South,2024-02-20 00:00:00+00:00,Argument,2023,12,2023-12-12 00:00:00+00:00
+52.0,Male,Black,Cleared by Arrest,,Firearm,2200 CAMP GREENE ST,35.226134,-80.884398,Metro,2023-12-09 00:00:00+00:00,Argument,2023,12,2023-12-09 00:00:00+00:00
+64.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,7100 SNOW LN,35.196814,-80.726462,Independence,2023-12-26 00:00:00+00:00,Argument,2023,12,2023-12-03 00:00:00+00:00
+32.0,Male,Black,Cleared by Arrest,,Handgun,1500 W ARROWOOD RD,35.141263,-80.91506,Steele Creek,2023-11-20 00:00:00+00:00,Argument,2023,11,2023-11-20 00:00:00+00:00
+21.0,Male,Black,Open,,Handgun,2600 MAYFAIR AV,35.216568,-80.908217,Westover,,Other/Unknown,2023,11,2023-11-20 00:00:00+00:00
+41.0,Male,White,Open,,Unknown,8900 S TRYON ST,35.137265,-80.937123,Steele Creek,,Other/Unknown,2023,11,2023-11-17 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Handgun,800 VILLA CT,35.19333,-80.799908,Providence,2023-12-19 00:00:00+00:00,Other/Unknown,2023,11,2023-11-16 00:00:00+00:00
+34.0,Female,Black,Cleared by Arrest,,Handgun,1100 W SUGAR CREEK RD,35.275338,-80.793494,North Tryon,2023-12-11 00:00:00+00:00,Drugs,2023,11,2023-11-13 00:00:00+00:00
+26.0,Male,Black,Open,,Handgun,800 SEIGLE AV,35.225633,-80.824926,Eastway,2023-12-18 00:00:00+00:00,Argument,2023,11,2023-11-12 00:00:00+00:00
+22.0,Male,Black,Open,,Firearm,1000 EAGLEWOOD AV,35.174042,-80.753291,Independence,2024-02-26 00:00:00+00:00,Other/Unknown,2023,10,2023-10-31 00:00:00+00:00
+19.0,Male,Black,Open,,Firearm,5000 ACORN FOREST LN,35.313326,-80.823996,North,2024-01-05 00:00:00+00:00,Other/Unknown,2023,10,2023-10-29 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,2600 BEATTIES FORD RD,35.27114,-80.854188,Metro,2023-10-27 00:00:00+00:00,Gang,2023,10,2023-10-24 00:00:00+00:00
+27.0,Male,Black,Cleared by Arrest,,Handgun,2600 BEATTIES FORD RD,35.27114,-80.854188,Metro,2023-10-27 00:00:00+00:00,Gang,2023,10,2023-10-24 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,5200 N SHARON AMITY RD,35.229048,-80.744327,Hickory Grove,2023-10-30 00:00:00+00:00,Argument,2023,10,2023-10-19 00:00:00+00:00
+54.0,Male,Black,Cleared by Arrest,,Handgun,3300 MAGNOLIA HILL DR,35.229021,-80.771338,Eastway,2023-12-11 00:00:00+00:00,Argument,2023,10,2023-10-15 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest,,Handgun,6600 WENDA PL,35.185888,-80.737917,Independence,2023-10-14 00:00:00+00:00,Robbery,2023,10,2023-10-11 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Handgun,1900 PAVILION BV,35.313758,-80.71273,University City,2023-10-11 00:00:00+00:00,Argument,2023,10,2023-10-10 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest,,Handgun & Rifle,2900 BALTIMORE AV,35.204043,-80.873996,Westover,2023-11-22 00:00:00+00:00,Other/Unknown,2023,10,2023-10-07 00:00:00+00:00
+21.0,Female,Black,Cleared by Arrest,Intimate Partner,Handgun,10500 PARK CROSSING DR,35.103116,-80.869226,South,2023-10-17 00:00:00+00:00,Domestic,2023,10,2023-10-07 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,3700 W W T HARRIS BV,35.332943,-80.793151,University City,2023-10-06 00:00:00+00:00,Argument,2023,10,2023-10-06 00:00:00+00:00
+18.0,Male,Black,Open,,Handgun,2500 EDDINGTON ST,35.21219,-80.900694,Westover,,Robbery,2023,9,2023-09-24 00:00:00+00:00
+24.0,Male,Black,Open,,Handgun,100 PARK FAIRFAX DR,35.264101,-80.91808,Freedom,,Gang,2023,9,2023-09-21 00:00:00+00:00
+56.0,Male,Black,Cleared by Arrest,,Handgun,700 W 9TH ST,35.236121,-80.843493,Central,2023-09-14 00:00:00+00:00,Drugs,2023,9,2023-09-12 00:00:00+00:00
+46.0,Male,Black,Cleared by Arrest,,Firearm,900 MORETZ AV,35.252956,-80.827569,Metro,2023-12-11 00:00:00+00:00,Argument,2023,9,2023-09-09 00:00:00+00:00
+24.0,Male,Hispanic,Open,,Handgun,2000 PROSPECT DR,35.277965,-80.789604,North Tryon,,Argument,2023,9,2023-09-09 00:00:00+00:00
+64.0,Female,Black,Open,,Handgun,200 ORCHARD TRACE LN,35.281109,-80.766606,North Tryon,2024-01-05 00:00:00+00:00,Robbery,2023,9,2023-09-02 00:00:00+00:00
+27.0,Male,Hispanic,Open,,Handgun,7600 SHARON LAKES RD,35.128154,-80.876751,Steele Creek,,Other/Unknown,2023,8,2023-08-24 00:00:00+00:00
+33.0,Female,Black,Cleared by Arrest,,Vehicle,6600 PINEVILLE-MATTHEWS RD,35.083319,-80.830934,South,2023-08-16 00:00:00+00:00,Other/Unknown,2023,8,2023-08-06 00:00:00+00:00
+17.0,Male,Hispanic,Cleared by Arrest,,Vehicle,2000 W ARROWOOD RD,35.144471,-80.921442,Steele Creek,2023-10-26 00:00:00+00:00,Other/Unknown,2023,8,2023-08-05 00:00:00+00:00
+40.0,Male,Hispanic,Cleared by Arrest,,Handgun,3700 TIPPERARY PL,35.235468,-80.760214,North Tryon,2023-08-09 00:00:00+00:00,Domestic,2023,8,2023-08-05 00:00:00+00:00
+63.0,Female,Black,Open,,Firearm,600 BELMEADE DR,35.298268,-80.992338,Freedom,,Other/Unknown,2023,8,2023-08-05 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Handgun,8400 HOOD RD,35.256506,-80.68998,Hickory Grove,2023-07-28 00:00:00+00:00,Other/Unknown,2023,7,2023-07-27 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Handgun,5700 UNIVERSITY POINTE BV,35.295367,-80.755171,University City,2023-07-31 00:00:00+00:00,Drugs,2023,7,2023-07-23 00:00:00+00:00
+25.0,Female,Black,Cleared by Arrest,,Handgun,500 PORTER ST,35.26755,-80.892772,Freedom,2023-07-18 00:00:00+00:00,Argument,2023,7,2023-07-18 00:00:00+00:00
+40.0,Male,Hispanic,Cleared by Arrest,,Firearm,5600 PACES GLEN AV,35.199459,-80.752324,Independence,2023-07-24 00:00:00+00:00,Drugs,2023,7,2023-07-17 00:00:00+00:00
+35.0,Male,Black,Cleared by Arrest,,Handgun,8200 N TRYON ST,35.298558,-80.7542,University City,2023-07-10 00:00:00+00:00,Argument,2023,7,2023-07-08 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Firearm,2400 TURTLE POINT RD,35.32421,-80.687202,University City,2023-07-13 00:00:00+00:00,Robbery,2023,7,2023-07-08 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,300 EASTWAY DR,35.256067,-80.778901,North Tryon,2023-07-17 00:00:00+00:00,Robbery,2023,7,2023-07-08 00:00:00+00:00
+44.0,Female,Black,Cleared by Arrest,,Handgun,3800 FOXFORD PL,35.23751,-80.762709,North Tryon,2023-07-07 00:00:00+00:00,Domestic,2023,7,2023-07-07 00:00:00+00:00
+63.0,Female,White,Open,,Rifle,1100 NATIONS DR,35.150894,-80.897779,Steele Creek,,Other/Unknown,2023,6,2023-06-24 00:00:00+00:00
+32.0,Male,Black,Open,,Firearm,9800 ARTHUR DAVIS RD,35.353581,-80.822092,North,,Other/Unknown,2023,6,2023-06-20 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest,,Handgun,6400 E INDEPENDENCE BV,35.175773,-80.749315,Independence,2023-06-19 00:00:00+00:00,Argument,2023,6,2023-06-17 00:00:00+00:00
+12.0,Male,Black,Cleared by Arrest,,Blunt Trauma,5600 SUNWALK CT,35.296,-80.840817,North,2023-08-08 00:00:00+00:00,Domestic,2023,6,2023-06-15 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Firearm,2900 MT HOLLY-HUNTERSVILLE RD,35.319657,-80.953708,North,2023-06-14 00:00:00+00:00,Argument,2023,6,2023-06-14 00:00:00+00:00
+36.0,Male,Black,Cleared by Arrest,,Firearm,2600 SOUTHWEST BV,35.263917,-80.858681,Metro,2023-06-15 00:00:00+00:00,Argument,2023,6,2023-06-11 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Firearm,12600 ATKINS CIRCLE DR,35.067922,-80.846783,South,2023-06-13 00:00:00+00:00,Argument,2023,6,2023-06-11 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest,,Firearm,500 PEPPERVINE LN,35.133242,-80.895164,Steele Creek,2023-06-12 00:00:00+00:00,Argument,2023,6,2023-06-10 00:00:00+00:00
+31.0,Male,Black,Cleared by Arrest,,Handgun,2200 PRESTIGIOUS LN,35.324226,-80.774893,University City,2023-06-09 00:00:00+00:00,Robbery,2023,6,2023-06-05 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,300 N BREVARD ST,35.226161,-80.837768,Central,2023-06-09 00:00:00+00:00,Argument,2023,6,2023-06-01 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Handgun,500 W 3RD ST,35.229027,-80.84917,Central,2023-05-29 00:00:00+00:00,Other/Unknown,2023,5,2023-05-27 00:00:00+00:00
+54.0,Male,Black,Open,,Handgun,2400 JULIA AV,35.267518,-80.839024,Metro,,Other/Unknown,2023,5,2023-05-19 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Handgun,7300 LARWILL LN,35.304119,-80.911313,North,2023-07-06 00:00:00+00:00,Other/Unknown,2023,5,2023-05-18 00:00:00+00:00
+24.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Firearm,2100 MILTON RD,35.242852,-80.75099,North Tryon,2023-06-28 00:00:00+00:00,Argument,2023,5,2023-05-15 00:00:00+00:00
+38.0,Male,White,Cleared by Arrest,,Handgun,2700 WATSON DR,35.218768,-80.883541,Westover,2023-05-18 00:00:00+00:00,Other/Unknown,2023,5,2023-05-13 00:00:00+00:00
+43.0,Male,Black,Open,,Handgun,5800 OLD PROVIDENCE RD,35.133231,-80.784685,South,,Other/Unknown,2023,5,2023-05-06 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Handgun,100 ATANDO AV,35.251883,-80.810268,North Tryon,2023-05-30 00:00:00+00:00,Argument,2023,4,2023-04-29 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,300 LAKEWOOD AV,35.255162,-80.878436,Metro,2023-04-24 00:00:00+00:00,Other/Unknown,2023,4,2023-04-17 00:00:00+00:00
+35.0,Female,White,Cleared by Arrest,Intimate Partner,Table Leg & Knife,900 SOUTHWOOD OAKS LN,35.196411,-80.749684,Independence,2023-04-09 00:00:00+00:00,Domestic,2023,4,2023-04-09 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Handgun,9500 LUCY JANE LN,35.142275,-80.742136,Independence,2023-04-04 00:00:00+00:00,Domestic,2023,4,2023-04-04 00:00:00+00:00
+24.0,Female,Other/Unknown,Cleared by Arrest,Intimate Partner,Rifle,1000 TERESA LN,35.305005,-80.896198,North,2023-03-26 00:00:00+00:00,Domestic,2023,3,2023-03-26 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Firearm,5000 CHERRYCREST LN,35.149404,-80.88252,Steele Creek,2023-04-03 00:00:00+00:00,Argument,2023,3,2023-03-25 00:00:00+00:00
+37.0,Male,Black,Open,,Firearm,700 W 9TH ST,35.236121,-80.843493,Central,,Other/Unknown,2023,3,2023-03-24 00:00:00+00:00
+25.0,Male,White,Open,,Knife & Physical,4900 MALIBU DR,35.251542,-80.774886,North Tryon,2024-03-05 00:00:00+00:00,Argument,2023,3,2023-03-21 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Firearm,4400 THE PLAZA,35.249514,-80.781029,North Tryon,2023-03-24 00:00:00+00:00,Drugs,2023,3,2023-03-19 00:00:00+00:00
+16.0,Male,Black,Cleared by Arrest,,Firearm,4400 THE PLAZA,35.249514,-80.781029,North Tryon,2023-03-24 00:00:00+00:00,Drugs,2023,3,2023-03-19 00:00:00+00:00
+34.0,Male,Hispanic,Cleared by Arrest,,Knife,100 KINGSFORD DR,35.137438,-80.890621,Steele Creek,2023-05-23 00:00:00+00:00,Argument,2023,3,2023-03-19 00:00:00+00:00
+23.0,Male,Black,Open,,Handgun,7000 SOUTH BV,35.139867,-80.876563,Westover,,Argument,2023,3,2023-03-11 00:00:00+00:00
+68.0,Male,Asian,Cleared by Arrest,,Vehicle,4300 N SHARON AMITY RD,35.219289,-80.753099,Hickory Grove,2023-05-11 00:00:00+00:00,Other/Unknown,2023,3,2023-03-01 00:00:00+00:00
+43.0,Female,Black,Cleared by Arrest,Intimate Partner,Knife,4600 PERTH CT,35.244452,-80.752281,North Tryon,2023-05-18 00:00:00+00:00,Domestic,2023,2,2023-02-24 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Firearm,900 LYNN ST,35.255434,-80.893613,Freedom,2023-02-23 00:00:00+00:00,Robbery,2023,2,2023-02-19 00:00:00+00:00
+,Male,Black,Cleared by Arrest,,Cutting Instrument,400 N POPLAR ST,35.231258,-80.841829,Central,2023-02-17 00:00:00+00:00,Robbery,2023,2,2023-02-17 00:00:00+00:00
+23.0,Female,Black,Exceptionally Cleared,Intimate Partner,Shotgun,100 W SUMMIT AV,35.217345,-80.857907,Central,2023-02-23 00:00:00+00:00,Domestic,2023,2,2023-02-13 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest,,Handgun,2300 BILLY GRAHAM PY,35.194001,-80.918402,Westover,2023-02-13 00:00:00+00:00,Argument,2023,2,2023-02-12 00:00:00+00:00
+50.0,Male,Black,Cleared by Arrest,,Knife,4600 WILLARD ST,35.26028,-80.898942,Freedom,2023-02-10 00:00:00+00:00,Argument,2023,2,2023-02-08 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest,,Handgun,6000 PINEBURR RD,35.156412,-80.75596,Independence,2023-02-24 00:00:00+00:00,Other/Unknown,2023,2,2023-02-01 00:00:00+00:00
+32.0,Male,Black,Open,,Handgun,600 E 24TH ST,35.238538,-80.816516,Eastway,2024-05-15 00:00:00+00:00,Other/Unknown,2023,1,2023-01-31 00:00:00+00:00
+29.0,Male,Hispanic,Open,,Firearm,1300 CHOYCE AV,35.15003,-80.901661,Steele Creek,,Other/Unknown,2023,1,2023-01-29 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest,,Handgun,500 W SUGAR CREEK RD,35.265756,-80.794945,North Tryon,2023-01-25 00:00:00+00:00,Argument,2023,1,2023-01-24 00:00:00+00:00
+18.0,Male,Hispanic,Open,,Rifle,6100 BARRINGTON DR,35.251273,-80.747312,North Tryon,,Other/Unknown,2023,1,2023-01-15 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Handgun,6400 HACKBERRY CREEK TL,35.335128,-80.80478,North,2023-01-18 00:00:00+00:00,Drugs,2023,1,2023-01-13 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Handgun,3600 CITISIDE DR,35.247533,-80.778376,North Tryon,2023-01-13 00:00:00+00:00,Drugs,2023,1,2023-01-13 00:00:00+00:00
+46.0,Male,Black,Cleared by Arrest,,Handgun,600 W 24TH ST,35.247223,-80.827252,Metro,2023-01-05 00:00:00+00:00,Drugs,2023,1,2023-01-04 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Handgun,3500 W TYVOLA RD,35.197495,-80.915541,Westover,2023-01-05 00:00:00+00:00,Drugs,2023,1,2023-01-01 00:00:00+00:00
+38.0,Male,Hispanic,Open,,Handgun,300 BLACKHAWK RD,35.273348,-80.769651,North Tryon,,Other/Unknown,2023,1,2023-01-01 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest,,Firearm,3100 JEFF ADAMS DR,35.269901,-80.836263,Metro,2023-01-16 00:00:00+00:00,Other/Unknown,2022,12,2022-12-29 00:00:00+00:00
+30.0,Male,Hispanic,Open,,Unknown,3000 BEARD RD,35.370069,-80.747252,University City,,Other/Unknown,2022,12,2022-12-25 00:00:00+00:00
+32.0,Male,Hispanic,Cleared by Arrest,,Handgun,2200 REXFORD RD,35.157371,-80.829726,Providence,2022-12-24 00:00:00+00:00,Domestic,2022,12,2022-12-24 00:00:00+00:00
+28.0,Male,Black,Open,,Handgun,10000 UNIVERSITY VILLAGE BV,35.316403,-80.720742,University City,2022-12-22 00:00:00+00:00,Drugs,2022,12,2022-12-21 00:00:00+00:00
+20.0,Female,Black,Cleared by Arrest,,Handgun,4300 VALEVIEW LN,35.280058,-80.823764,North,2023-10-12 00:00:00+00:00,Other/Unknown,2022,12,2022-12-17 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,2300 KATHERINE KIKER RD,35.295252,-80.715673,University City,2022-12-16 00:00:00+00:00,Other/Unknown,2022,12,2022-12-14 00:00:00+00:00
+,Male,Hispanic,Cleared by Arrest,,Knife,6700 N TRYON ST,35.278252,-80.766135,North Tryon,2022-12-13 00:00:00+00:00,Other/Unknown,2022,12,2022-12-11 00:00:00+00:00
+32.0,Male,Black,Cleared by Arrest,,Handgun,100 TOM HUNTER RD,35.276999,-80.766363,North Tryon,2022-12-15 00:00:00+00:00,Argument,2022,12,2022-12-10 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Handgun,2000 LANZA DR,35.243091,-80.69539,Hickory Grove,2023-02-06 00:00:00+00:00,Argument,2022,11,2022-11-30 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,4500 SADLER RD,35.201016,-80.988189,Freedom,2022-11-29 00:00:00+00:00,Domestic,2022,11,2022-11-29 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Handgun,2300 RACHEL ST,35.252364,-80.830738,Metro,2023-06-02 00:00:00+00:00,Other/Unknown,2022,11,2022-11-29 00:00:00+00:00
+42.0,Male,White,Cleared by Arrest,,Handgun,500 SKIPWITH PL,35.173241,-80.896442,Westover,2022-12-01 00:00:00+00:00,Argument,2022,11,2022-11-26 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Firearm,4400 S TRYON ST,35.185512,-80.88533,Westover,2022-11-23 00:00:00+00:00,Other/Unknown,2022,11,2022-11-22 00:00:00+00:00
+18.0,Male,Hispanic,Cleared by Arrest,,Firearm,1800 GRIERS GROVE RD,35.282932,-80.860061,Metro,2022-11-28 00:00:00+00:00,Other/Unknown,2022,11,2022-11-15 00:00:00+00:00
+17.0,Male,Hispanic,Cleared by Arrest,,Firearm,1800 GRIERS GROVE RD,35.282932,-80.860061,Metro,2022-11-28 00:00:00+00:00,Other/Unknown,2022,11,2022-11-15 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest,,Handgun,400 DRURY DR,35.261092,-80.804425,North Tryon,2022-11-07 00:00:00+00:00,Argument,2022,11,2022-11-07 00:00:00+00:00
+29.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Handgun,4300 CENTRAL AV,35.21443,-80.772902,Eastway,2022-11-23 00:00:00+00:00,Argument,2022,11,2022-11-06 00:00:00+00:00
+32.0,Female,Other/Unknown,Cleared by Arrest,,Handgun,7100 SNOW LN,35.196814,-80.726462,Independence,2022-11-28 00:00:00+00:00,Other/Unknown,2022,10,2022-10-23 00:00:00+00:00
+21.0,Male,Hispanic,Exceptionally Cleared,,Handgun,7900 SHADY OAK TL,35.125215,-80.872576,Steele Creek,2022-11-30 00:00:00+00:00,Argument,2022,10,2022-10-16 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,9300 CENTER LAKE DR,35.350117,-80.854392,North,2022-12-08 00:00:00+00:00,Argument,2022,10,2022-10-04 00:00:00+00:00
+32.0,Male,Black,Open,,Handgun,3800 STATESVILLE AV,35.269684,-80.837565,Metro,,Other/Unknown,2022,10,2022-10-03 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest,Intimate Partner,Handgun,8700 GREEN IVY LN,35.150267,-80.888824,Steele Creek,2022-10-02 00:00:00+00:00,Domestic,2022,10,2022-10-02 00:00:00+00:00
+56.0,Male,Black,Open,,Handgun,12900 DEATON HILL DR,35.370771,-80.748344,University City,,Other/Unknown,2022,9,2022-09-23 00:00:00+00:00
+31.0,Male,Black,Cleared by Arrest,,Shotgun,6400 ALBEMARLE RD,35.202991,-80.73875,Hickory Grove,2022-12-09 00:00:00+00:00,Argument,2022,9,2022-09-23 00:00:00+00:00
+29.0,Male,White,Open,,Handgun,12400 S TRYON ST,35.106541,-80.980752,University City,,Other/Unknown,2022,9,2022-09-22 00:00:00+00:00
+18.0,Male,Hispanic,Open,,Handgun,4500 ROSE RIDGE PL,35.196162,-80.89339,Westover,2022-09-15 00:00:00+00:00,Drugs,2022,8,2022-08-30 00:00:00+00:00
+20.0,Male,Hispanic,Open,,Handgun,4500 ROSE RIDGE PL,35.196162,-80.89339,Westover,2022-09-15 00:00:00+00:00,Drugs,2022,8,2022-08-30 00:00:00+00:00
+,Male,White,Cleared by Arrest,,Handgun,1400 SHARON RD W,35.119058,-80.879686,Steele Creek,2022-08-30 00:00:00+00:00,Robbery,2022,8,2022-08-29 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Handgun,5000 CHERRYCREST LN,35.149404,-80.88252,Steele Creek,2023-08-28 00:00:00+00:00,Other/Unknown,2022,8,2022-08-27 00:00:00+00:00
+33.0,Male,Black,Open,,Handgun,1100 W SUGAR CREEK RD,35.275338,-80.793494,North Tryon,2022-08-24 00:00:00+00:00,Argument,2022,8,2022-08-24 00:00:00+00:00
+25.0,Male,Black,Open,,Handgun,600 SAWYERS MILL RD,35.343027,-80.703198,University City,2022-08-24 00:00:00+00:00,Other/Unknown,2022,8,2022-08-23 00:00:00+00:00
+35.0,Male,Black,Open,,Firearm,3800 MARVIN RD,35.192391,-80.799315,Providence,,Argument,2022,8,2022-08-22 00:00:00+00:00
+26.0,Male,Black,Open,,Firearm,8000 S TRYON ST,35.144136,-80.928464,Steele Creek,,Other/Unknown,2022,8,2022-08-18 00:00:00+00:00
+22.0,Male,Black,Open,,Handgun,7700 S TRYON ST,35.14764,-80.925913,Steele Creek,,Other/Unknown,2022,8,2022-08-13 00:00:00+00:00
+27.0,Male,Black,Open,,Handgun,1700 SUMTER AV,35.240302,-80.861398,Metro,,Other/Unknown,2022,8,2022-08-13 00:00:00+00:00
+23.0,Male,Black,Open,,Firearm,7300 W W T HARRIS BV,35.34872,-80.849091,North,,Other/Unknown,2022,8,2022-08-13 00:00:00+00:00
+,Male,Black,Cleared by Arrest,,Handgun,3100 SOUTHWEST BV,35.264047,-80.867242,Metro,2022-09-19 00:00:00+00:00,Other/Unknown,2022,8,2022-08-11 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Handgun,8900 AVEBURY DR,35.288677,-80.725066,University City,2023-03-06 00:00:00+00:00,Robbery,2022,8,2022-08-05 00:00:00+00:00
+31.0,Male,White,Exceptionally Cleared,,Handgun,3100 NOBLES AV,35.209582,-80.913917,Westover,2022-08-05 00:00:00+00:00,Domestic,2022,8,2022-08-03 00:00:00+00:00
+28.0,Male,White,Open,,Handgun,8300 OLD STATESVILLE RD,35.335302,-80.825096,North,,Other/Unknown,2022,8,2022-08-01 00:00:00+00:00
+28.0,Male,Black,Open,,Handgun,4800 WALLINGFORD ST,35.180969,-80.883591,Westover,2022-09-14 00:00:00+00:00,Argument,2022,7,2022-07-31 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,2200 MALLARD HIGHLANDS DR,35.333605,-80.738712,University City,2022-08-22 00:00:00+00:00,Drugs,2022,7,2022-07-27 00:00:00+00:00
+60.0,Male,White,Open,,Physical,4400 RANDOLPH RD,35.178115,-80.800904,Providence,,Argument,2022,7,2022-07-24 00:00:00+00:00
+35.0,Male,Black,Open,,Handgun,3400 QUEEN CITY DR,35.240377,-80.920938,Freedom,2022-07-26 00:00:00+00:00,Robbery,2022,7,2022-07-24 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,5600 SHARON POINTE RD,35.233387,-80.738069,Hickory Grove,2022-07-23 00:00:00+00:00,Domestic,2022,7,2022-07-22 00:00:00+00:00
+48.0,Male,Black,Open,,Handgun,3000 REID AV,35.209236,-80.898385,Westover,2022-07-20 00:00:00+00:00,Robbery,2022,7,2022-07-19 00:00:00+00:00
+29.0,Male,Black,Open,,Handgun,7300 E INDEPENDENCE BV,35.162612,-80.739408,Independence,,Other/Unknown,2022,7,2022-07-17 00:00:00+00:00
+22.0,Male,Black,Open,,Handgun,9500 UNIVERSITY CITY BV,35.305861,-80.724234,University City,,Other/Unknown,2022,7,2022-07-16 00:00:00+00:00
+38.0,Male,Black,Cleared by Arrest,,Handgun,6400 N TRYON ST,35.274807,-80.766811,North Tryon,2023-05-30 00:00:00+00:00,Other/Unknown,2022,7,2022-07-16 00:00:00+00:00
+23.0,Male,Black,Open,,,1100 LONG PAW LN,35.303365,-80.962087,Freedom,,Other/Unknown,2022,7,2022-07-14 00:00:00+00:00
+48.0,Female,White,Cleared by Arrest,,Handgun,9600 UNIVERSITY CITY BV,35.305861,-80.724234,University City,2022-12-27 00:00:00+00:00,Robbery,2022,7,2022-07-13 00:00:00+00:00
+17.0,Male,Hispanic,Cleared by Arrest,,Handgun,3900 SOFLEY RD,35.263847,-80.801521,North Tryon,2022-11-23 00:00:00+00:00,Drugs,2022,7,2022-07-07 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,1700 CAMP GREENE ST,35.235925,-80.880565,Metro,2022-07-26 00:00:00+00:00,Robbery,2022,7,2022-07-05 00:00:00+00:00
+27.0,Male,Black,Open,,Handgun,9200 WRIGHT HILL RD,35.327397,-80.739853,University City,,Other/Unknown,2022,7,2022-07-05 00:00:00+00:00
+18.0,Male,Black,Open,,Handgun,6000 BENNETTSVILLE LN,35.302659,-80.798934,University City,,Other/Unknown,2022,6,2022-06-27 00:00:00+00:00
+34.0,Male,White,Open,,Firearm,1600 MERRY OAKS RD,35.216066,-80.786118,Eastway,,Other/Unknown,2022,6,2022-06-27 00:00:00+00:00
+30.0,Male,Hispanic,Exceptionally Cleared,,Handgun,7300 NEAL RD,35.293628,-80.782628,University City,2022-10-13 00:00:00+00:00,Argument,2022,6,2022-06-26 00:00:00+00:00
+61.0,Female,Black,Cleared by Arrest,,Handgun,4100 DINGLEWOOD AV,35.248928,-80.789452,North Tryon,2022-11-09 00:00:00+00:00,Other/Unknown,2022,6,2022-06-25 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,1000 MARGARET BROWN ST,35.23378,-80.85391,Central,2022-07-19 00:00:00+00:00,Argument,2022,6,2022-06-24 00:00:00+00:00
+16.0,Male,Hispanic,Cleared by Arrest,,Handgun,300 BRANCHVIEW DR,35.137438,-80.890621,Steele Creek,2022-08-18 00:00:00+00:00,Argument,2022,6,2022-06-21 00:00:00+00:00
+35.0,Male,White,Cleared by Arrest,,Physical,3100 HEATHSTEAD PL,35.129381,-80.831714,South,2022-08-11 00:00:00+00:00,Other/Unknown,2022,6,2022-06-20 00:00:00+00:00
+55.0,Male,White,Cleared by Arrest by Another Agency,,Handgun,4100 GLENWOOD DR,35.254907,-80.889513,Metro,2022-06-13 00:00:00+00:00,Argument,2022,6,2022-06-11 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,6400 TUCKASEEGEE RD,35.244361,-80.932037,Freedom,2023-03-10 00:00:00+00:00,Other/Unknown,2022,6,2022-06-08 00:00:00+00:00
+17.0,Male,Hispanic,Cleared by Arrest,,Firearm,5700 LEAKE ST,35.207584,-80.917419,Westover,2022-06-08 00:00:00+00:00,Drugs,2022,6,2022-06-04 00:00:00+00:00
+20.0,Male,Black,Open,,Handgun,900 BROOKSHIRE FR,35.224863,-80.82861,Central,,Other/Unknown,2022,6,2022-06-04 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Handgun,7900 PHILADELPHIA CT,35.352395,-80.858885,North,2022-09-19 00:00:00+00:00,Domestic,2022,6,2022-06-03 00:00:00+00:00
+67.0,Male,Black,Open,,Blunt Trauma,4500 SUNSET RD,35.306846,-80.851515,North,,Other/Unknown,2022,6,2022-06-01 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Rifle,5200 CENTRAL AV,35.209868,-80.757146,Eastway,2022-07-27 00:00:00+00:00,Argument,2022,5,2022-05-30 00:00:00+00:00
+33.0,Male,Black,Open,,Handgun,1100 DEEP ROCK CR,35.135254,-80.890567,Steele Creek,,Argument,2022,5,2022-05-30 00:00:00+00:00
+16.0,Male,Hispanic,Cleared by Arrest,,Handgun,8900 FIRST RUN CT,35.230913,-80.68189,Hickory Grove,2022-12-01 00:00:00+00:00,Drugs,2022,5,2022-05-29 00:00:00+00:00
+26.0,Male,Hispanic,Open,,Handgun,300 BLACKHAWK RD,35.273348,-80.769651,North Tryon,,Other/Unknown,2022,5,2022-05-19 00:00:00+00:00
+44.0,Male,Black,Open,,Cutting Instrument,200 E SUGAR CREEK RD,35.255953,-80.793901,North Tryon,,Other/Unknown,2022,5,2022-05-18 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest,,Handgun,3800 MARVIN RD,35.192391,-80.799315,Providence,2022-05-24 00:00:00+00:00,Other/Unknown,2022,5,2022-05-15 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest,,Handgun,4700 BEECH CREST PL,35.34716,-80.813348,North,2022-05-23 00:00:00+00:00,Robbery,2022,5,2022-05-14 00:00:00+00:00
+,Unknown,Other/Unknown,Open,,Handgun,500 BROOKHILL RD,35.208815,-80.869147,Westover,,Other/Unknown,2022,5,2022-05-13 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Firearm,3600 AVALON AV,35.246693,-80.885433,Metro,2022-09-01 00:00:00+00:00,Other/Unknown,2022,5,2022-05-12 00:00:00+00:00
+29.0,Male,Black,Open,,Handgun,1100 DEEP ROCK CR,35.135254,-80.890567,Steele Creek,,Drugs,2022,5,2022-05-08 00:00:00+00:00
+41.0,Male,Hispanic,Cleared by Arrest,,Physical,6300 COUNTRYSIDE DR,35.273348,-80.769651,North Tryon,2022-07-25 00:00:00+00:00,Argument,2022,5,2022-05-04 00:00:00+00:00
+,Male,Black,Cleared by Arrest,,Firearm,300 W WOODLAWN RD,35.180484,-80.88845,Westover,2022-05-19 00:00:00+00:00,Other/Unknown,2022,4,2022-04-30 00:00:00+00:00
+21.0,Male,Black,Exceptionally Cleared,,Firearm,700 MONTANA DR,35.265889,-80.873945,Metro,2022-07-05 00:00:00+00:00,Argument,2022,4,2022-04-29 00:00:00+00:00
+23.0,Male,Black,Exceptionally Cleared,,Firearm,700 MONTANA DR,35.265889,-80.873945,Metro,2022-07-05 00:00:00+00:00,Argument,2022,4,2022-04-29 00:00:00+00:00
+29.0,Male,Black,Open,,Handgun,3000 MARKLAND DR,35.215615,-80.911289,Westover,,Other/Unknown,2022,4,2022-04-21 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,7800 RIDING TRAIL RD,35.197433,-80.731383,Hickory Grove,2022-05-25 00:00:00+00:00,Argument,2022,4,2022-04-21 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,9900 NORTHLAKE CENTRE PY,35.350035,-80.85692,North,2022-04-30 00:00:00+00:00,Argument,2022,4,2022-04-20 00:00:00+00:00
+39.0,Male,White,Cleared by Arrest,,Handgun,1400 METALS DR,35.272155,-80.808517,North Tryon,2023-04-15 00:00:00+00:00,Other/Unknown,2022,4,2022-04-17 00:00:00+00:00
+62.0,Female,White,Cleared by Arrest,,Screwdriver,3100 SLOAN DR,35.241853,-80.921087,Freedom,2022-04-19 00:00:00+00:00,Argument,2022,4,2022-04-15 00:00:00+00:00
+33.0,Male,Black,Open,,Firearm,6800 FARTHINGTON CR,35.148143,-80.885135,Steele Creek,,Other/Unknown,2022,4,2022-04-10 00:00:00+00:00
+54.0,Male,Black,Cleared by Arrest,,Knife,4500 SHARON CHASE DR,35.23213,-80.744584,Hickory Grove,2022-05-27 00:00:00+00:00,Other/Unknown,2022,4,2022-04-09 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Handgun,900 FRANKLIN AV,35.251664,-80.828518,Metro,2022-03-31 00:00:00+00:00,Other/Unknown,2022,3,2022-03-29 00:00:00+00:00
+39.0,Male,Hispanic,Open,,Handgun,2700 CROSS POINT CR,35.154126,-80.729597,Independence,,Other/Unknown,2022,3,2022-03-25 00:00:00+00:00
+35.0,Male,Black,Cleared by Arrest,,Firearm,3600 MARVIN RD,35.19333,-80.799908,Providence,2022-04-01 00:00:00+00:00,Other/Unknown,2022,3,2022-03-21 00:00:00+00:00
+48.0,Male,Hispanic,Cleared by Arrest,,Physical,5700 E W T HARRIS BV,35.238133,-80.737273,Hickory Grove,2022-03-23 00:00:00+00:00,Argument,2022,3,2022-03-19 00:00:00+00:00
+14.0,Male,Black,Open,,Handgun,2900 BALTIMORE AV,35.204043,-80.873996,Westover,,Other/Unknown,2022,3,2022-03-15 00:00:00+00:00
+58.0,Male,Black,Cleared by Arrest,,Handgun,3100 AVALON AV,35.243271,-80.877529,Metro,2022-03-22 00:00:00+00:00,Argument,2022,3,2022-03-14 00:00:00+00:00
+2.0,Male,Other/Unknown,Cleared by Arrest,,Physical,6200 PARK RD,35.151574,-80.848745,South,2022-08-16 00:00:00+00:00,Domestic,2022,3,2022-03-12 00:00:00+00:00
+48.0,Male,White,Cleared by Arrest,,Handgun,10700 HILLGROVE LN,35.148037,-80.973857,Steele Creek,2022-09-13 00:00:00+00:00,Other/Unknown,2022,3,2022-03-05 00:00:00+00:00
+66.0,Male,White,Cleared by Arrest,,Handgun,600 GLASGOW RD,35.27549,-80.945215,Freedom,2022-02-24 00:00:00+00:00,Domestic,2022,2,2022-02-24 00:00:00+00:00
+15.0,Male,Other/Unknown,Cleared by Arrest,,Handgun,6700 MALLARD PARK DR,35.30663,-80.79468,University City,2022-04-05 00:00:00+00:00,Drugs,2022,2,2022-02-18 00:00:00+00:00
+,Male,Black,Cleared by Arrest,,Rifle,1500 LASALLE ST,35.261222,-80.845026,Metro,2022-03-10 00:00:00+00:00,Argument,2022,2,2022-02-15 00:00:00+00:00
+36.0,Male,Black,Open,,Handgun,1900 MARITA DR,35.289164,-80.960598,Freedom,2022-09-19 00:00:00+00:00,Other/Unknown,2022,2,2022-02-13 00:00:00+00:00
+,Female,Black,Cleared by Arrest,Intimate Partner,Shotgun,1600 SWAN DR,35.318834,-80.90563,North,2022-02-16 00:00:00+00:00,Domestic,2022,2,2022-02-13 00:00:00+00:00
+41.0,Male,Hispanic,Cleared by Arrest,,Handgun,500 W TRADE ST,35.230591,-80.847022,Central,2022-03-17 00:00:00+00:00,Argument,2022,2,2022-02-11 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest,,Vehicle,10300 OLD CONCORD RD,35.304228,-80.722965,University City,2022-02-25 00:00:00+00:00,Other/Unknown,2022,2,2022-02-07 00:00:00+00:00
+23.0,Male,Black,Open,,Firearm,800 LEIGH AV,35.2406,-80.809521,Eastway,2022-09-14 00:00:00+00:00,Drugs,2022,1,2022-01-29 00:00:00+00:00
+50.0,Male,Black,Cleared by Arrest,,Handgun,3700 N TRYON ST,35.254268,-80.803902,North Tryon,2022-01-30 00:00:00+00:00,Argument,2022,1,2022-01-29 00:00:00+00:00
+47.0,Male,Black,Cleared by Arrest,,Vehicle,6400 TUCKASEEGEE RD,35.244361,-80.932037,Freedom,2022-01-12 00:00:00+00:00,Other/Unknown,2022,1,2022-01-11 00:00:00+00:00
+28.0,Female,Black,Cleared by Arrest,,Vehicle,4300 STATESVILLE RD,35.278233,-80.834517,North,2022-02-02 00:00:00+00:00,Other/Unknown,2022,1,2022-01-03 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Firearm,2200 BEATTIES FORD RD,35.265332,-80.854224,Metro,2022-02-10 00:00:00+00:00,Argument,2021,12,2021-12-25 00:00:00+00:00
+18.0,Male,Hispanic,Cleared by Arrest,,Firearm,1600 DEERGREEN LN,35.316954,-80.712151,University City,2022-01-13 00:00:00+00:00,Robbery,2021,12,2021-12-23 00:00:00+00:00
+47.0,Female,Black,Cleared by Arrest,Intimate Partner,Handgun,1300 LONG GRASS CT,35.292098,-80.884568,North,2021-12-20 00:00:00+00:00,Domestic,2021,12,2021-12-20 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Firearm,1100 GOLD RUSH BV,35.311641,-80.719394,University City,2022-12-14 00:00:00+00:00,Other/Unknown,2021,12,2021-12-20 00:00:00+00:00
+0.0,Male,Black,Cleared by Arrest,,Physical,9600 CORBETT SQUARE LN,35.324487,-80.963455,North,2021-12-22 00:00:00+00:00,Domestic,2021,12,2021-12-17 00:00:00+00:00
+46.0,Male,Black,Cleared by Arrest,,Firearm,3500 S TRYON ST,35.194941,-80.877928,Westover,2022-01-03 00:00:00+00:00,Argument,2021,12,2021-12-14 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,5900 QUERCUS COVE CT,35.164729,-80.908038,Steele Creek,2022-02-03 00:00:00+00:00,Drugs,2021,12,2021-12-10 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Handgun,8600 SWANK PL,35.362353,-80.857362,North,2022-01-26 00:00:00+00:00,Other/Unknown,2021,12,2021-12-07 00:00:00+00:00
+41.0,Male,Hispanic,Cleared by Arrest,,Handgun,4900 N GRAHAM ST,35.281793,-80.80483,North Tryon,2022-01-25 00:00:00+00:00,Other/Unknown,2021,12,2021-12-06 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest,,Handgun,1700 HARLAND ST,35.303341,-80.910983,North,2021-11-30 00:00:00+00:00,Argument,2021,11,2021-11-28 00:00:00+00:00
+21.0,Female,Black,Cleared by Arrest,Intimate Partner,Handgun,6200 ROBUR CT,35.314378,-80.829482,North,2021-11-30 00:00:00+00:00,Domestic,2021,11,2021-11-24 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest,,Firearm,1500 N TRYON ST,35.23734,-80.829452,Metro,2021-12-09 00:00:00+00:00,Argument,2021,11,2021-11-12 00:00:00+00:00
+35.0,Male,Hispanic,Cleared by Arrest,,Handgun,1100 W SUGAR CREEK RD,35.275338,-80.793494,North Tryon,2021-11-11 00:00:00+00:00,Other/Unknown,2021,11,2021-11-08 00:00:00+00:00
+17.0,Male,Hispanic,Open,,Firearm,8500 N TRYON ST,35.303235,-80.751401,University City,,Other/Unknown,2021,11,2021-11-06 00:00:00+00:00
+17.0,Male,Hispanic,Cleared by Arrest,,Handgun,5100 MCALPINE GLEN DR,35.193547,-80.706478,Independence,2021-11-24 00:00:00+00:00,Other/Unknown,2021,11,2021-11-03 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest,,Firearm,8200 UNIVERSITY CITY BV,35.293641,-80.748001,University City,2021-10-30 00:00:00+00:00,Argument,2021,10,2021-10-30 00:00:00+00:00
+41.0,Male,Black,Cleared by Arrest,,Handgun,300 W CARSON BV,35.221387,-80.853876,Central,2021-10-25 00:00:00+00:00,Argument,2021,10,2021-10-24 00:00:00+00:00
+46.0,Male,Black,Cleared by Arrest,,Handgun,1200 S CALDWELL ST,35.215938,-80.850233,Providence,2021-10-22 00:00:00+00:00,Argument,2021,10,2021-10-21 00:00:00+00:00
+40.0,Female,Other/Unknown,Cleared by Arrest,,Handgun,1400 SPRING ST,35.245482,-80.844184,Metro,2021-12-01 00:00:00+00:00,Argument,2021,10,2021-10-20 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Handgun,1500 REMOUNT RD,35.215091,-80.882679,Westover,2021-12-09 00:00:00+00:00,Other/Unknown,2021,10,2021-10-17 00:00:00+00:00
+29.0,Male,Black,Open,,Handgun,4500 WYNBROOK WY,35.28065,-80.818023,North,,Other/Unknown,2021,10,2021-10-17 00:00:00+00:00
+42.0,Male,Black,Cleared by Arrest,,Handgun,6900 AULTON LINK CT,35.31335,-80.821482,North,2021-12-08 00:00:00+00:00,Robbery,2021,10,2021-10-17 00:00:00+00:00
+30.0,Female,Black,Cleared by Arrest,Intimate Partner,Cutting Instrument,7200 WINERY LN,35.20185,-80.718788,Hickory Grove,2021-11-02 00:00:00+00:00,Domestic,2021,10,2021-10-13 00:00:00+00:00
+15.0,Male,Black,Cleared by Arrest,,Handgun,600 FAIRWOOD AV,35.204043,-80.873996,Westover,2021-11-16 00:00:00+00:00,Other/Unknown,2021,10,2021-10-12 00:00:00+00:00
+30.0,Female,White,Cleared by Arrest,,Cutting Instrument & Strange Lation,1800 J JULIAN LN,35.247994,-80.906739,Freedom,2021-10-13 00:00:00+00:00,Robbery,2021,10,2021-10-12 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,1700 FLAT RIVER DR,35.317284,-80.773578,University City,2021-10-11 00:00:00+00:00,Drugs,2021,10,2021-10-10 00:00:00+00:00
+46.0,Male,Hispanic,Open,,Handgun,10800 SOUTHERN LOOP BV,35.113735,-80.906343,Steele Creek,,Robbery,2021,10,2021-10-09 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Firearm,3900 FARMINGTON RIDGE PY,35.302208,-80.680749,University City,2021-10-18 00:00:00+00:00,Drugs,2021,10,2021-10-05 00:00:00+00:00
+56.0,Female,Black,Cleared by Arrest,,Cutting Instrument,2000 VINTON ST,-80.853608,-80.853608,Metro,2021-10-05 00:00:00+00:00,Drugs,2021,10,2021-10-04 00:00:00+00:00
+35.0,Female,Black,Cleared by Arrest,,Handgun,2600 CLYDESDALE TR,35.241426,-80.871902,Metro,2021-12-02 00:00:00+00:00,Other/Unknown,2021,10,2021-10-01 00:00:00+00:00
+33.0,Male,Black,Open,,Handgun,2900 FORESTBROOK DR,35.245046,-80.91801,Freedom,,Other/Unknown,2021,9,2021-09-18 00:00:00+00:00
+17.0,Male,Black,Open,,Shotgun,1500 PRESSLEY RD,35.196771,-80.892042,Westover,,Other/Unknown,2021,9,2021-09-12 00:00:00+00:00
+18.0,Male,Other/Unknown,Exceptionally Cleared,,Firearm,1700 WEST BV,35.215803,-80.88512,Westover,2021-09-23 00:00:00+00:00,Drugs,2021,9,2021-09-08 00:00:00+00:00
+3.0,Male,Black,Cleared by Arrest,,Firearm,2400 RICHARD ROZZELLE DR,35.33336,-80.969233,North,2021-11-24 00:00:00+00:00,Other/Unknown,2021,9,2021-09-07 00:00:00+00:00
+27.0,Male,White,Cleared by Arrest,,Cutting Instrument,6300 ALBEMARLE RD,35.202991,-80.73875,Hickory Grove,2021-09-10 00:00:00+00:00,Other/Unknown,2021,9,2021-09-06 00:00:00+00:00
+29.0,Female,White,Exceptionally Cleared,,Blunt Trauma,400 E 22ND ST,-80.82076,-80.82076,Eastway,2021-12-29 00:00:00+00:00,Other/Unknown,2021,9,2021-09-06 00:00:00+00:00
+16.0,Male,Black,Cleared by Arrest,,Firearm,9600 TRINITY RD,35.327126,-80.858549,North,2021-09-05 00:00:00+00:00,Other/Unknown,2021,9,2021-09-05 00:00:00+00:00
+58.0,Male,Black,Cleared by Arrest,,Rifle,20000 S I-85 HY,35.273395,-80.831476,North,2021-08-28 00:00:00+00:00,Argument,2021,8,2021-08-28 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Handgun,1800 TARTAN CT,35.176708,-80.767369,Independence,2021-08-26 00:00:00+00:00,Robbery,2021,8,2021-08-23 00:00:00+00:00
+54.0,Male,Black,Cleared by Arrest,,Handgun,2100 BROOKSVALE ST,35.212083,-80.921758,Westover,2021-09-08 00:00:00+00:00,Argument,2021,8,2021-08-21 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest,,Handgun,1100 W SUGAR CREEK RD,35.275338,-80.793494,North Tryon,2021-09-15 00:00:00+00:00,Other/Unknown,2021,8,2021-08-14 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Rifle,7600 HOLLISWOOD CT,35.14927,-80.924155,Steele Creek,2021-09-21 00:00:00+00:00,Drugs,2021,8,2021-08-06 00:00:00+00:00
+18.0,Male,Black,Open,,Firearm,3100 AVALON AV,35.243271,-80.877529,Metro,,Other/Unknown,2021,7,2021-07-26 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest,,Handgun,1400 PRESSLEY RD,35.196162,-80.89339,Westover,2023-08-31 00:00:00+00:00,Drugs,2021,7,2021-07-21 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest,,Handgun,1100 W SUGAR CREEK RD,35.275338,-80.793494,North Tryon,2021-07-30 00:00:00+00:00,Other/Unknown,2021,7,2021-07-18 00:00:00+00:00
+25.0,Male,Black,Open,,Handgun,9000 NATIONS FORD RD,35.135539,-80.891849,Steele Creek,,Other/Unknown,2021,7,2021-07-15 00:00:00+00:00
+27.0,Male,Black,Cleared by Arrest,,Handgun,8000 HARRIS STATION BV,35.274548,-80.729002,University City,2021-09-29 00:00:00+00:00,Drugs,2021,7,2021-07-13 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest,,Handgun,6200 TURTLE NECK LN,35.215051,-80.705103,Hickory Grove,2021-07-29 00:00:00+00:00,Argument,2021,7,2021-07-07 00:00:00+00:00
+32.0,Female,Black,Open,,Rifle,300 W WOODLAWN RD,35.180484,-80.88845,Westover,,Other/Unknown,2021,7,2021-07-07 00:00:00+00:00
+,Male,Black,Cleared by Arrest,,Rifle,5100 BROOKTREE DR,35.26662,-80.916565,Freedom,2021-07-14 00:00:00+00:00,Argument,2021,7,2021-07-04 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Handgun,3100 BANK ST,35.20119,-80.875668,Westover,2021-07-05 00:00:00+00:00,Gang,2021,7,2021-07-04 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Firearm,1100 MAYFIELD TERRACE DR,35.254231,-80.863599,Metro,2021-06-30 00:00:00+00:00,Other/Unknown,2021,6,2021-06-29 00:00:00+00:00
+31.0,Male,Black,Cleared by Arrest,,Handgun,5300 E INDEPENDENCE BV,35.1875,-80.759837,Independence,2021-06-29 00:00:00+00:00,Argument,2021,6,2021-06-27 00:00:00+00:00
+31.0,Male,White,Cleared by Arrest,,Handgun,5800 WESTPARK DR,35.159594,-80.888321,Steele Creek,2021-06-28 00:00:00+00:00,Robbery,2021,6,2021-06-26 00:00:00+00:00
+43.0,Male,Hispanic,Open,,Handgun,1700 EASTCREST DR,35.212953,-80.794612,Eastway,,Robbery,2021,6,2021-06-20 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Handgun,5300 WATERWOOD ST,35.253575,-80.766632,North Tryon,2025-06-13 00:00:00+00:00,Other/Unknown,2021,6,2021-06-15 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest,,Handgun,2500 N GRAHAM ST,35.252178,-80.826335,Metro,2021-08-10 00:00:00+00:00,Argument,2021,6,2021-06-12 00:00:00+00:00
+42.0,Male,Black,Open,,Handgun,3500 ELLINGTON ST,35.194091,-80.802302,Providence,,Argument,2021,6,2021-06-06 00:00:00+00:00
+57.0,Male,Black,Cleared by Arrest,,Vehicle,3600 BEATTIES FORD RD,35.28284,-80.857334,Metro,2021-06-03 00:00:00+00:00,Robbery,2021,6,2021-06-03 00:00:00+00:00
+21.0,Female,Black,Cleared by Arrest,,Rifle,5500 TWIN BROOK DR,35.31129,-80.825024,North,2023-02-16 00:00:00+00:00,Other/Unknown,2021,5,2021-05-31 00:00:00+00:00
+29.0,Female,Hispanic,Cleared by Arrest,Intimate Partner,Unknown,3300 BISCAYNE DR,35.211802,-80.778015,Eastway,2021-07-16 00:00:00+00:00,Domestic,2021,5,2021-05-29 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Firearm,300 CHARGER CT,35.283117,-80.758754,University City,2021-05-26 00:00:00+00:00,Argument,2021,5,2021-05-24 00:00:00+00:00
+16.0,Male,Black,Open,,Handgun,7700 S TRYON ST,35.14764,-80.925913,Steele Creek,,Other/Unknown,2021,5,2021-05-21 00:00:00+00:00
+4.0,Female,Black,Cleared by Arrest,,Physical,3700 BRADEN DR,35.286669,-80.867989,North,2021-05-21 00:00:00+00:00,Domestic,2021,5,2021-05-21 00:00:00+00:00
+,Male,Black,Open,,Handgun,2500 CELIA AV,35.256089,-80.860235,Metro,,Argument,2021,5,2021-05-17 00:00:00+00:00
+41.0,Male,Black,Cleared by Arrest,,Handgun,1700 FINCHLEY DR,35.243837,-80.780426,North Tryon,2021-05-17 00:00:00+00:00,Argument,2021,5,2021-05-15 00:00:00+00:00
+16.0,Male,Black,Cleared by Arrest,,Handgun,1800 ALLEN ST,35.233447,-80.815009,Eastway,2021-05-14 00:00:00+00:00,Gang,2021,5,2021-05-13 00:00:00+00:00
+22.0,Male,Black,Open,,Handgun,2600 FREEDOM DR,35.235925,-80.880565,Metro,,Other/Unknown,2021,5,2021-05-13 00:00:00+00:00
+16.0,Male,Black,Cleared by Arrest,,Handgun,4400 ROSE RIDGE PL,35.195497,-80.892658,Westover,2021-04-30 00:00:00+00:00,Other/Unknown,2021,4,2021-04-28 00:00:00+00:00
+30.0,Female,Black,Cleared by Arrest,Intimate Partner,Physical,2700 YORKMONT RD,35.189915,-80.925945,Steele Creek,2021-04-24 00:00:00+00:00,Domestic,2021,4,2021-04-24 00:00:00+00:00
+,Male,Black,Cleared by Arrest,,Firearm,9000 ALBEMARLE RD,35.21159,-80.691647,Hickory Grove,2021-04-22 00:00:00+00:00,Robbery,2021,4,2021-04-21 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Handgun,1000 MCARTHUR AV,35.261322,-80.832806,Metro,2021-04-22 00:00:00+00:00,Argument,2021,4,2021-04-20 00:00:00+00:00
+46.0,Male,Black,Open,,Firearm,5200 N SHARON AMITY RD,35.229048,-80.744327,Hickory Grove,,Argument,2021,4,2021-04-18 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Firearm,8500 N TRYON ST,35.303235,-80.751401,University City,2021-04-16 00:00:00+00:00,Other/Unknown,2021,4,2021-04-15 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Handgun,2800 ROSEMONT ST,35.225148,-80.906995,Freedom,2022-08-16 00:00:00+00:00,Argument,2021,4,2021-04-14 00:00:00+00:00
+15.0,Male,Black,Cleared by Arrest,,Firearm,2800 TUCKASEEGEE RD,35.241315,-80.876767,Metro,2021-04-14 00:00:00+00:00,Gang,2021,4,2021-04-10 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest,,Handgun,8700 PARKLAND CR,35.206631,-80.722559,Hickory Grove,2021-05-07 00:00:00+00:00,Other/Unknown,2021,4,2021-04-09 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Firearm,3100 QUEEN CITY DR,35.240429,-80.916642,Freedom,2021-04-20 00:00:00+00:00,Other/Unknown,2021,4,2021-04-04 00:00:00+00:00
+35.0,Male,White,Cleared by Arrest,,Firearm,3400 WASHBURN AV,35.20308,-80.797351,Providence,2021-04-29 00:00:00+00:00,Domestic,2021,4,2021-04-02 00:00:00+00:00
+30.0,Male,Hispanic,Cleared by Arrest,,Handgun,7900 OAK MEADOW CT,35.125151,-80.871183,Steele Creek,2021-04-20 00:00:00+00:00,Other/Unknown,2021,3,2021-03-31 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Handgun,6400 W SUGAR CREEK RD,35.335244,-80.797904,University City,2021-04-05 00:00:00+00:00,Robbery,2021,3,2021-03-29 00:00:00+00:00
+21.0,Female,Black,Cleared by Arrest,,Unknown,3100 FAIRBROOK DR,35.276717,-80.856417,Metro,2021-04-06 00:00:00+00:00,Other/Unknown,2021,3,2021-03-28 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Handgun,3100 FAIRBROOK DR,35.276717,-80.856417,Metro,2021-03-26 00:00:00+00:00,Drugs,2021,3,2021-03-24 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Handgun,3000 TIMBERBROOK DR,35.247849,-80.908981,Freedom,2021-04-02 00:00:00+00:00,Argument,2021,3,2021-03-22 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Rifle,7500 KINGS RIDGE DR,35.140406,-80.877565,Steele Creek,2021-11-12 00:00:00+00:00,Other/Unknown,2021,3,2021-03-15 00:00:00+00:00
+27.0,Male,Black,Cleared by Arrest,,Rifle,7500 KINGS RIDGE DR,35.140406,-80.877565,Steele Creek,2021-11-12 00:00:00+00:00,Other/Unknown,2021,3,2021-03-15 00:00:00+00:00
+25.0,Male,Other/Unknown,Cleared by Arrest,,Firearm,7600 WATERFORD RIDGE DR,35.179701,-80.737005,Independence,2021-09-23 00:00:00+00:00,Robbery,2021,2,2021-02-19 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest,,Handgun,1900 BERRYHILL RD,35.227934,-80.878876,Metro,2021-06-22 00:00:00+00:00,Argument,2021,2,2021-02-19 00:00:00+00:00
+16.0,Male,Black,Open,,Firearm,6600 E W T HARRIS BV,35.231068,-80.729399,Hickory Grove,,Other/Unknown,2021,2,2021-02-06 00:00:00+00:00
+31.0,Male,Black,Cleared by Arrest,,Firearm,5700 WINDY VALLEY DR,35.279502,-80.901123,Freedom,2021-07-22 00:00:00+00:00,Other/Unknown,2021,1,2021-01-31 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Handgun,1300 LASALLE ST,35.260916,-80.842714,Metro,2021-01-30 00:00:00+00:00,Other/Unknown,2021,1,2021-01-29 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Firearm,8000 RIVERBIRCH DR,35.118122,-80.869885,Steele Creek,2021-02-01 00:00:00+00:00,Drugs,2021,1,2021-01-29 00:00:00+00:00
+25.0,Male,Black,Open,,Handgun,7900 S I-77 EXIT 3 RA,35.140929,-80.904537,Steele Creek,,Gang,2021,1,2021-01-28 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,900 W SUGAR CREEK RD,35.270982,-80.794085,North Tryon,2021-01-27 00:00:00+00:00,Robbery,2021,1,2021-01-26 00:00:00+00:00
+21.0,Male,Black,Open,,Firearm,4000 MERLANE DR,35.274041,-80.798529,North Tryon,,Other/Unknown,2021,1,2021-01-24 00:00:00+00:00
+34.0,Male,Black,Open,,Handgun,1500 WEST BV,35.216741,-80.880118,Westover,,Other/Unknown,2021,1,2021-01-05 00:00:00+00:00
+26.0,Female,White,Cleared by Arrest,Intimate Partner,Vehicle,2000 THE PLAZA,35.228698,-80.808775,Eastway,2021-01-15 00:00:00+00:00,Domestic,2021,1,2021-01-04 00:00:00+00:00
+51.0,Male,Black,Cleared by Arrest,,Knife,1600 LEDSON CT,35.29496,-80.962806,Freedom,2020-12-30 00:00:00+00:00,Argument,2020,12,2020-12-28 00:00:00+00:00
+,Male,Hispanic,Open,,Knife,9500 NEWELL-HICKORY GROVE RD,35.264716,-80.735334,University City,,Other/Unknown,2020,12,2020-12-28 00:00:00+00:00
+16.0,Female,Hispanic,Open,,Firearm,6600 OLDE SAVANNAH RD,35.204709,-80.698703,Hickory Grove,,Other/Unknown,2020,12,2020-12-24 00:00:00+00:00
+13.0,Female,Hispanic,Open,,Firearm,6600 OLDE SAVANNAH RD,35.204709,-80.698703,Hickory Grove,,Other/Unknown,2020,12,2020-12-24 00:00:00+00:00
+50.0,Female,Black,Exceptionally Cleared,,Handgun,10100 WOODBERRY TRAIL LN,35.323358,-80.738292,University City,2021-02-25 00:00:00+00:00,Other/Unknown,2020,12,2020-12-23 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest,,Firearm,3100 FAIRBROOK DR,35.276717,-80.856417,Metro,2021-02-25 00:00:00+00:00,Argument,2020,12,2020-12-22 00:00:00+00:00
+24.0,Male,Black,Open,,Handgun,1100 MCALWAY RD,35.192742,-80.791733,Providence,,Other/Unknown,2020,12,2020-12-22 00:00:00+00:00
+31.0,Male,Hispanic,Cleared by Arrest,,Rifle,5800 FARM POND LN,35.20014,-80.739058,Hickory Grove,2021-01-02 00:00:00+00:00,Argument,2020,12,2020-12-21 00:00:00+00:00
+31.0,Male,Hispanic,Cleared by Arrest,,Vehicle,5200 VALCOURT RD,35.340068,-80.863675,North,2021-12-08 00:00:00+00:00,Other/Unknown,2020,12,2020-12-17 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Firearm,7100 RED BUD CR,35.297106,-80.926239,Freedom,2020-12-18 00:00:00+00:00,Gang,2020,12,2020-12-13 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest,,Firearm,1700 CAROWAY ST,35.314218,-80.712049,University City,2020-12-23 00:00:00+00:00,Argument,2020,12,2020-12-13 00:00:00+00:00
+36.0,Male,Black,Open,,Handgun,7800 ANDOVER WOODS DR,35.12509,-80.869278,Steele Creek,,Robbery,2020,12,2020-12-12 00:00:00+00:00
+46.0,Male,Hispanic,Cleared by Arrest,,Handgun,5700 ELECTRA LN,35.182309,-80.751855,Independence,2020-12-02 00:00:00+00:00,Robbery,2020,11,2020-11-30 00:00:00+00:00
+48.0,Male,Black,Cleared by Arrest,,Firearm,2800 BUSTLEHEAD CT,35.325939,-80.69325,University City,2020-12-17 00:00:00+00:00,Argument,2020,11,2020-11-29 00:00:00+00:00
+42.0,Male,Black,Cleared by Arrest,Intimate Partner,Handgun,2400 ROZZELLES FERRY RD,35.245424,-80.866044,Metro,2020-11-27 00:00:00+00:00,Domestic,2020,11,2020-11-27 00:00:00+00:00
+60.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,300 S GARDNER AV,35.245424,-80.866044,Metro,2020-12-29 00:00:00+00:00,Drugs,2020,11,2020-11-26 00:00:00+00:00
+16.0,Male,Black,Cleared by Arrest,,Handgun,3000 REID AV,35.209236,-80.898385,Westover,2020-11-25 00:00:00+00:00,Other/Unknown,2020,11,2020-11-20 00:00:00+00:00
+59.0,Female,Black,Cleared by Arrest,,,9400 S TRYON ST,35.132237,-80.940614,Steele Creek,2020-11-11 00:00:00+00:00,Other/Unknown,2020,11,2020-11-11 00:00:00+00:00
+16.0,Male,Hispanic,Open,,Firearm,100 ORCHARD TRACE LN,35.281109,-80.766606,North Tryon,,Other/Unknown,2020,11,2020-11-07 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,9700 CAMPUS WALK LN,35.313487,-80.726367,University City,2020-12-01 00:00:00+00:00,Drugs,2020,11,2020-11-06 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest,,Handgun,300 MCCULLOUGH DR,35.301525,-80.756386,University City,2020-11-25 00:00:00+00:00,Other/Unknown,2020,11,2020-11-04 00:00:00+00:00
+26.0,Male,Black,Exceptionally Cleared,,Shotgun,6200 WINGED ELM CT,35.198371,-80.750014,Independence,2021-02-11 00:00:00+00:00,Other/Unknown,2020,10,2020-10-30 00:00:00+00:00
+41.0,Male,Black,Cleared by Arrest,,Handgun,5300 PRINCESS ST,35.284787,-80.798418,North Tryon,2020-12-15 00:00:00+00:00,Other/Unknown,2020,10,2020-10-28 00:00:00+00:00
+30.0,Male,Black,Open,,Handgun,1700 PEGRAM ST,35.231885,-80.814727,Eastway,,Other/Unknown,2020,10,2020-10-27 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Handgun,800 POTENZA DR,35.323908,-80.746864,University City,2020-11-02 00:00:00+00:00,Other/Unknown,2020,10,2020-10-24 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Handgun,800 FARMHURST DR,35.146618,-80.893357,Steele Creek,2020-10-22 00:00:00+00:00,Drugs,2020,10,2020-10-21 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Handgun,2100 KILBORNE DR,35.227044,-80.773639,Eastway,2020-10-20 00:00:00+00:00,Other/Unknown,2020,10,2020-10-19 00:00:00+00:00
+27.0,Female,Black,Cleared by Arrest,,Handgun,2100 KILBORNE DR,35.227044,-80.773639,Eastway,2020-10-20 00:00:00+00:00,Other/Unknown,2020,10,2020-10-19 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest,,Handgun,900 N COLLEGE ST,35.232917,-80.832622,Central,2020-10-21 00:00:00+00:00,Other/Unknown,2020,10,2020-10-16 00:00:00+00:00
+41.0,Male,Black,Open,,Firearm,2600 CLYDESDALE TR,35.241426,-80.871902,Metro,,Other/Unknown,2020,10,2020-10-13 00:00:00+00:00
+58.0,Male,Black,Cleared by Arrest,,Handgun,1200 CAMPUS ST,35.254124,-80.857513,Metro,2020-10-14 00:00:00+00:00,Argument,2020,10,2020-10-12 00:00:00+00:00
+21.0,Male,Black,Open,,Firearm,5500 W W T HARRIS BV,35.332791,-80.813863,North,,Other/Unknown,2020,10,2020-10-12 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Knife,5300 CHEVAL PL,35.215722,-80.757433,Eastway,2020-10-10 00:00:00+00:00,Argument,2020,10,2020-10-09 00:00:00+00:00
+47.0,Male,Black,Open,,Firearm,3600 ROZZELLES FERRY RD,35.260838,-80.879978,Metro,,Other/Unknown,2020,10,2020-10-09 00:00:00+00:00
+20.0,Male,Hispanic,Open,,Handgun,400 FALLING WATERS CT,35.288942,-80.755384,University City,,Drugs,2020,10,2020-10-05 00:00:00+00:00
+24.0,Male,Other/Unknown,Cleared by Arrest,,Handgun,1100 FERN AV,35.246099,-80.883898,Metro,2020-10-01 00:00:00+00:00,Argument,2020,10,2020-10-01 00:00:00+00:00
+17.0,Male,Black,Open,,Handgun,7400 N TRYON ST,35.287585,-80.760104,University City,2024-01-03 00:00:00+00:00,Other/Unknown,2020,9,2020-09-30 00:00:00+00:00
+17.0,Male,Hispanic,Cleared by Arrest,,Rifle,6100 N TRYON ST,35.267422,-80.76842,North Tryon,2020-10-15 00:00:00+00:00,Robbery,2020,9,2020-09-27 00:00:00+00:00
+32.0,Female,Hispanic,Cleared by Arrest,Intimate Partner,Handgun,3400 DENSON PL,35.240472,-80.765195,North Tryon,2020-09-18 00:00:00+00:00,Domestic,2020,9,2020-09-10 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Firearm,1700 W TRADE ST,35.240262,-80.858453,Metro,2020-09-16 00:00:00+00:00,Argument,2020,9,2020-09-06 00:00:00+00:00
+19.0,Male,Hispanic,Cleared by Arrest by Another Agency,,Firearm,2800 L D PARKER DR,35.258444,-80.836095,Metro,2020-09-19 00:00:00+00:00,Argument,2020,9,2020-09-04 00:00:00+00:00
+62.0,Female,Asian,Cleared by Arrest,,Knife,3300 TYRONE DR,35.241165,-80.767358,North Tryon,2020-09-18 00:00:00+00:00,Domestic,2020,8,2020-08-23 00:00:00+00:00
+35.0,Male,Black,Cleared by Arrest,,Physical,10200 PINTAIL PL,35.339487,-80.771399,University City,2020-08-24 00:00:00+00:00,Argument,2020,8,2020-08-22 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,5300 FIRELIGHT LN,35.200605,-80.758211,Independence,2020-08-23 00:00:00+00:00,Drugs,2020,8,2020-08-21 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest,,Rifle,7900 NATIONS FORD RD,35.145876,-80.895782,Steele Creek,2020-09-01 00:00:00+00:00,Argument,2020,8,2020-08-18 00:00:00+00:00
+36.0,Female,Black,Cleared by Arrest,,Knife,6200 E W T HARRIS BV,35.233553,-80.732202,Hickory Grove,2020-09-08 00:00:00+00:00,Domestic,2020,8,2020-08-18 00:00:00+00:00
+29.0,Male,Black,Open,,Firearm,2900 REID AV,35.211543,-80.898677,Westover,,Other/Unknown,2020,8,2020-08-16 00:00:00+00:00
+28.0,Male,Black,Open,,Firearm,2900 REID AV,35.211543,-80.898677,Westover,,Other/Unknown,2020,8,2020-08-16 00:00:00+00:00
+22.0,Male,Black,Open,,Firearm,2900 REID AV,35.211543,-80.898677,Westover,,Other/Unknown,2020,8,2020-08-16 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest,,Firearm,7200 WALLACE LN,35.175773,-80.749315,Independence,2020-10-16 00:00:00+00:00,Other/Unknown,2020,8,2020-08-05 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Handgun,7700 S TRYON ST,35.14764,-80.925913,Steele Creek,2020-09-22 00:00:00+00:00,Drugs,2020,8,2020-08-01 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Firearm,5200 NEVIN RD,35.298136,-80.811427,North,2020-07-30 00:00:00+00:00,Robbery,2020,7,2020-07-29 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Firearm,3000 WESTWINDS CT,35.30922,-80.956049,North,2020-08-22 00:00:00+00:00,Domestic,2020,7,2020-07-28 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest,Intimate Partner,Knife,6300 MONTEGO DR,35.24888,-80.748212,North Tryon,2020-07-26 00:00:00+00:00,Domestic,2020,7,2020-07-26 00:00:00+00:00
+63.0,Female,Black,Open,,Handgun,300 W 28TH ST,35.248768,-80.820088,Metro,,Other/Unknown,2020,7,2020-07-25 00:00:00+00:00
+35.0,Male,Black,Cleared by Arrest,,Handgun,4000 WILKINSON BV,35.225148,-80.906995,Freedom,2020-07-25 00:00:00+00:00,Robbery,2020,7,2020-07-24 00:00:00+00:00
+48.0,Male,White,Cleared by Arrest,,Handgun,6000 MCGREGOR DR,35.152246,-80.620217,Hickory Grove,2020-07-23 00:00:00+00:00,Argument,2020,7,2020-07-23 00:00:00+00:00
+27.0,Female,White,Cleared by Arrest,,Firearm,2800 W SUGAR CREEK RD,35.30042,-80.801646,University City,2020-08-04 00:00:00+00:00,Robbery,2020,7,2020-07-21 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest,,Handgun,1700 WEST BV,35.215803,-80.88512,Westover,2020-08-25 00:00:00+00:00,Argument,2020,7,2020-07-21 00:00:00+00:00
+25.0,Male,Black,Open,,Handgun,6200 BALSAM FIR DR,35.198236,-80.747785,Independence,,Other/Unknown,2020,7,2020-07-18 00:00:00+00:00
+23.0,Male,Black,Open,,Firearm,7500 BRAMBLEWOOD DR,35.148319,-80.919662,Steele Creek,,Other/Unknown,2020,7,2020-07-16 00:00:00+00:00
+14.0,Male,Black,Cleared by Arrest,,Firearm,2700 ASHLEY RD,35.226202,-80.890384,Freedom,2020-07-16 00:00:00+00:00,Other/Unknown,2020,7,2020-07-16 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Firearm,10000 MARGIE ANN DR,35.302744,-80.72512,University City,2020-07-31 00:00:00+00:00,Robbery,2020,7,2020-07-12 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Handgun,4000 CUSHMAN ST,35.26973,-80.797868,North Tryon,2020-07-16 00:00:00+00:00,Robbery,2020,7,2020-07-12 00:00:00+00:00
+52.0,Male,Black,Cleared by Arrest,,Handgun,5700 E W T HARRIS BV,35.238133,-80.737273,Hickory Grove,2020-07-14 00:00:00+00:00,Drugs,2020,7,2020-07-11 00:00:00+00:00
+57.0,Male,Black,Cleared by Arrest,,Handgun,1100 COLISEUM DR,35.204369,-80.7929,Eastway,2020-07-09 00:00:00+00:00,Argument,2020,7,2020-07-09 00:00:00+00:00
+52.0,Male,Black,Cleared by Arrest,,Handgun,8800 E W T HARRIS BV,35.202498,-80.725977,Hickory Grove,2020-07-17 00:00:00+00:00,Drugs,2020,7,2020-07-06 00:00:00+00:00
+14.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,3200 BEATTIES FORD RD,35.276758,-80.855389,Metro,2020-07-15 00:00:00+00:00,Robbery,2020,6,2020-06-30 00:00:00+00:00
+34.0,Male,Black,Open,,Firearm,9100 TRINITY RD,35.319983,-80.865059,North,,Other/Unknown,2020,6,2020-06-29 00:00:00+00:00
+44.0,Male,Black,Cleared by Arrest,,Handgun,2700 TUCKASEEGEE RD,35.239855,-80.8761,Metro,2020-07-17 00:00:00+00:00,Argument,2020,6,2020-06-29 00:00:00+00:00
+21.0,Female,Black,Cleared by Arrest,Intimate Partner,Handgun,5300 MONTAGUE ST,35.185608,-80.776115,Providence,2020-06-22 00:00:00+00:00,Domestic,2020,6,2020-06-22 00:00:00+00:00
+39.0,Male,Black,Open,,Firearm,2100 BEATTIES FORD RD,35.262992,-80.854716,Metro,,Other/Unknown,2020,6,2020-06-22 00:00:00+00:00
+31.0,Male,Black,Open,,Firearm,2100 BEATTIES FORD RD,35.262992,-80.854716,Metro,,Other/Unknown,2020,6,2020-06-22 00:00:00+00:00
+24.0,Male,Black,Open,,Firearm,2100 BEATTIES FORD RD,35.262992,-80.854716,Metro,,Other/Unknown,2020,6,2020-06-22 00:00:00+00:00
+29.0,Female,Black,Open,,Firearm,2100 BEATTIES FORD RD,35.262992,-80.854716,Metro,,Other/Unknown,2020,6,2020-06-22 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,1300 VARSITY LN,35.312601,-80.724698,University City,2021-08-11 00:00:00+00:00,Argument,2020,6,2020-06-21 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest,,Handgun,1100 MONA DR,35.253525,-80.834114,Metro,2020-06-21 00:00:00+00:00,Argument,2020,6,2020-06-21 00:00:00+00:00
+28.0,Female,Black,Cleared by Arrest,Intimate Partner,Knife,3500 TAURUS DR,35.206741,-80.759198,Eastway,2020-06-17 00:00:00+00:00,Domestic,2020,6,2020-06-16 00:00:00+00:00
+27.0,Male,Black,Open,,Handgun,5800 MONROE RD,35.186132,-80.7645,Independence,,Other/Unknown,2020,6,2020-06-12 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Handgun,300 SKYLAND AV,35.20029,-80.806259,Providence,2020-09-02 00:00:00+00:00,Other/Unknown,2020,6,2020-06-10 00:00:00+00:00
+24.0,Male,Hispanic,Cleared by Arrest,,Physical,2700 COMMONWEALTH AV,35.213003,-80.801073,Eastway,2020-07-06 00:00:00+00:00,Drugs,2020,6,2020-06-09 00:00:00+00:00
+21.0,Male,Black,Open,,Rifle,6700 NEUHOFF LN,35.339519,-80.802046,North,,Other/Unknown,2020,6,2020-06-06 00:00:00+00:00
+31.0,Male,Black,Cleared by Arrest,,Firearm,3400 OAK ARBOR LN,35.199153,-80.804868,Providence,2020-06-23 00:00:00+00:00,Domestic,2020,6,2020-06-03 00:00:00+00:00
+44.0,Male,Black,Open,,Handgun,6600 RUMPLE RD,35.298582,-80.789532,University City,,Other/Unknown,2020,5,2020-05-24 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Handgun,4500 HOVIS RD,35.262988,-80.896452,Freedom,2020-05-24 00:00:00+00:00,Other/Unknown,2020,5,2020-05-23 00:00:00+00:00
+15.0,Male,White,Cleared by Arrest,,Handgun,4000 BRIARHILL DR,35.236097,-80.75194,North Tryon,2020-05-19 00:00:00+00:00,Robbery,2020,5,2020-05-18 00:00:00+00:00
+39.0,Female,Black,Exceptionally Cleared,Intimate Partner,Knife,300 HOSKINS MILL LN,35.264145,-80.884979,Freedom,2020-05-20 00:00:00+00:00,Domestic,2020,5,2020-05-15 00:00:00+00:00
+41.0,Male,Black,Cleared by Arrest,,Handgun,1500 E SUGAR CREEK RD,35.244091,-80.784264,North Tryon,2020-05-13 00:00:00+00:00,Other/Unknown,2020,5,2020-05-03 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Handgun,2700 CATALINA AV,35.251593,-80.819397,Metro,2020-04-24 00:00:00+00:00,Argument,2020,4,2020-04-24 00:00:00+00:00
+23.0,Male,Asian,Cleared by Arrest,,Handgun,8300 UNIVERSITY RIDGE DR,35.291527,-80.738145,University City,2023-09-26 00:00:00+00:00,Argument,2020,4,2020-04-23 00:00:00+00:00
+41.0,Male,White,Cleared by Arrest,,Handgun,9700 WILLILYN LN,35.238217,-80.989794,Freedom,2020-04-14 00:00:00+00:00,Other/Unknown,2020,4,2020-04-08 00:00:00+00:00
+17.0,Male,Black,Exceptionally Cleared,,Handgun,6400 HEATHERBROOKE AV,35.273374,-80.775201,North Tryon,2023-08-30 00:00:00+00:00,Other/Unknown,2020,4,2020-04-07 00:00:00+00:00
+16.0,Male,Black,Cleared by Arrest,,Handgun,1100 MORNINGSIDE DR,35.212166,-80.801704,Eastway,2020-04-03 00:00:00+00:00,Drugs,2020,4,2020-04-02 00:00:00+00:00
+20.0,Female,White,Cleared by Arrest,,Knife,700 ROLLERTON RD,35.247358,-80.809112,Eastway,2020-04-14 00:00:00+00:00,Argument,2020,3,2020-03-30 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,2200 IRMA ST,35.264566,-80.847897,Metro,2020-04-02 00:00:00+00:00,Robbery,2020,3,2020-03-28 00:00:00+00:00
+64.0,Male,Hispanic,Cleared by Arrest,,Knife,8800 MONT CARMEL LN,35.138165,-80.888751,Steele Creek,2020-03-29 00:00:00+00:00,Domestic,2020,3,2020-03-28 00:00:00+00:00
+20.0,Male,Black,Open,,Rifle,5500 ILFORD ST,35.247944,-80.757977,North Tryon,,Other/Unknown,2020,3,2020-03-22 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Handgun,9000 NATIONS FORD RD,35.135539,-80.891849,Steele Creek,2020-03-24 00:00:00+00:00,Other/Unknown,2020,3,2020-03-18 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest,,Handgun,100 E WOODLAWN RD,35.179031,-80.883476,Westover,2020-03-18 00:00:00+00:00,Argument,2020,3,2020-03-18 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,2800 HOSTA DR,35.298554,-80.804954,North,2020-03-17 00:00:00+00:00,Drugs,2020,3,2020-03-16 00:00:00+00:00
+,Male,Black,Cleared by Arrest,,Firearm,3500 GRIFFITH ST,35.202783,-80.87533,Westover,2020-03-16 00:00:00+00:00,Other/Unknown,2020,3,2020-03-14 00:00:00+00:00
+43.0,Male,Black,Cleared by Arrest,,Handgun,2100 WIT WY,35.292855,-80.73462,University City,2020-03-13 00:00:00+00:00,Drugs,2020,3,2020-03-10 00:00:00+00:00
+19.0,Female,White,Cleared by Arrest,,Handgun,4000 TUCKASEEGEE RD,35.24661,-80.891635,Metro,2020-06-17 00:00:00+00:00,Other/Unknown,2020,3,2020-03-08 00:00:00+00:00
+22.0,Male,Black,Open,,Handgun,1200 SARATOGA DR,35.257047,-80.899041,Freedom,,Other/Unknown,2020,3,2020-03-04 00:00:00+00:00
+55.0,Male,Asian,Cleared by Arrest,,Handgun,8500 KREFELD DR,35.146284,-80.730525,Independence,2020-03-02 00:00:00+00:00,Domestic,2020,3,2020-03-01 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Handgun,100 N CRIGLER ST,35.262909,-80.881811,Freedom,2020-03-02 00:00:00+00:00,Gang,2020,2,2020-02-29 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest,,Handgun,3000 AZALEA HILLS DR,35.341612,-80.759532,University City,2020-02-29 00:00:00+00:00,Domestic,2020,2,2020-02-28 00:00:00+00:00
+0.0,Male,Black,Cleared by Arrest,,Physical,5400 MONROE RD,35.189478,-80.772517,Independence,2020-03-20 00:00:00+00:00,Domestic,2020,2,2020-02-22 00:00:00+00:00
+30.0,Female,Black,Cleared by Arrest,,Firearm,3200 ROZZELLES FERRY RD,35.255273,-80.873906,Metro,2020-03-05 00:00:00+00:00,Other/Unknown,2020,2,2020-02-17 00:00:00+00:00
+32.0,Male,Hispanic,Exceptionally Cleared,,Handgun,500 DEANNA LN,35.140356,-80.894179,Steele Creek,2020-02-17 00:00:00+00:00,Argument,2020,2,2020-02-16 00:00:00+00:00
+37.0,Male,Hispanic,Cleared by Arrest,,Handgun,1900 WESTINGHOUSE BV,35.124393,-80.935145,Steele Creek,2020-02-07 00:00:00+00:00,Robbery,2020,2,2020-02-05 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,8800 OLD CONCORD RD,35.287346,-80.730548,University City,2020-02-05 00:00:00+00:00,Other/Unknown,2020,2,2020-02-02 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,200 STONE POST RD,35.138249,-80.894424,Steele Creek,2021-03-16 00:00:00+00:00,Argument,2020,1,2020-01-24 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Firearm,800 HOLLAND AV,35.259474,-80.829069,Metro,2020-01-17 00:00:00+00:00,Other/Unknown,2020,1,2020-01-16 00:00:00+00:00
+0.0,Male,White,Cleared by Arrest,,Physical,2300 N SHARON AMITY RD,35.191853,-80.770205,Independence,2020-01-28 00:00:00+00:00,Domestic,2020,1,2020-01-14 00:00:00+00:00
+35.0,Female,Black,Cleared by Arrest,,Firearm,5400 CAMBRIDGE BAY DR,35.386306,-80.764242,University City,2020-02-12 00:00:00+00:00,Drugs,2020,1,2020-01-11 00:00:00+00:00
+35.0,Male,Black,Cleared by Arrest,,Firearm,5400 CAMBRIDGE BAY DR,35.386306,-80.764242,University City,2020-02-12 00:00:00+00:00,Drugs,2020,1,2020-01-11 00:00:00+00:00
+43.0,Male,Black,Cleared by Arrest,,Firearm,9100 FELDBANK DR,35.320163,-80.861012,North,2020-02-06 00:00:00+00:00,Other/Unknown,2020,1,2020-01-08 00:00:00+00:00
+63.0,Male,Black,Cleared by Arrest,,Handgun,1500 N TRYON ST,35.23734,-80.829452,Metro,2020-01-09 00:00:00+00:00,Argument,2019,12,2019-12-24 00:00:00+00:00
+40.0,Male,Black,Cleared by Arrest,,Handgun,6200 ELLIOTT DR,35.312971,-80.88428,North,2020-11-04 00:00:00+00:00,Drugs,2019,12,2019-12-23 00:00:00+00:00
+43.0,Male,Black,Cleared by Arrest,,Handgun,15000 CAPRICORN LN,35.03487,-80.831554,South,2019-12-21 00:00:00+00:00,Domestic,2019,12,2019-12-21 00:00:00+00:00
+56.0,Male,White,Cleared by Arrest,,Vehicle,2100 AYRSLEY TOWN BV,35.137852,-80.931316,Steele Creek,2019-12-31 00:00:00+00:00,Other/Unknown,2019,12,2019-12-20 00:00:00+00:00
+61.0,Male,White,Cleared by Arrest,,Handgun,2700 N BREVARD ST,35.24546,-80.811465,Eastway,2020-03-26 00:00:00+00:00,Robbery,2019,12,2019-12-09 00:00:00+00:00
+11.0,Male,Black,Cleared by Arrest,,Vehicle,2000 RAMA RD,35.179549,-80.767243,Independence,2019-12-10 00:00:00+00:00,Argument,2019,12,2019-12-05 00:00:00+00:00
+49.0,Male,Black,Open,,Firearm,5700 BARRINGTON DR,35.256526,-80.751539,North Tryon,,Other/Unknown,2019,12,2019-12-02 00:00:00+00:00
+46.0,Male,Black,Cleared by Arrest,,Handgun,7500 PEBBLESTONE DR,35.161508,-80.743159,Independence,2019-11-30 00:00:00+00:00,Argument,2019,11,2019-11-29 00:00:00+00:00
+37.0,Female,Black,Cleared by Arrest,,Handgun,3300 KRUPA CT,35.237662,-80.789971,Eastway,2019-12-11 00:00:00+00:00,Domestic,2019,11,2019-11-28 00:00:00+00:00
+51.0,Male,Black,Cleared by Arrest,,Handgun,5800 E W T HARRIS BV,35.236731,-80.735746,Hickory Grove,2019-11-27 00:00:00+00:00,Argument,2019,11,2019-11-26 00:00:00+00:00
+19.0,Male,White,Cleared by Arrest,,Handgun,8600 UNIVERSITY CITY BV,35.297726,-80.739108,University City,2021-08-17 00:00:00+00:00,Drugs,2019,11,2019-11-25 00:00:00+00:00
+27.0,Female,Black,Cleared by Arrest,,Handgun,5100 REAGAN DR,35.27568,-80.805435,North Tryon,2019-12-10 00:00:00+00:00,Argument,2019,11,2019-11-17 00:00:00+00:00
+79.0,Male,Black,Open,,Knife,1700 SPRING FOREST DR,35.209465,-80.895541,Westover,,Other/Unknown,2019,11,2019-11-11 00:00:00+00:00
+39.0,Male,Black,Cleared by Arrest,,Handgun,2700 LYTHAM DR,35.110817,-80.864055,South,2019-11-09 00:00:00+00:00,Argument,2019,11,2019-11-09 00:00:00+00:00
+40.0,Female,White,Cleared by Arrest,,Handgun,2700 LYTHAM DR,35.110817,-80.864055,South,2019-11-09 00:00:00+00:00,Argument,2019,11,2019-11-09 00:00:00+00:00
+24.0,Male,Black,Open,,Handgun,600 N CHURCH ST,35.232696,-80.837638,Central,,Other/Unknown,2019,11,2019-11-09 00:00:00+00:00
+45.0,Male,Black,Exceptionally Cleared,,Knife,12200 PAPERBARK CR,35.038689,-80.863952,South,2019-11-26 00:00:00+00:00,Argument,2019,11,2019-11-07 00:00:00+00:00
+20.0,Female,Hispanic,Exceptionally Cleared,Intimate Partner,Handgun,8200 RIVERBIRCH DR,35.11718,-80.869997,Steele Creek,2019-11-21 00:00:00+00:00,Domestic,2019,10,2019-10-27 00:00:00+00:00
+58.0,Male,White,Cleared by Arrest,,Vehicle,1000 LITTLE ROCK RD,35.266012,-80.940613,Freedom,2020-02-19 00:00:00+00:00,Other/Unknown,2019,10,2019-10-26 00:00:00+00:00
+25.0,Male,Black,Open,,Handgun,2100 CATHERINE SIMMONS AV,35.264044,-80.853092,Metro,,Other/Unknown,2019,10,2019-10-25 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Firearm,1700 RUSH WIND DR,35.247892,-80.844202,Metro,2019-12-11 00:00:00+00:00,Other/Unknown,2019,10,2019-10-24 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,2200 E W T HARRIS BV,35.284756,-80.72449,University City,2019-10-29 00:00:00+00:00,Argument,2019,10,2019-10-21 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,300 WEST BV,35.213987,-80.861858,Central,2019-12-12 00:00:00+00:00,Argument,2019,10,2019-10-20 00:00:00+00:00
+21.0,Male,Black,Open,,Handgun,1300 KELSTON PL,35.20741,-80.742966,Hickory Grove,,Other/Unknown,2019,10,2019-10-19 00:00:00+00:00
+61.0,Female,Black,Open,,Cutting Instrument,3100 FREEDOM DR,35.23985,-80.88578,Metro,,Other/Unknown,2019,10,2019-10-16 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Firearm,7100 SNOW LN,35.196814,-80.726462,Independence,2019-10-13 00:00:00+00:00,Argument,2019,10,2019-10-12 00:00:00+00:00
+48.0,Male,Black,Cleared by Arrest,,Vehicle,6300 N US 29 BY-PASS HY,35.282633,-80.779073,North Tryon,2019-10-29 00:00:00+00:00,Argument,2019,10,2019-10-04 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest,,Firearm,7600 SHARON LAKES RD,35.128154,-80.876751,Steele Creek,2019-10-15 00:00:00+00:00,Argument,2019,10,2019-10-03 00:00:00+00:00
+74.0,Male,White,Cleared by Arrest,,Handgun,200 E TRADE ST,35.226243,-80.841973,Central,2019-09-30 00:00:00+00:00,Argument,2019,9,2019-09-30 00:00:00+00:00
+58.0,Male,Black,Cleared by Arrest,,Razor,700 N SMITH ST,35.236121,-80.84152,Central,2019-09-23 00:00:00+00:00,Argument,2019,9,2019-09-23 00:00:00+00:00
+26.0,Male,Black,Open,,Handgun,1000 HAMILTON ST,35.240224,-80.846015,Central,,Argument,2019,9,2019-09-22 00:00:00+00:00
+51.0,Female,Black,Cleared by Arrest,,Blunt Trauma & Firearm,3600 FAGAN WY,35.286909,-80.868973,North,2019-09-29 00:00:00+00:00,Argument,2019,9,2019-09-19 00:00:00+00:00
+48.0,Male,Black,Open,,Handgun,2500 RACHEL ST,35.252662,-80.830524,Metro,,Other/Unknown,2019,9,2019-09-16 00:00:00+00:00
+22.0,Female,Black,Cleared by Arrest,,Firearm,3300 BISCAYNE DR,35.211802,-80.778015,Eastway,2019-10-08 00:00:00+00:00,Other/Unknown,2019,9,2019-09-04 00:00:00+00:00
+19.0,Male,Black,Open,,Handgun,1400 REBECCA BAILEY DR,35.312716,-80.717989,University City,,Other/Unknown,2019,8,2019-08-31 00:00:00+00:00
+53.0,Male,Black,Cleared by Arrest by Another Agency,,Firearm,8300 CLASSIC DR,35.307102,-80.765521,University City,2019-09-11 00:00:00+00:00,Other/Unknown,2019,8,2019-08-27 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,1400 W TRADE ST,35.236411,-80.857799,Metro,2019-08-24 00:00:00+00:00,Argument,2019,8,2019-08-20 00:00:00+00:00
+28.0,Female,Black,Cleared by Arrest,Intimate Partner,Handgun,14200 PERUGIA WY,35.106645,-80.983471,Steele Creek,2019-09-25 00:00:00+00:00,Domestic,2019,8,2019-08-12 00:00:00+00:00
+19.0,Male,Hispanic,Cleared by Arrest,,Handgun,3200 AMITY POINTE RD,35.233809,-80.738125,Hickory Grove,2019-08-10 00:00:00+00:00,Argument,2019,8,2019-08-09 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest,,Handgun,1400 VENTURA WAY DR,35.280184,-80.784291,North Tryon,2021-08-17 00:00:00+00:00,Robbery,2019,8,2019-08-08 00:00:00+00:00
+1.0,Male,Black,Cleared by Arrest,,Physical,200 E WOODLAWN RD,35.178286,-80.880661,Westover,2019-07-30 00:00:00+00:00,Domestic,2019,7,2019-07-30 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Handgun,7100 BARRINGTON DR,35.237444,-80.742989,North Tryon,2019-08-15 00:00:00+00:00,Drugs,2019,7,2019-07-25 00:00:00+00:00
+44.0,Male,Black,Cleared by Arrest,,Handgun,7900 NATIONS FORD RD,35.145876,-80.895782,Steele Creek,2019-08-02 00:00:00+00:00,Other/Unknown,2019,7,2019-07-24 00:00:00+00:00
+29.0,Male,Black,Exceptionally Cleared,,Firearm,13900 PINYON PINE LN,35.229916,-80.679518,Hickory Grove,2022-08-23 00:00:00+00:00,Other/Unknown,2019,7,2019-07-19 00:00:00+00:00
+33.0,Male,Hispanic,Cleared by Arrest,,Handgun,5700 ELECTRA LN,35.182309,-80.751855,Independence,2019-10-03 00:00:00+00:00,Robbery,2019,7,2019-07-14 00:00:00+00:00
+,Male,Hispanic,Cleared by Arrest,,Handgun,5700 ELECTRA LN,35.182309,-80.751855,Independence,2019-10-03 00:00:00+00:00,Robbery,2019,7,2019-07-14 00:00:00+00:00
+48.0,Male,Black,Cleared by Arrest,,Handgun,9700 SOUTH BV,35.107469,-80.881449,Steele Creek,2019-08-05 00:00:00+00:00,Robbery,2019,7,2019-07-09 00:00:00+00:00
+23.0,Female,Black,Cleared by Arrest,Intimate Partner,Firearm,7200 OAKWINDS CT,35.316961,-80.823136,North,2019-08-06 00:00:00+00:00,Domestic,2019,7,2019-07-04 00:00:00+00:00
+35.0,Female,Black,Cleared by Arrest,Intimate Partner,Knife,10300 GOLD PAN RD,35.253609,-80.67796,Hickory Grove,2019-07-05 00:00:00+00:00,Domestic,2019,7,2019-07-02 00:00:00+00:00
+40.0,Male,Black,Open,,Handgun,5400 EVANSHIRE DR,35.322024,-80.860086,North,,Other/Unknown,2019,7,2019-07-01 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Handgun,9200 CLIFTON MEADOW DR,35.165728,-80.724703,Independence,2019-07-04 00:00:00+00:00,Drugs,2019,6,2019-06-19 00:00:00+00:00
+17.0,Female,Black,Cleared by Arrest,,Handgun,2000 BEATTIES FORD RD,35.260792,-80.855122,Metro,2019-06-18 00:00:00+00:00,Robbery,2019,6,2019-06-17 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest,,Handgun,300 N GRAHAM ST,35.232399,-80.844497,Central,2019-08-05 00:00:00+00:00,Argument,2019,6,2019-06-12 00:00:00+00:00
+16.0,Male,Black,Cleared by Arrest,,Handgun,6200 OHAUS CT,35.321995,-80.89033,North,2019-08-14 00:00:00+00:00,Other/Unknown,2019,6,2019-06-05 00:00:00+00:00
+50.0,Male,Black,Cleared by Arrest,,Handgun,2700 FREEDOM DR,35.235925,-80.880565,Metro,2019-09-23 00:00:00+00:00,Robbery,2019,6,2019-06-03 00:00:00+00:00
+43.0,Male,Hispanic,Cleared by Arrest,,Physical,8800 ORREN CT,35.13704,-80.893232,Steele Creek,2019-05-29 00:00:00+00:00,Argument,2019,5,2019-05-27 00:00:00+00:00
+26.0,Female,Black,Cleared by Arrest,,Handgun,1500 CATHERINE SIMMONS AV,35.262861,-80.844762,Metro,2019-06-17 00:00:00+00:00,Drugs,2019,5,2019-05-25 00:00:00+00:00
+32.0,Male,Black,Cleared by Arrest,,Knife,200 EAST BV,35.211751,-80.857709,Central,2019-05-18 00:00:00+00:00,Argument,2019,5,2019-05-18 00:00:00+00:00
+62.0,Female,Black,Cleared by Arrest,,Knife,800 N COLLEGE ST,35.232139,-80.833753,Central,2019-05-09 00:00:00+00:00,Other/Unknown,2019,5,2019-05-09 00:00:00+00:00
+59.0,Male,Black,Cleared by Arrest,,Rifle,3100 WASHBURN AV,35.203329,-80.80497,Providence,2021-05-18 00:00:00+00:00,Other/Unknown,2019,5,2019-05-05 00:00:00+00:00
+19.0,Female,Black,Cleared by Arrest,Intimate Partner,Knife,11600 BENDING BRANCH RD,35.220326,-80.658501,Hickory Grove,2019-05-05 00:00:00+00:00,Domestic,2019,5,2019-05-04 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Handgun,9900 UNIVERSITY VILLAGE BV,35.314075,-80.721156,University City,2019-05-10 00:00:00+00:00,Argument,2019,5,2019-05-01 00:00:00+00:00
+21.0,Male,White,Cleared by Arrest,,Handgun,9200 UNIVERSITY CITY BV,35.303962,-80.726989,University City,2019-04-30 00:00:00+00:00,Other/Unknown,2019,4,2019-04-30 00:00:00+00:00
+19.0,Male,White,Cleared by Arrest,,Handgun,9200 UNIVERSITY CITY BV,35.303962,-80.726989,University City,2019-04-30 00:00:00+00:00,Other/Unknown,2019,4,2019-04-30 00:00:00+00:00
+41.0,Male,Hispanic,Cleared by Arrest,,Handgun,5900 SOUTH BV,35.156776,-80.876249,Westover,2019-05-02 00:00:00+00:00,Argument,2019,4,2019-04-29 00:00:00+00:00
+30.0,Female,Black,Cleared by Arrest,,Handgun,700 YORKMONT RD,35.178958,-80.890962,Westover,2019-05-15 00:00:00+00:00,Other/Unknown,2019,4,2019-04-28 00:00:00+00:00
+21.0,Female,Black,Cleared by Arrest,,Handgun,7100 SNOW LN,35.196814,-80.726462,Independence,2019-04-29 00:00:00+00:00,Argument,2019,4,2019-04-28 00:00:00+00:00
+40.0,Male,Black,Cleared by Arrest,,Handgun,1500 CATHERINE SIMMONS AV,35.262861,-80.844762,Metro,2019-04-29 00:00:00+00:00,Argument,2019,4,2019-04-28 00:00:00+00:00
+43.0,Male,Hispanic,Cleared by Arrest,,Knife,4500 PERTH CT,35.244452,-80.752281,North Tryon,2019-05-07 00:00:00+00:00,Argument,2019,4,2019-04-26 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Handgun,6500 THE PLAZA,35.251273,-80.747312,North Tryon,2019-10-24 00:00:00+00:00,Drugs,2019,4,2019-04-15 00:00:00+00:00
+20.0,Male,Black,Open,,Firearm,4300 HIDDEN VALLEY RD,35.270982,-80.794085,North Tryon,,Drugs,2019,4,2019-04-15 00:00:00+00:00
+29.0,Male,Black,Open,,Handgun,6000 DELTA CROSSING LN,35.212094,-80.726943,Hickory Grove,,Argument,2019,4,2019-04-07 00:00:00+00:00
+31.0,Male,Black,Cleared by Arrest,,Firearm,7200 BARRINGTON DR,35.237444,-80.742989,North Tryon,2019-05-10 00:00:00+00:00,Drugs,2019,4,2019-04-06 00:00:00+00:00
+71.0,Female,Black,Cleared by Arrest,,Handgun,1900 NEWLAND RD,35.264645,-80.846699,Metro,2019-12-11 00:00:00+00:00,Other/Unknown,2019,4,2019-04-03 00:00:00+00:00
+24.0,Male,White,Cleared by Arrest,,Knife,3900 BON-REA DR,35.102874,-80.798447,South,2019-03-31 00:00:00+00:00,Other/Unknown,2019,3,2019-03-31 00:00:00+00:00
+27.0,Female,Black,Cleared by Arrest,,Firearm,100 E 28TH ST,35.247138,-80.817907,Metro,2019-03-29 00:00:00+00:00,Drugs,2019,3,2019-03-28 00:00:00+00:00
+27.0,Male,Black,Cleared by Arrest,Intimate Partner,Knife,9000 FAIRES RD,35.258207,-80.678316,University City,2019-04-02 00:00:00+00:00,Domestic,2019,3,2019-03-25 00:00:00+00:00
+31.0,Male,Black,Cleared by Arrest,,Handgun,600 PARKAIRE LN,35.175691,-80.894263,Westover,2019-05-15 00:00:00+00:00,Drugs,2019,3,2019-03-23 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Handgun & Rifle,800 FORTY NINER AV,35.325283,-80.710562,University City,2019-03-23 00:00:00+00:00,Drugs,2019,3,2019-03-18 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,300 W TRADE ST,35.228968,-80.84514,Central,2019-03-19 00:00:00+00:00,Other/Unknown,2019,3,2019-03-16 00:00:00+00:00
+28.0,Male,Hispanic,Cleared by Arrest,Intimate Partner,Handgun,1000 TARA LN,35.280184,-80.784291,North Tryon,2019-03-26 00:00:00+00:00,Domestic,2019,3,2019-03-10 00:00:00+00:00
+48.0,Male,Black,Open,,Handgun,2700 TUCKASEEGEE RD,35.239855,-80.8761,Metro,,Other/Unknown,2019,3,2019-03-08 00:00:00+00:00
+17.0,Male,Black,Cleared by Arrest,,Handgun,600 GRANDIN RD,35.233024,-80.862528,Metro,2019-03-01 00:00:00+00:00,Drugs,2019,2,2019-02-27 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest,,Handgun,600 GRANDIN RD,35.233024,-80.862528,Metro,2019-03-01 00:00:00+00:00,Drugs,2019,2,2019-02-27 00:00:00+00:00
+31.0,Female,Black,Cleared by Arrest,,Handgun,1400 TOM HUNTER RD,35.277965,-80.789604,North Tryon,2019-03-01 00:00:00+00:00,Other/Unknown,2019,2,2019-02-26 00:00:00+00:00
+15.0,Female,White,Exceptionally Cleared,,Handgun,11400 GLENN ABBEY WY,35.048116,-80.773617,South,2019-02-25 00:00:00+00:00,Domestic,2019,2,2019-02-24 00:00:00+00:00
+51.0,Male,White,Exceptionally Cleared,,Handgun,11400 GLENN ABBEY WY,35.048116,-80.773617,South,2019-02-25 00:00:00+00:00,Domestic,2019,2,2019-02-24 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Firearm,1200 W SUGAR CREEK RD,35.278927,-80.79353,North Tryon,2021-02-09 00:00:00+00:00,Argument,2019,2,2019-02-23 00:00:00+00:00
+42.0,Male,Black,Cleared by Arrest,,Handgun,200 MATHESON AV,35.248004,-80.814805,Metro,2019-02-23 00:00:00+00:00,Argument,2019,2,2019-02-23 00:00:00+00:00
+52.0,Male,Black,Cleared by Arrest,,Handgun,4100 TRESEVANT AV,35.249749,-80.893521,Metro,2019-02-20 00:00:00+00:00,Argument,2019,2,2019-02-20 00:00:00+00:00
+35.0,Male,Black,Open,,Handgun & Rifle,3000 LITTLE ROCK RD,35.237103,-80.941679,Freedom,,Argument,2019,2,2019-02-18 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Handgun,500 MINUET LN,35.168041,-80.881515,Westover,2019-04-10 00:00:00+00:00,Other/Unknown,2019,2,2019-02-17 00:00:00+00:00
+23.0,Male,Black,Exceptionally Cleared,,Firearm,1000 MCALWAY RD,35.191859,-80.792541,Providence,2019-11-14 00:00:00+00:00,Drugs,2019,2,2019-02-09 00:00:00+00:00
+0.0,Female,Black,Cleared by Arrest,,Physical,8400 GALENA VIEW DR,35.358051,-80.796778,North,2019-01-28 00:00:00+00:00,Domestic,2019,1,2019-01-28 00:00:00+00:00
+22.0,Male,Black,Open,,Handgun,7000 LAWYERS RD,35.203104,-80.723974,Hickory Grove,,Other/Unknown,2019,1,2019-01-25 00:00:00+00:00
+63.0,Female,Black,Cleared by Arrest,,Rifle,4500 WYNBROOK WY,35.28065,-80.818023,North,2019-02-06 00:00:00+00:00,Argument,2019,1,2019-01-25 00:00:00+00:00
+29.0,Male,White,Cleared by Arrest,,Handgun,3100 N SHARON AMITY RD,35.201722,-80.760586,Eastway,2019-03-04 00:00:00+00:00,Robbery,2019,1,2019-01-14 00:00:00+00:00
+38.0,Male,Black,Cleared by Arrest,,Handgun,3000 FORESTBROOK DR,35.243961,-80.917613,Freedom,2019-01-19 00:00:00+00:00,Robbery,2019,1,2019-01-12 00:00:00+00:00
+22.0,Male,White,Cleared by Arrest,,Handgun,2000 PIMPERNEL RD,35.307765,-80.702339,University City,2019-01-10 00:00:00+00:00,Other/Unknown,2019,1,2019-01-06 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Handgun,5000 IDLEWILD RD N,35.194285,-80.725143,Independence,2019-01-11 00:00:00+00:00,Argument,2019,1,2019-01-04 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest,,Rifle,3000 PARKWAY AV,35.243271,-80.877529,Metro,2019-01-03 00:00:00+00:00,Drugs,2019,1,2019-01-01 00:00:00+00:00
+53.0,Male,Black,Cleared by Arrest,,Rifle,8300 HIGHLANDER CT,35.315553,-80.820442,North,2019-04-02 00:00:00+00:00,Other/Unknown,2019,1,2019-01-01 00:00:00+00:00
+24.0,Male,Black,Open,,Handgun,7600 GWYNNE HILL RD,35.218351,-80.682548,Hickory Grove,,Drugs,2018,12,2018-12-30 00:00:00+00:00
+47.0,Male,White,Cleared by Arrest,,Handgun,500 BRIAR CREEK RD,35.203925,-80.801682,Providence,2021-01-02 00:00:00+00:00,Other/Unknown,2018,12,2018-12-29 00:00:00+00:00
+29.0,Male,Black,Open,,Handgun,1000 DRUID CR,35.254905,-80.832638,Metro,,Drugs,2018,12,2018-12-20 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Handgun,9100 FISHER'S POND DR,35.080355,-80.833231,South,2021-08-17 00:00:00+00:00,Other/Unknown,2018,12,2018-12-17 00:00:00+00:00
+,Male,Black,Cleared by Arrest,,Firearm,8700 AUTUMN LAKE CT,35.285992,-80.732212,University City,2018-12-07 00:00:00+00:00,Drugs,2018,12,2018-12-01 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Handgun,6000 N TRYON ST,35.267422,-80.76842,North Tryon,2018-11-26 00:00:00+00:00,Other/Unknown,2018,11,2018-11-25 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Firearm,8900 AVEBURY DR,35.288677,-80.725066,University City,2018-11-26 00:00:00+00:00,Drugs,2018,11,2018-11-20 00:00:00+00:00
+56.0,Male,White,Cleared by Arrest,,Physical,1300 TINNIN AV,35.248544,-80.843815,Metro,2018-11-19 00:00:00+00:00,Other/Unknown,2018,11,2018-11-18 00:00:00+00:00
+30.0,Male,Hispanic,Open,,Handgun,2500 ROSEVIEW LN,35.223581,-80.780245,Eastway,,Other/Unknown,2018,11,2018-11-14 00:00:00+00:00
+39.0,Male,Black,Cleared by Arrest,,Physical,2400 MULBERRY POND DR,35.249309,-80.912593,Freedom,2019-02-25 00:00:00+00:00,Other/Unknown,2018,11,2018-11-08 00:00:00+00:00
+35.0,Female,White,Cleared by Arrest,Intimate Partner,Physical,13100 BLACK CHESTNUT PL,35.11938,-80.983807,Steele Creek,2018-11-06 00:00:00+00:00,Domestic,2018,11,2018-11-04 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Firearm,800 CLANTON RD,35.198346,-80.884107,Westover,2018-10-30 00:00:00+00:00,Argument,2018,10,2018-10-19 00:00:00+00:00
+57.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,7100 SNOW LN,35.196814,-80.726462,Independence,2018-11-21 00:00:00+00:00,Argument,2018,10,2018-10-19 00:00:00+00:00
+29.0,Female,White,Cleared by Arrest,,Handgun,3100 CENTRAL AV,35.217007,-80.791269,Eastway,2018-12-12 00:00:00+00:00,Other/Unknown,2018,10,2018-10-17 00:00:00+00:00
+27.0,Male,Black,Open,,Firearm,6700 N TRYON ST,35.278252,-80.766135,North Tryon,,Other/Unknown,2018,10,2018-10-09 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,1200 SARATOGA DR,35.257047,-80.899041,Freedom,2018-09-26 00:00:00+00:00,Argument,2018,9,2018-09-23 00:00:00+00:00
+48.0,Female,Black,Cleared by Arrest,,Knife,400 HONEYWOOD AV,35.263166,-80.874952,Metro,2018-09-22 00:00:00+00:00,Argument,2018,9,2018-09-22 00:00:00+00:00
+44.0,Male,Black,Cleared by Arrest,,Handgun,14000 CONLAN CR,35.056126,-80.852549,South,2019-01-04 00:00:00+00:00,Argument,2018,9,2018-09-22 00:00:00+00:00
+23.0,Male,Hispanic,Cleared by Arrest,Intimate Partner,Firearm,1400 BEACON RIDGE RD,35.159033,-80.875448,Westover,2018-10-18 00:00:00+00:00,Domestic,2018,9,2018-09-17 00:00:00+00:00
+34.0,Female,Black,Cleared by Arrest,Intimate Partner,Handgun,1500 NEWCASTLE ST,35.25842,-80.848012,Metro,2018-09-25 00:00:00+00:00,Domestic,2018,9,2018-09-05 00:00:00+00:00
+20.0,Male,Black,Open,,Firearm,2400 PRUITT ST,35.228729,-80.898371,Freedom,,Other/Unknown,2018,9,2018-09-03 00:00:00+00:00
+44.0,Male,Black,Cleared by Arrest,,Handgun,4800 BROOKSHIRE BV,35.272906,-80.885202,Freedom,2021-05-06 00:00:00+00:00,Other/Unknown,2018,9,2018-09-01 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest,,Handgun,300 BENJAMIN ST,35.203633,-80.870869,Westover,2018-09-12 00:00:00+00:00,Other/Unknown,2018,8,2018-08-31 00:00:00+00:00
+21.0,Male,Black,Open,,Handgun,4600 PALM BREEZE LN,35.27661,-80.90051,Freedom,,Argument,2018,8,2018-08-26 00:00:00+00:00
+20.0,Female,Black,Cleared by Arrest,,Handgun,500 FAIRWOOD AV,35.204043,-80.873996,Westover,2018-08-27 00:00:00+00:00,Other/Unknown,2018,8,2018-08-26 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest,Intimate Partner,Knife,3900 FARLOW RD,35.320671,-80.795724,University City,2018-08-18 00:00:00+00:00,Domestic,2018,8,2018-08-12 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,4400 E INDEPENDENCE BV,35.197517,-80.768875,Providence,2018-08-09 00:00:00+00:00,Other/Unknown,2018,8,2018-08-06 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Shotgun,100 S SMALLWOOD PL,35.24937,-80.865237,Metro,2018-08-22 00:00:00+00:00,Argument,2018,7,2018-07-25 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,600 E 16TH ST,35.232897,-80.824,Eastway,2018-09-25 00:00:00+00:00,Other/Unknown,2018,7,2018-07-16 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest,,Firearm,1500 CLANTON RD,35.207324,-80.893626,Westover,2018-07-26 00:00:00+00:00,Other/Unknown,2018,7,2018-07-15 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Firearm,500 CAMROSE DR,35.250377,-80.778037,North Tryon,2018-09-25 00:00:00+00:00,Other/Unknown,2018,7,2018-07-10 00:00:00+00:00
+32.0,Male,Black,Cleared by Arrest,,Handgun,100 E MCCULLOUGH DR,35.300454,-80.753286,University City,2018-08-22 00:00:00+00:00,Robbery,2018,6,2018-06-30 00:00:00+00:00
+51.0,Male,Hispanic,Cleared by Arrest,,Knife,1900 MILTON RD,35.246702,-80.75251,North Tryon,2018-06-28 00:00:00+00:00,Other/Unknown,2018,6,2018-06-21 00:00:00+00:00
+54.0,Male,Black,Open,,Firearm,1700 JENNINGS ST,35.257852,-80.848649,Metro,,Other/Unknown,2018,6,2018-06-10 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Handgun,1000 W W T HARRIS BV,35.313909,-80.763835,University City,2018-06-07 00:00:00+00:00,Other/Unknown,2018,6,2018-06-04 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest,,Firearm,14200 CAROLINA FOREST CT,35.118842,-80.981449,Steele Creek,2018-06-04 00:00:00+00:00,Argument,2018,6,2018-06-04 00:00:00+00:00
+40.0,Female,Black,Cleared by Arrest,Intimate Partner,Physical,300 ARCHDALE DR,35.147893,-80.894956,Steele Creek,2018-06-03 00:00:00+00:00,Domestic,2018,6,2018-06-02 00:00:00+00:00
+39.0,Female,Black,Cleared by Arrest,,Handgun,900 N TRYON ST,35.233251,-80.834539,Central,2018-06-29 00:00:00+00:00,Drugs,2018,5,2018-05-21 00:00:00+00:00
+36.0,Male,Black,Cleared by Arrest,,Handgun,6800 ELM FOREST DR,35.18663,-80.74761,Independence,2018-05-17 00:00:00+00:00,Other/Unknown,2018,5,2018-05-12 00:00:00+00:00
+19.0,Male,Hispanic,Cleared by Arrest,,Firearm,4600 PERTH CT,35.244452,-80.752281,North Tryon,2018-05-13 00:00:00+00:00,Robbery,2018,5,2018-05-12 00:00:00+00:00
+27.0,Female,White,Cleared by Arrest,Intimate Partner,Handgun,10700 POINT SOUTH DR,35.119117,-80.960688,Steele Creek,2018-05-10 00:00:00+00:00,Domestic,2018,5,2018-05-10 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Rifle,9300 FELDBANK DR,35.320163,-80.861012,North,2018-05-07 00:00:00+00:00,Argument,2018,5,2018-05-07 00:00:00+00:00
+26.0,Male,Other/Unknown,Cleared by Arrest,,Handgun,1500 WEMBLEY DR,35.212795,-80.79266,Eastway,2018-04-23 00:00:00+00:00,Drugs,2018,4,2018-04-20 00:00:00+00:00
+44.0,Male,White,Cleared by Arrest,,Handgun,3000 TIMBERBROOK DR,35.247849,-80.908981,Freedom,2018-05-08 00:00:00+00:00,Robbery,2018,4,2018-04-15 00:00:00+00:00
+21.0,Female,Black,Cleared by Arrest,,Unknown,8800 EAGLEWIND DR,35.175225,-80.730875,Independence,2018-04-27 00:00:00+00:00,Drugs,2018,4,2018-04-14 00:00:00+00:00
+20.0,Male,Hispanic,Cleared by Arrest,,Handgun,4200 SOUTH BV,35.188818,-80.875624,Westover,2018-05-10 00:00:00+00:00,Other/Unknown,2018,4,2018-04-05 00:00:00+00:00
+36.0,Female,Hispanic,Cleared by Arrest,,Handgun,6200 BARRINGTON DR,35.249777,-80.746191,North Tryon,2018-05-08 00:00:00+00:00,Robbery,2018,4,2018-04-03 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Handgun,8100 S TRYON ST,35.143544,-80.929226,Steele Creek,2018-03-30 00:00:00+00:00,Drugs,2018,3,2018-03-29 00:00:00+00:00
+30.0,Male,Black,Open,,Rifle,300 JONES ST,35.254495,-80.877516,Metro,,Other/Unknown,2018,3,2018-03-21 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest,,Firearm,4100 ATMORE ST,35.248333,-80.787697,North Tryon,2018-11-07 00:00:00+00:00,Other/Unknown,2018,3,2018-03-07 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Firearm,8600 OLD CONCORD RD,35.284276,-80.732487,University City,2018-03-22 00:00:00+00:00,Other/Unknown,2018,2,2018-02-02 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Handgun,300 RHYNE STATION RD,35.279278,-80.965056,Freedom,2018-02-02 00:00:00+00:00,Drugs,2018,2,2018-02-01 00:00:00+00:00
+16.0,Male,Black,Open,,Handgun,2400 CARMINE ST,35.267518,-80.839024,Metro,,Other/Unknown,2018,1,2018-01-20 00:00:00+00:00
+35.0,Male,Black,Open,Intimate Partner,Handgun,13300 ASHLEY MEADOW DR,35.295357,-80.690824,University City,,Domestic,2018,1,2018-01-15 00:00:00+00:00
+7.0,Male,Black,Exceptionally Cleared,,Unknown,2100 SEBASTIANI DR,35.298375,-80.959821,Freedom,2018-05-16 00:00:00+00:00,Domestic,2018,1,2018-01-13 00:00:00+00:00
+3.0,Male,Black,Exceptionally Cleared,,Unknown,2100 SEBASTIANI DR,35.298375,-80.959821,Freedom,2018-05-16 00:00:00+00:00,Domestic,2018,1,2018-01-13 00:00:00+00:00
+24.0,Female,Black,Exceptionally Cleared,Intimate Partner,Handgun,4100 CARLYLE DR,35.230719,-80.907279,Freedom,2018-01-17 00:00:00+00:00,Domestic,2018,1,2018-01-11 00:00:00+00:00
+50.0,Female,Black,Exceptionally Cleared,Intimate Partner,Handgun,10800 DAPPLE GREY LN,35.29015,-80.704712,University City,2018-04-25 00:00:00+00:00,Domestic,2017,12,2017-12-22 00:00:00+00:00
+39.0,Male,Black,Cleared by Arrest,,Firearm,600 BRADFORD DR,35.254715,-80.897586,Freedom,2018-05-17 00:00:00+00:00,Other/Unknown,2017,12,2017-12-14 00:00:00+00:00
+61.0,Female,Hispanic,Exceptionally Cleared,Intimate Partner,Handgun,2200 KILBORNE DR,35.226362,-80.772586,Eastway,2019-04-10 00:00:00+00:00,Domestic,2017,12,2017-12-09 00:00:00+00:00
+37.0,Female,Hispanic,Exceptionally Cleared,Intimate Partner,Handgun,2200 KILBORNE DR,35.226362,-80.772586,Eastway,2019-04-10 00:00:00+00:00,Domestic,2017,12,2017-12-09 00:00:00+00:00
+55.0,Male,White,Cleared by Arrest,,Firearm,700 WESTINGHOUSE BV,35.11521,-80.924923,Steele Creek,2017-12-19 00:00:00+00:00,Robbery,2017,12,2017-12-09 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest,,Handgun,4400 ROADWAY ST,35.260831,-80.894656,Freedom,2018-09-05 00:00:00+00:00,Other/Unknown,2017,12,2017-12-03 00:00:00+00:00
+19.0,Male,Black,Open,,Firearm,500 BARTON CREEK DR,35.315791,-80.741479,University City,,Other/Unknown,2017,11,2017-11-20 00:00:00+00:00
+41.0,Male,Black,Open,,Rifle & Shotgun,2400 KENDALL DR,35.268659,-80.856628,Metro,,Other/Unknown,2017,11,2017-11-16 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Handgun,1500 WADDELL ST,35.253411,-80.84434,Metro,2017-11-21 00:00:00+00:00,Drugs,2017,11,2017-11-12 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest,,Firearm,1800 VILLAGE LAKE DR,35.16023,-80.747148,Independence,2017-12-07 00:00:00+00:00,Argument,2017,11,2017-11-04 00:00:00+00:00
+44.0,Male,White,Cleared by Arrest by Another Agency,,Handgun,3100 AMITY CT,35.231133,-80.740784,Hickory Grove,2018-01-05 00:00:00+00:00,Robbery,2017,10,2017-10-24 00:00:00+00:00
+27.0,Male,Black,Cleared by Arrest,,Knife,3000 TIMBERBROOK DR,35.247849,-80.908981,Freedom,2017-10-25 00:00:00+00:00,Argument,2017,10,2017-10-24 00:00:00+00:00
+23.0,Female,White,Cleared by Arrest,Intimate Partner,Strange Lation,5600 VIA ROMANO DR,35.13423,-80.778053,Independence,2017-10-25 00:00:00+00:00,Domestic,2017,10,2017-10-20 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest,,Handgun,3000 ROMARE BEARDEN DR,35.207896,-80.894687,Westover,2017-10-31 00:00:00+00:00,Robbery,2017,10,2017-10-12 00:00:00+00:00
+53.0,Male,Black,Cleared by Arrest,,Handgun,2900 BALTIMORE AV,35.204043,-80.873996,Westover,2017-10-11 00:00:00+00:00,Argument,2017,10,2017-10-09 00:00:00+00:00
+35.0,Male,Black,Open,,Firearm,4200 JOHN PENN CR,35.256588,-80.738347,North Tryon,,Argument,2017,10,2017-10-08 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Firearm,9200 TRINITY RD,35.321878,-80.860472,North,2018-01-16 00:00:00+00:00,Other/Unknown,2017,10,2017-10-08 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Handgun,1700 W TRADE ST,35.240265,-80.858453,Metro,2017-10-02 00:00:00+00:00,Drugs,2017,10,2017-10-02 00:00:00+00:00
+60.0,Female,Black,Cleared by Arrest,,Handgun,400 ORANGE ST,35.201431,-80.807851,Providence,2017-10-01 00:00:00+00:00,Domestic,2017,9,2017-09-30 00:00:00+00:00
+19.0,Female,Black,Cleared by Arrest by Another Agency,,Unknown,1700 GRIERS GROVE RD,35.283413,-80.863822,Metro,2017-11-08 00:00:00+00:00,Other/Unknown,2017,9,2017-09-29 00:00:00+00:00
+31.0,Male,Black,Cleared by Arrest,,Handgun,2200 CATHERINE SIMMONS AV,35.264044,-80.853092,Metro,2017-10-06 00:00:00+00:00,Argument,2017,9,2017-09-28 00:00:00+00:00
+21.0,Male,Black,Cleared by Arrest,,Handgun,7200 E INDEPENDENCE BV,35.164346,-80.740941,Independence,2017-09-27 00:00:00+00:00,Argument,2017,9,2017-09-27 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Handgun,2900 DOGWOOD AV,35.255807,-80.818553,Metro,2017-10-17 00:00:00+00:00,Argument,2017,9,2017-09-20 00:00:00+00:00
+21.0,Male,White,Open,,Firearm,1500 MEDFORD DR,35.21404,-80.779457,Eastway,,Other/Unknown,2017,9,2017-09-18 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Firearm,1400 ROSETTA ST,35.25636,-80.861383,Metro,2017-10-02 00:00:00+00:00,Other/Unknown,2017,9,2017-09-12 00:00:00+00:00
+38.0,Male,Black,Open,,Handgun,900 N COLLEGE ST,35.232917,-80.832622,Central,,Other/Unknown,2017,9,2017-09-02 00:00:00+00:00
+30.0,Female,Black,Cleared by Arrest,Intimate Partner,Knife,9300 KINGS PARADE BV,35.136121,-80.9325,Steele Creek,2017-09-04 00:00:00+00:00,Domestic,2017,9,2017-09-01 00:00:00+00:00
+31.0,Male,Hispanic,Exceptionally Cleared,,Handgun,4000 UPPERGATE LN,35.235174,-80.755096,North Tryon,2018-10-16 00:00:00+00:00,Gang,2017,8,2017-08-30 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Handgun,5400 WINDY VALLEY DR,35.274799,-80.902444,Freedom,2017-10-30 00:00:00+00:00,Robbery,2017,8,2017-08-24 00:00:00+00:00
+25.0,Male,White,Open,,Handgun,6500 OUTER BRIDGE LN,35.124321,-80.780811,Independence,,Robbery,2017,8,2017-08-21 00:00:00+00:00
+,,,Open,,,2300 GINGER LN,35.264183,-80.737038,North Tryon,,,2017,8,2017-08-11 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest,,Shotgun,2000 PLEASANT DALE DR,35.263908,-80.973326,Freedom,2017-08-30 00:00:00+00:00,Argument,2017,8,2017-08-10 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Firearm,6700 E INDEPENDENCE BV,35.170031,-80.744416,Independence,2017-11-03 00:00:00+00:00,Argument,2017,8,2017-08-08 00:00:00+00:00
+69.0,Male,Black,Cleared by Arrest,,Unknown,9000 RED CLAY LN,35.320923,-80.810885,North,2017-08-01 00:00:00+00:00,Domestic,2017,7,2017-07-27 00:00:00+00:00
+65.0,Female,Black,Cleared by Arrest,,Unknown,9000 RED CLAY LN,35.320923,-80.810885,North,2017-08-01 00:00:00+00:00,Domestic,2017,7,2017-07-27 00:00:00+00:00
+17.0,Male,Other/Unknown,Cleared by Arrest,,Handgun,2000 MCMULLEN WY,35.186902,-80.766559,Independence,2017-07-27 00:00:00+00:00,Drugs,2017,7,2017-07-24 00:00:00+00:00
+35.0,Female,White,Cleared by Arrest,Intimate Partner,Blunt Trauma,5400 DUSTY TRAIL RD,35.323875,-80.80346,North,2017-07-19 00:00:00+00:00,Domestic,2017,7,2017-07-07 00:00:00+00:00
+63.0,Male,Black,Cleared by Arrest,Intimate Partner,Handgun,10600 ATKINS RIDGE DR,35.299728,-80.7128,University City,2017-07-04 00:00:00+00:00,Domestic,2017,7,2017-07-03 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest,,Handgun,5300 KIMMERLY WOODS DR,35.228049,-80.731043,Hickory Grove,2017-10-17 00:00:00+00:00,Domestic,2017,7,2017-07-02 00:00:00+00:00
+41.0,Male,Hispanic,Open,,Handgun,4700 TUCKASEEGEE RD,35.246531,-80.900695,Freedom,,Other/Unknown,2017,6,2017-06-24 00:00:00+00:00
+29.0,Male,Black,Open,,Firearm,400 HILO DR,35.257212,-80.806051,North Tryon,,Other/Unknown,2017,6,2017-06-20 00:00:00+00:00
+,Male,Black,Open,,Firearm,400 HILO DR,35.257212,-80.806051,North Tryon,,Other/Unknown,2017,6,2017-06-20 00:00:00+00:00
+29.0,Male,Black,Open,,Handgun,4600 EASTWYCKE PLACE DR,35.225284,-80.739692,Hickory Grove,,Other/Unknown,2017,6,2017-06-20 00:00:00+00:00
+21.0,Male,White,Cleared by Arrest,,Handgun,2300 FARMER ST,35.209465,-80.895541,Westover,2017-07-20 00:00:00+00:00,Robbery,2017,6,2017-06-18 00:00:00+00:00
+32.0,Male,Black,Open,,Firearm,300 N HOSKINS RD,35.267441,-80.879131,Freedom,,Other/Unknown,2017,6,2017-06-12 00:00:00+00:00
+37.0,Male,Other/Unknown,Cleared by Arrest,,Handgun,3200 QUEEN CITY DR,35.240491,-80.917755,Freedom,2017-06-16 00:00:00+00:00,Drugs,2017,6,2017-06-09 00:00:00+00:00
+2.0,Male,Black,Cleared by Arrest,,Physical,1800 GRIERS GROVE RD,35.282932,-80.860061,Metro,2017-06-09 00:00:00+00:00,Domestic,2017,6,2017-06-07 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest,,Handgun,3500 SPRING TERRACE LN,35.287195,-80.822804,North,2017-06-05 00:00:00+00:00,Domestic,2017,6,2017-06-05 00:00:00+00:00
+36.0,Male,Black,Cleared by Arrest,,Handgun,4500 WYNBROOK WY,35.28065,-80.818023,North,2017-07-07 00:00:00+00:00,Argument,2017,6,2017-06-04 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest,,Handgun,100 OREGON ST,35.257539,-80.876836,Metro,2017-06-27 00:00:00+00:00,Other/Unknown,2017,5,2017-05-29 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest,,Handgun,5100 REAGAN DR,35.27568,-80.805432,North Tryon,2017-06-01 00:00:00+00:00,Argument,2017,5,2017-05-29 00:00:00+00:00
+35.0,Male,Black,Cleared by Arrest,,Physical,900 E STONEWALL ST,35.216487,-80.840517,Central,2017-05-27 00:00:00+00:00,Robbery,2017,5,2017-05-26 00:00:00+00:00
+47.0,Female,Black,Cleared by Arrest,,Arson,6400 LEAFCREST LN,35.147361,-80.861468,Westover,2017-05-30 00:00:00+00:00,Domestic,2017,5,2017-05-21 00:00:00+00:00
+44.0,Male,Hispanic,Cleared by Arrest,,Unknown,6900 AYRSHIRE GLEN PL,35.16354,-80.932842,Steele Creek,2017-08-04 00:00:00+00:00,Robbery,2017,5,2017-05-21 00:00:00+00:00
+30.0,Male,Black,Open,,Handgun,2900 BOTANY ST,35.261406,-80.863288,Metro,,Other/Unknown,2017,5,2017-05-16 00:00:00+00:00
+29.0,Female,Black,Exceptionally Cleared,,Handgun,1800 CHARLESTON PLACE LN,35.155414,-80.746114,Independence,2017-10-06 00:00:00+00:00,Domestic,2017,5,2017-05-03 00:00:00+00:00
+29.0,Male,Black,Open,,Handgun,4200 WELLING AV,35.25913,-80.888355,Freedom,,Other/Unknown,2017,4,2017-04-26 00:00:00+00:00
+50.0,Female,Black,Cleared by Arrest,,Knife,5500 HUBBARD POINT DR,35.325344,-80.798775,University City,2017-04-10 00:00:00+00:00,Other/Unknown,2017,4,2017-04-10 00:00:00+00:00
+19.0,Male,Hispanic,Open,,Handgun,3500 SPANISH QUARTER CR,35.208769,-80.758401,Eastway,,Other/Unknown,2017,4,2017-04-05 00:00:00+00:00
+34.0,Female,Black,Cleared by Arrest,,Blunt Trauma,12300 VERDANT CT,35.11476,-80.969025,Steele Creek,2017-04-07 00:00:00+00:00,Domestic,2017,4,2017-04-05 00:00:00+00:00
+62.0,Female,Black,Cleared by Arrest,,Blunt Trauma & Handgun & Knife,7500 GLENCANNON DR,35.21196,-80.719631,Hickory Grove,2017-04-12 00:00:00+00:00,Domestic,2017,4,2017-04-02 00:00:00+00:00
+63.0,Male,Black,Cleared by Arrest,,Blunt Trauma & Handgun & Knife,7500 GLENCANNON DR,35.21196,-80.719631,Hickory Grove,2017-04-12 00:00:00+00:00,Domestic,2017,4,2017-04-02 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Handgun,4100 COLEBROOK RD,35.238058,-80.751785,North Tryon,2017-06-08 00:00:00+00:00,Robbery,2017,4,2017-04-01 00:00:00+00:00
+29.0,Male,Black,Open,,Handgun,1900 CATHERINE SIMMONS AV,35.263506,-80.84932,Metro,,Other/Unknown,2017,3,2017-03-28 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Handgun,1800 PROSPECT DR,35.277965,-80.789604,North Tryon,2017-05-09 00:00:00+00:00,Domestic,2017,3,2017-03-24 00:00:00+00:00
+18.0,Male,Black,Cleared by Arrest,,Firearm,1400 ALLENBROOK DR,35.263236,-80.913878,Freedom,2017-05-08 00:00:00+00:00,Other/Unknown,2017,3,2017-03-22 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest,,Handgun,1000 N WENDOVER RD,35.190665,-80.797104,Providence,2017-04-03 00:00:00+00:00,Other/Unknown,2017,3,2017-03-21 00:00:00+00:00
+27.0,Female,Hispanic,Cleared by Arrest,,Knife,4500 BIESTERFIELD DR,35.293495,-80.852435,North,2017-03-17 00:00:00+00:00,Domestic,2017,3,2017-03-17 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Knife,4500 BIESTERFIELD DR,35.293495,-80.852435,North,2017-03-17 00:00:00+00:00,Domestic,2017,3,2017-03-17 00:00:00+00:00
+25.0,Male,Hispanic,Cleared by Arrest,,Handgun,6600 FISHER'S FARM LN,35.082015,-80.831914,South,2017-03-16 00:00:00+00:00,Robbery,2017,3,2017-03-16 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest,,Handgun,2000 BEATTIES FORD RD,35.260792,-80.855122,Metro,2017-06-07 00:00:00+00:00,Domestic,2017,3,2017-03-14 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Shotgun,2400 YORKDALE DR,35.158023,-80.923642,Steele Creek,2017-03-06 00:00:00+00:00,Robbery,2017,2,2017-02-24 00:00:00+00:00
+46.0,Male,Black,Cleared by Arrest,,Blunt Trauma,5300 EQUIPMENT DR,35.280771,-80.79354,North Tryon,2017-02-23 00:00:00+00:00,Argument,2017,2,2017-02-22 00:00:00+00:00
+18.0,Male,White,Cleared by Arrest,,Handgun,400 KELFORD LN,35.14052,-80.760081,Independence,2017-04-18 00:00:00+00:00,Argument,2017,2,2017-02-19 00:00:00+00:00
+65.0,Male,White,Cleared by Arrest,,Handgun,200 W MARTIN LUTHER KING JR BV,35.225846,-80.847447,Central,2017-02-21 00:00:00+00:00,Robbery,2017,2,2017-02-15 00:00:00+00:00
+58.0,Male,White,Cleared by Arrest,,Firearm,2700 OAKCREST PL,35.200082,-80.86359,Westover,2017-02-27 00:00:00+00:00,Drugs,2017,2,2017-02-14 00:00:00+00:00
+18.0,Female,Black,Open,,Unknown,6500 WILLOW GATE LN,35.23081,-80.724959,Hickory Grove,,Other/Unknown,2017,2,2017-02-09 00:00:00+00:00
+20.0,Male,Black,Cleared by Arrest,,Firearm,8700 MALLARD CREEK RD,35.322118,-80.774736,University City,2017-01-30 00:00:00+00:00,Drugs,2017,1,2017-01-26 00:00:00+00:00
+0.0,Male,Black,Cleared by Arrest,,Physical,300 HARRISON ST,35.253691,-80.876533,Metro,2017-01-19 00:00:00+00:00,Domestic,2017,1,2017-01-17 00:00:00+00:00
+51.0,Male,Black,Open,,Firearm,5400 MORNING BREEZE LN,35.275109,-80.901443,Freedom,,Other/Unknown,2017,1,2017-01-13 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest,,Knife,500 BLENDWOOD DR,35.250737,-80.776738,North Tryon,2017-01-13 00:00:00+00:00,Domestic,2017,1,2017-01-12 00:00:00+00:00
+45.0,Male,Black,Cleared by Arrest,,Handgun,4400 N TRYON ST,35.258453,-80.792626,North Tryon,2017-01-18 00:00:00+00:00,Robbery,2017,1,2017-01-12 00:00:00+00:00
+38.0,Male,Black,Open,,Handgun,6200 STONEFORT CT,35.304297,-80.909949,North,,Other/Unknown,2017,1,2017-01-04 00:00:00+00:00
+37.0,Female,Black,Cleared by Arrest,,Knife,1600 VANCOUVER DR,35.276648,-80.79112,North Tryon,2017-01-03 00:00:00+00:00,Other/Unknown,2017,1,2017-01-03 00:00:00+00:00
+14.0,Male,Black,Cleared by Arrest,,Handgun,2200 FINCHLEY DR,35.24246,-80.775254,North Tryon,2017-04-12 00:00:00+00:00,Other/Unknown,2017,1,2017-01-02 00:00:00+00:00
+22.0,Male,Hispanic,Open,,Handgun,6500 MONROE RD,35.180462,-80.757603,Independence,,Drugs,2017,1,2017-01-02 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest,,Firearm,900 N WENDOVER RD,35.190665,-80.797104,Providence,2016-12-28 00:00:00+00:00,Other/Unknown,2016,12,2016-12-25 00:00:00+00:00
+4.0,Female,Black,Cleared by Arrest,,Blunt Trauma,7800 TIMBER COMMONS LN,35.155756,-80.743545,Independence,2017-01-20 00:00:00+00:00,Domestic,2016,12,2016-12-24 00:00:00+00:00
+27.0,Male,Black,Cleared by Arrest,,Handgun,2700 CARYA POND LN,35.223858,-80.745036,Hickory Grove,2017-01-20 00:00:00+00:00,Argument,2016,12,2016-12-19 00:00:00+00:00
+65.0,Female,White,Cleared by Arrest,,Unknown,7400 QUAIL RIDGE DR,35.093252,-80.840118,South,2016-12-30 00:00:00+00:00,Other/Unknown,2016,12,2016-12-17 00:00:00+00:00
+21.0,Male,Black,Exceptionally Cleared,,Handgun,6500 SPRING GARDEN LN,35.272734,-80.777436,North Tryon,2018-04-16 00:00:00+00:00,Domestic,2016,12,2016-12-15 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Shotgun,4400 EDDLEMAN RD,35.251797,-80.897173,Freedom,2016-12-15 00:00:00+00:00,Argument,2016,12,2016-12-15 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,7100 IDLEWILD RD,35.186123,-80.743328,Independence,2016-12-23 00:00:00+00:00,Robbery,2016,12,2016-12-14 00:00:00+00:00
+22.0,Male,White,Cleared by Arrest,,Firearm,2500 CROSS POINT CR,35.152822,-80.727783,Independence,2017-02-16 00:00:00+00:00,Other/Unknown,2016,12,2016-12-07 00:00:00+00:00
+45.0,Male,Black,Open,,Handgun,3100 THE PLAZA,35.239315,-80.798369,Eastway,,Other/Unknown,2016,11,2016-11-30 00:00:00+00:00
+38.0,Male,Black,Cleared by Arrest,,Knife,1500 N TRYON ST,35.23734,-80.829452,Metro,2016-12-06 00:00:00+00:00,Argument,2016,11,2016-11-29 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest,,Handgun,100 ATANDO AV,35.251883,-80.810268,North Tryon,2016-12-28 00:00:00+00:00,Argument,2016,11,2016-11-27 00:00:00+00:00
+22.0,Male,Hispanic,Cleared by Arrest,,Handgun,6500 THE PLAZA,35.251273,-80.747312,North Tryon,2016-11-23 00:00:00+00:00,Argument,2016,11,2016-11-22 00:00:00+00:00
+36.0,Male,Black,Open,,Firearm,6200 ROCKLAKE DR,35.257875,-80.936817,Freedom,,Robbery,2016,11,2016-11-20 00:00:00+00:00
+32.0,Female,Black,Cleared by Arrest,Intimate Partner,Knife,5900 SOUTH BV,35.156776,-80.876249,Westover,2016-12-15 00:00:00+00:00,Domestic,2016,11,2016-11-15 00:00:00+00:00
+15.0,Male,Black,Cleared by Arrest,,Handgun,8000 SHERINGTON WY,35.204794,-80.707497,Hickory Grove,2016-12-07 00:00:00+00:00,Other/Unknown,2016,11,2016-11-13 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest,,Firearm,2800 WEST BV,35.209896,-80.909722,Westover,2017-07-26 00:00:00+00:00,Argument,2016,11,2016-11-12 00:00:00+00:00
+27.0,Male,Black,Cleared by Arrest,Intimate Partner,Handgun,5900 FAIRMARKET PL,35.251592,-80.751051,North Tryon,2016-11-11 00:00:00+00:00,Domestic,2016,11,2016-11-09 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,2200 WEST BV,35.211538,-80.898831,Westover,2016-12-13 00:00:00+00:00,Argument,2016,11,2016-11-05 00:00:00+00:00
+43.0,Male,Black,Open,,Firearm,2000 E INDEPENDENCE BV,35.217839,-80.814528,Eastway,,Other/Unknown,2016,11,2016-11-05 00:00:00+00:00
+27.0,Female,Black,Cleared by Arrest,,Handgun,900 N TRYON ST,35.233251,-80.834539,Central,2016-10-28 00:00:00+00:00,Argument,2016,10,2016-10-26 00:00:00+00:00
+27.0,Male,Black,Cleared by Arrest,,Handgun,13500 ARMOUR RIDGE DR,35.109279,-80.983046,Steele Creek,2016-10-30 00:00:00+00:00,Argument,2016,10,2016-10-20 00:00:00+00:00
+48.0,Male,Black,Open,,Handgun,5400 DATHA AV,35.292971,-80.83687,North,,Other/Unknown,2016,10,2016-10-19 00:00:00+00:00
+26.0,Female,White,Open,,Handgun,1300 THE PLAZA,35.221518,-80.810564,Eastway,,Other/Unknown,2016,10,2016-10-15 00:00:00+00:00
+29.0,Female,Black,Open,,Handgun,200 E W T HARRIS BV,35.30338,-80.74765,University City,,Domestic,2016,10,2016-10-11 00:00:00+00:00
+64.0,Male,Black,Cleared by Arrest,,Blunt Trauma,900 N TRYON ST,35.233251,-80.834539,Central,2017-01-10 00:00:00+00:00,Drugs,2016,10,2016-10-05 00:00:00+00:00
+45.0,Male,White,Cleared by Arrest,,Blunt Trauma,2500 PINCKNEY AV,35.2406,-80.809521,Eastway,2016-11-04 00:00:00+00:00,Argument,2016,9,2016-09-27 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Handgun,100 E TRADE ST,35.227199,-80.843083,Central,2016-09-23 00:00:00+00:00,Other/Unknown,2016,9,2016-09-21 00:00:00+00:00
+32.0,Male,Black,Open,,Firearm,3700 BROOKSHIRE BV,35.262723,-80.879284,Freedom,,Other/Unknown,2016,9,2016-09-18 00:00:00+00:00
+35.0,Male,Black,Cleared by Arrest,,Rifle,4400 HUBBARD RD,35.325344,-80.798775,University City,2016-09-16 00:00:00+00:00,Argument,2016,9,2016-09-16 00:00:00+00:00
+40.0,Male,White,Cleared by Arrest,,Handgun,500 CLANTON RD,35.195859,-80.877216,Westover,2020-06-17 00:00:00+00:00,Other/Unknown,2016,9,2016-09-12 00:00:00+00:00
+20.0,Female,White,Cleared by Arrest,Intimate Partner,Handgun,6700 PINEVILLE-MATTHEWS RD,35.083319,-80.830934,South,2016-08-29 00:00:00+00:00,Domestic,2016,8,2016-08-22 00:00:00+00:00
+35.0,Male,Black,Cleared by Arrest,,Handgun,8100 S TRYON ST,35.143544,-80.929226,Steele Creek,2016-08-23 00:00:00+00:00,Drugs,2016,8,2016-08-20 00:00:00+00:00
+49.0,Male,Black,Cleared by Arrest,,Knife,300 PLYMOUTH AV,35.240839,-80.829099,Metro,2016-08-23 00:00:00+00:00,Argument,2016,8,2016-08-16 00:00:00+00:00
+31.0,Male,Black,Cleared by Arrest,,Handgun,6900 OLDE SAVANNAH RD,35.209551,-80.699336,Hickory Grove,2016-08-13 00:00:00+00:00,Argument,2016,8,2016-08-13 00:00:00+00:00
+38.0,Male,Black,Cleared by Arrest,,Handgun,8200 CHESTHUNT PLACE DR,35.368542,-80.733239,University City,2016-08-07 00:00:00+00:00,Domestic,2016,8,2016-08-06 00:00:00+00:00
+2.0,Male,Black,Cleared by Arrest,,Blunt Trauma,4900 FARM POND LN,35.215243,-80.734682,Hickory Grove,2016-08-16 00:00:00+00:00,Domestic,2016,7,2016-07-25 00:00:00+00:00
+32.0,Male,Black,Open,,Blunt Trauma,5600 PRESCOTT CT,35.329691,-80.798036,University City,,Other/Unknown,2016,7,2016-07-24 00:00:00+00:00
+53.0,Female,Hispanic,Cleared by Arrest,Intimate Partner,Knife,6400 WOODBEND DR,35.20014,-80.739058,Hickory Grove,2016-08-18 00:00:00+00:00,Domestic,2016,7,2016-07-24 00:00:00+00:00
+46.0,Female,Black,Cleared by Arrest,,Knife,2400 KENDALL DR,35.268662,-80.856628,Metro,2017-04-12 00:00:00+00:00,Other/Unknown,2016,7,2016-07-18 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest,,Knife,4200 STATESVILLE RD,35.277241,-80.834676,North,2016-07-26 00:00:00+00:00,Argument,2016,7,2016-07-15 00:00:00+00:00
+41.0,Male,Black,Open,,Firearm,4400 RIDGEVALLEY DR,35.259788,-80.905082,Freedom,,Robbery,2016,7,2016-07-12 00:00:00+00:00
+31.0,Male,Black,Cleared by Arrest,,Firearm,600 GRANDIN RD,35.233027,-80.862528,Metro,2016-09-09 00:00:00+00:00,Drugs,2016,7,2016-07-06 00:00:00+00:00
+22.0,Male,Black,Open,,Handgun,1900 NEWCASTLE ST,35.2594,-80.843025,Metro,,Other/Unknown,2016,7,2016-07-05 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,3600 WHEATLEY AV,35.194325,-80.804121,Providence,2016-08-09 00:00:00+00:00,Other/Unknown,2016,7,2016-07-04 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest,,Rifle,2800 TUCKASEEGEE RD,35.241315,-80.876767,Metro,2017-04-23 00:00:00+00:00,Argument,2016,6,2016-06-24 00:00:00+00:00
+27.0,Female,White,Cleared by Arrest,,Arson & Strange Lation,12100 TOSCANA WY,35.108638,-80.982586,Steele Creek,2016-06-20 00:00:00+00:00,Other/Unknown,2016,6,2016-06-18 00:00:00+00:00
+20.0,Male,Black,Exceptionally Cleared,,Handgun,4000 COLLEGIATE AV,35.324636,-80.710492,University City,2018-03-26 00:00:00+00:00,Argument,2016,6,2016-06-11 00:00:00+00:00
+79.0,Female,White,Cleared by Arrest,,Handgun,7900 LANGFORD CT,35.204772,-80.708507,Hickory Grove,2016-06-09 00:00:00+00:00,Other/Unknown,2016,6,2016-06-09 00:00:00+00:00
+46.0,Male,Black,Cleared by Arrest,,Handgun,9500 PINNACLE DR,35.326882,-80.738615,University City,2016-06-02 00:00:00+00:00,Drugs,2016,5,2016-05-30 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest,,Handgun,4400 JOHN PENN CR,35.256083,-80.736768,North Tryon,2016-09-06 00:00:00+00:00,Other/Unknown,2016,5,2016-05-27 00:00:00+00:00
+36.0,Male,White,Cleared by Arrest,,Strange Lation,6000 CATTAIL CT,35.253862,-80.684099,Hickory Grove,2016-05-25 00:00:00+00:00,Domestic,2016,5,2016-05-25 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest,,Handgun,4400 JOHN PENN CR,35.256083,-80.736768,North Tryon,2016-08-16 00:00:00+00:00,Other/Unknown,2016,5,2016-05-07 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Handgun,4800 MAGNASCO LN,35.246006,-80.907011,Freedom,2016-05-09 00:00:00+00:00,Argument,2016,5,2016-05-07 00:00:00+00:00
+0.0,Female,Black,Cleared by Arrest,,Blunt Trauma,9300 WINTER ELM LN,35.208278,-80.686616,Hickory Grove,2016-05-17 00:00:00+00:00,Domestic,2016,4,2016-04-24 00:00:00+00:00
+40.0,Male,Black,Cleared by Arrest,,Handgun,1200 HELMS RD,35.286921,-80.950426,Freedom,2016-07-06 00:00:00+00:00,Argument,2016,4,2016-04-07 00:00:00+00:00
+21.0,Male,Black,Open,,Handgun,4100 ATMORE ST,35.248333,-80.787697,North Tryon,,Drugs,2016,3,2016-03-31 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,2500 N GRAHAM ST,35.252178,-80.826335,Metro,2016-04-12 00:00:00+00:00,Other/Unknown,2016,3,2016-03-31 00:00:00+00:00
+46.0,Male,Black,Open,,Handgun,4800 CHASTAIN AV,35.176885,-80.881659,Westover,,Other/Unknown,2016,3,2016-03-27 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Handgun,4500 WESTRIDGE DR,35.261941,-80.906748,Freedom,2017-05-31 00:00:00+00:00,Argument,2016,3,2016-03-22 00:00:00+00:00
+27.0,Male,Black,Cleared by Arrest,,Handgun,1700 DONALD ROSS RD,35.212605,-80.893176,Westover,2016-04-03 00:00:00+00:00,Drugs,2016,3,2016-03-19 00:00:00+00:00
+,,,Open,,,4900 CENTRAL AV,35.212138,-80.762753,Eastway,,,2016,3,2016-03-19 00:00:00+00:00
+24.0,Male,Black,Open,,Handgun,8300 PARKLAND CR,35.207312,-80.72489,Hickory Grove,,Argument,2016,3,2016-03-10 00:00:00+00:00
+35.0,Male,White,Exceptionally Cleared,,Handgun,4800 CARRIAGE DRIVE CR,35.213514,-80.762244,Eastway,2016-12-28 00:00:00+00:00,Other/Unknown,2016,3,2016-03-05 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Handgun,400 E 4TH ST,35.223788,-80.841164,Central,2016-02-15 00:00:00+00:00,Argument,2016,2,2016-02-07 00:00:00+00:00
+67.0,Male,Black,Open,,Unknown,2400 COLUMBUS CR,35.230502,-80.879348,Metro,,Other/Unknown,2016,1,2016-01-14 00:00:00+00:00
+45.0,Male,Black,Cleared by Arrest,,Handgun,2200 BEATTIES FORD RD,35.265332,-80.854224,Metro,2016-01-03 00:00:00+00:00,Argument,2016,1,2016-01-03 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest,,Handgun,6600 WOODLAND CR,35.31128,-80.904246,North,2016-01-03 00:00:00+00:00,Robbery,2015,12,2015-12-30 00:00:00+00:00
+54.0,Male,Black,Cleared by Arrest,,Handgun,3800 BROOKSHIRE BV,35.2631,-80.879755,Freedom,2016-01-07 00:00:00+00:00,Argument,2015,12,2015-12-23 00:00:00+00:00
+16.0,Female,Black,Cleared by Arrest,,Handgun,1600 VANCOUVER DR,35.276648,-80.79112,North Tryon,2018-03-20 00:00:00+00:00,Other/Unknown,2015,12,2015-12-20 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Handgun,9500 CHINA GROVE CHURCH RD,35.109159,-80.886387,Steele Creek,2016-02-17 00:00:00+00:00,Gang,2015,12,2015-12-04 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Handgun,9500 CHINA GROVE CHURCH RD,35.109159,-80.886387,Steele Creek,2016-02-17 00:00:00+00:00,Gang,2015,12,2015-12-04 00:00:00+00:00
+30.0,Male,Black,Cleared by Arrest,,Handgun,9500 CHINA GROVE CHURCH RD,35.109159,-80.886387,Steele Creek,2016-02-17 00:00:00+00:00,Gang,2015,12,2015-12-04 00:00:00+00:00
+35.0,Female,White,Cleared by Arrest,,Handgun,4800 SHAMROCK DR,35.225878,-80.746352,Hickory Grove,2015-12-03 00:00:00+00:00,Robbery,2015,12,2015-12-02 00:00:00+00:00
+31.0,Male,Black,Open,,Handgun,1300 SEIGLE AV,35.230264,-80.82018,Eastway,,Other/Unknown,2015,11,2015-11-12 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Handgun,7300 CREEKWOOD QUORUM DR,35.160286,-80.742189,Independence,2015-10-29 00:00:00+00:00,Drugs,2015,10,2015-10-28 00:00:00+00:00
+53.0,Female,Black,Cleared by Arrest,Intimate Partner,Physical,300 STATE ST,35.24136,-80.861389,Metro,2015-10-28 00:00:00+00:00,Domestic,2015,10,2015-10-28 00:00:00+00:00
+28.0,Male,Black,Cleared by Arrest,,Handgun,6000 THE PLAZA,35.248748,-80.754132,North Tryon,2015-11-25 00:00:00+00:00,Argument,2015,10,2015-10-24 00:00:00+00:00
+29.0,Male,Black,Cleared by Arrest,,Handgun,3800 DAVIS AV,35.226912,-80.904223,Freedom,2015-10-18 00:00:00+00:00,Argument,2015,10,2015-10-17 00:00:00+00:00
+23.0,Male,Black,Exceptionally Cleared,,Handgun & Shotgun,5900 THE PLAZA,35.249635,-80.755488,North Tryon,2015-12-15 00:00:00+00:00,Argument,2015,10,2015-10-15 00:00:00+00:00
+25.0,Male,Black,Cleared by Arrest,,Handgun,1800 GRIERS GROVE RD,35.282932,-80.860061,Metro,2015-10-08 00:00:00+00:00,Domestic,2015,10,2015-10-07 00:00:00+00:00
+23.0,Female,Black,Cleared by Arrest,Intimate Partner,Handgun,3100 NOBLES AV,35.209582,-80.913917,Westover,2015-10-21 00:00:00+00:00,Domestic,2015,10,2015-10-02 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest,,Handgun,6100 COOLBROOK CT,35.167133,-80.899654,Westover,2015-10-01 00:00:00+00:00,Domestic,2015,9,2015-09-30 00:00:00+00:00
+41.0,Male,Black,Cleared by Arrest,,Handgun,2300 VANDERBILT RD,35.252191,-80.832543,Metro,2015-10-25 00:00:00+00:00,Drugs,2015,9,2015-09-27 00:00:00+00:00
+37.0,Female,White,Exceptionally Cleared,Intimate Partner,Handgun,5600 MT HOLLY-HUNTERSVILLE RD,35.335746,-80.923878,North,2015-11-23 00:00:00+00:00,Domestic,2015,9,2015-09-19 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Handgun,5400 LANTANA AV,35.190799,-80.771601,Independence,2015-10-23 00:00:00+00:00,Domestic,2015,9,2015-09-19 00:00:00+00:00
+42.0,Male,Black,Open,,Handgun,300 OREGON ST,35.255941,-80.879218,Metro,,Other/Unknown,2015,9,2015-09-10 00:00:00+00:00
+30.0,Male,Hispanic,Cleared by Arrest,,Handgun,1100 GLENFIDDICH DR,35.251732,-80.769208,North Tryon,2015-11-11 00:00:00+00:00,Robbery,2015,9,2015-09-06 00:00:00+00:00
+30.0,Female,Black,Open,,Handgun & Rifle,500 ECHODALE DR,35.157813,-80.904115,Steele Creek,,Other/Unknown,2015,9,2015-09-06 00:00:00+00:00
+7.0,Male,Hispanic,Open,,Rifle,6800 FIELDVALE PL,35.160883,-80.910357,Steele Creek,,Other/Unknown,2015,9,2015-09-05 00:00:00+00:00
+23.0,Male,Black,Exceptionally Cleared,,Handgun,4100 NORTHPOINTE INDUSTRIAL BV,35.27628,-80.868953,North,2017-03-23 00:00:00+00:00,Argument,2015,9,2015-09-05 00:00:00+00:00
+25.0,Male,Black,Exceptionally Cleared,,Handgun,4100 NORTHPOINTE INDUSTRIAL BV,35.27628,-80.868953,North,2017-03-23 00:00:00+00:00,Argument,2015,9,2015-09-05 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest,,Handgun,1300 LASALLE ST,35.260916,-80.842714,Metro,2015-09-04 00:00:00+00:00,Other/Unknown,2015,8,2015-08-24 00:00:00+00:00
+47.0,Male,White,Cleared by Arrest,,Blunt Trauma,7500 BONDHAVEN DR,35.215818,-80.676576,Hickory Grove,2017-02-08 00:00:00+00:00,Other/Unknown,2015,8,2015-08-20 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest,Intimate Partner,Handgun,400 SKYLAND AV,35.20029,-80.806259,Providence,2015-08-19 00:00:00+00:00,Domestic,2015,8,2015-08-18 00:00:00+00:00
+19.0,Male,Black,Open,,Handgun,1000 MALLARD OAKS DR,35.334264,-80.740852,University City,,Other/Unknown,2015,8,2015-08-09 00:00:00+00:00
+27.0,Male,Black,Cleared by Arrest,,Handgun,500 BLENDWOOD DR,35.250737,-80.776738,North Tryon,2015-09-16 00:00:00+00:00,Drugs,2015,8,2015-08-02 00:00:00+00:00
+23.0,Male,Black,Open,,Handgun,2700 BOTANY ST,35.262516,-80.861561,Metro,,Other/Unknown,2015,7,2015-07-22 00:00:00+00:00
+64.0,Male,White,Cleared by Arrest,,Unknown,16500 PLANTATION WOODS DR,35.096982,-81.032238,Steele Creek,2015-08-25 00:00:00+00:00,Other/Unknown,2015,7,2015-07-19 00:00:00+00:00
+36.0,Male,Black,Cleared by Arrest,,Knife,300 CHERRY ST,35.213072,-80.832872,Providence,2015-07-15 00:00:00+00:00,Domestic,2015,7,2015-07-15 00:00:00+00:00
+34.0,Male,Black,Cleared by Arrest,,Handgun & Rifle,200 SELDON DR,35.247315,-80.861749,Metro,2016-05-18 00:00:00+00:00,Other/Unknown,2015,7,2015-07-15 00:00:00+00:00
+,,,Open,,,1800 FINCHLEY DR,35.243837,-80.780426,North Tryon,,,2015,6,2015-06-17 00:00:00+00:00
+23.0,Female,Black,Cleared by Arrest,,Handgun,4100 ATMORE ST,35.248333,-80.787697,North Tryon,2015-12-15 00:00:00+00:00,Robbery,2015,6,2015-06-09 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Handgun,4100 ATMORE ST,35.248333,-80.787697,North Tryon,2015-12-15 00:00:00+00:00,Robbery,2015,6,2015-06-09 00:00:00+00:00
+40.0,Male,Black,Exceptionally Cleared,,Handgun,2300 ST JOHNS CHURCH RD,35.259663,-80.738697,North Tryon,2016-04-05 00:00:00+00:00,Argument,2015,4,2015-04-29 00:00:00+00:00
+39.0,Female,Black,Exceptionally Cleared,Intimate Partner,Arson & Physical,12100 HARPLEY CT,35.236483,-80.655856,Hickory Grove,2015-05-29 00:00:00+00:00,Domestic,2015,4,2015-04-28 00:00:00+00:00
+37.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,8800 N TRYON ST,35.307868,-80.748159,University City,2017-02-06 00:00:00+00:00,Other/Unknown,2015,4,2015-04-26 00:00:00+00:00
+33.0,Male,Black,Cleared by Arrest,,Rifle,2400 JULIA AV,35.267518,-80.839024,Metro,2015-04-21 00:00:00+00:00,Argument,2015,4,2015-04-20 00:00:00+00:00
+22.0,Male,Black,Cleared by Arrest,,Knife,1200 W SUGAR CREEK RD,35.278927,-80.79353,North Tryon,2015-04-07 00:00:00+00:00,Argument,2015,4,2015-04-07 00:00:00+00:00
+29.0,Female,Black,Exceptionally Cleared,Intimate Partner,Handgun,4600 PERTH CT,35.244452,-80.752281,North Tryon,2015-04-05 00:00:00+00:00,Domestic,2015,4,2015-04-05 00:00:00+00:00
+43.0,Male,White,Cleared by Arrest,,Handgun,4400 RIDGEVALLEY DR,35.259788,-80.905082,Freedom,2015-04-01 00:00:00+00:00,Argument,2015,3,2015-03-31 00:00:00+00:00
+28.0,Male,Black,Open,,Handgun,1500 ELSWICK LN,35.264907,-80.926483,Freedom,,Other/Unknown,2015,3,2015-03-27 00:00:00+00:00
+24.0,Female,White,Cleared by Arrest,Intimate Partner,Strange Lation,8300 CARTER CREEK DR,35.15288,-80.736005,Independence,2015-03-13 00:00:00+00:00,Domestic,2015,3,2015-03-08 00:00:00+00:00
+27.0,Male,Black,Cleared by Arrest by Another Agency,,Handgun,3000 TIMBER HOLLOW DR,35.21443,-80.772902,Eastway,2015-03-05 00:00:00+00:00,Other/Unknown,2015,3,2015-03-01 00:00:00+00:00
+23.0,Male,Black,Cleared by Arrest,,Handgun,1500 NEWCASTLE ST,35.25842,-80.848012,Metro,2015-02-27 00:00:00+00:00,Argument,2015,2,2015-02-27 00:00:00+00:00
+68.0,Female,White,Exceptionally Cleared,,Handgun,8700 FARMWOOD CT,35.278561,-80.952132,Freedom,2015-09-17 00:00:00+00:00,Domestic,2015,2,2015-02-25 00:00:00+00:00
+21.0,Male,Hispanic,Cleared by Arrest,,Handgun,700 NORRIS AV,35.253742,-80.821948,Metro,2015-04-10 00:00:00+00:00,Drugs,2015,2,2015-02-24 00:00:00+00:00
+23.0,Male,Hispanic,Cleared by Arrest,,Handgun,700 NORRIS AV,35.253742,-80.821948,Metro,2015-04-10 00:00:00+00:00,Drugs,2015,2,2015-02-24 00:00:00+00:00
+19.0,Female,White,Cleared by Arrest,,Handgun,700 NORRIS AV,35.253742,-80.821948,Metro,2015-04-10 00:00:00+00:00,Drugs,2015,2,2015-02-24 00:00:00+00:00
+25.0,Male,White,Open,,Blunt Trauma,100 WADSWORTH PL,35.235932,-80.831176,Metro,,Other/Unknown,2015,1,2015-01-29 00:00:00+00:00
+19.0,Male,Black,Cleared by Arrest,,Handgun,7700 S TRYON ST,35.14764,-80.925913,Steele Creek,2015-01-29 00:00:00+00:00,Argument,2015,1,2015-01-28 00:00:00+00:00
+24.0,Male,Black,Cleared by Arrest,,Handgun,7100 WALLACE RD,35.175842,-80.750428,Independence,2015-03-26 00:00:00+00:00,Drugs,2015,1,2015-01-20 00:00:00+00:00
+44.0,Female,White,Cleared by Arrest,,Handgun,200 WEST AV,35.281944,-80.912227,Freedom,2015-01-11 00:00:00+00:00,Drugs,2015,1,2015-01-08 00:00:00+00:00
+52.0,Male,White,Cleared by Arrest,,Handgun,200 WEST AV,35.281944,-80.912227,Freedom,2015-01-11 00:00:00+00:00,Drugs,2015,1,2015-01-08 00:00:00+00:00
+0.0,Male,Hispanic,Cleared by Arrest,,Physical,2200 CANTERWOOD DR,35.275353,-80.772882,North Tryon,2015-01-07 00:00:00+00:00,Domestic,2015,1,2015-01-06 00:00:00+00:00
+26.0,Male,Black,Cleared by Arrest,,Handgun,3100 TIMBERBROOK DR,35.246986,-80.910022,Freedom,2015-01-06 00:00:00+00:00,Argument,2015,1,2015-01-05 00:00:00+00:00
+37.0,Male,Black,Open,,Handgun,200 FAIRWOOD AV,35.202122,-80.870631,Westover,,Other/Unknown,2015,1,2015-01-01 00:00:00+00:00
