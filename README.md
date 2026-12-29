@@ -45,4 +45,6 @@ pip install pandas numpy matplotlib folium jupyter
 
 ## Author
 
-Computer Engineering Student
+Parnia Alipour Haghighi
+B.Sc. Computer Engineering Student
+Islamic Azad University, Tehran West Branch
