@@ -1,1 +1,48 @@
-# Charlotte-Homicide-Data-Analysis
+# Charlotte Homicide Data Analysis
+
+An exploratory data analysis project examining homicide records from Charlotte, North Carolina, using Python.
+
+## Project Overview
+
+This project explores homicide records to identify statistical and geographical patterns. It includes data cleaning, exploratory data analysis, and visualization of different aspects of the dataset.
+
+## Analysis Areas
+
+- Data cleaning and preprocessing
+- Homicide trends over time
+- Demographic analysis
+- Weapon usage analysis
+- Analysis of homicide circumstances
+- Case clearance status
+- Geographical visualization of homicide locations
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Folium
+- Jupyter Notebook
+
+## Project Structure
+
+- `CMPD_Homicide.csv` – Original dataset
+- `CMPD_Homicide_Cleaned.csv` – Cleaned dataset
+- `Charlotte_Homicide_Analysis.ipynb` – Jupyter Notebook containing the analysis and visualizations
+
+## How to Run
+
+1. Install Python.
+2. Install the required libraries:
+
+```bash
+pip install pandas numpy matplotlib folium jupyter
+```
+
+3. Open the notebook using Jupyter Notebook.
+4. Run the cells to reproduce the analysis.
+
+## Author
+
+Computer Engineering Student
