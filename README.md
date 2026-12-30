@@ -25,6 +25,17 @@ This project explores homicide records to identify statistical and geographical 
 - Folium
 - Jupyter Notebook
 
+## Visualizations
+
+### Geographical Heatmap
+![Geographical Heatmap](Geographical_Heatmap.png)
+
+### Homicide Trends
+![Homicide Trends](Homicide_Trends.png)
+
+### Demographic Analysis
+![Demographic Analysis](Demographic_Analysis.png)
+
 ## Project Structure
 
 - `CMPD_Homicide.csv` – Original dataset
