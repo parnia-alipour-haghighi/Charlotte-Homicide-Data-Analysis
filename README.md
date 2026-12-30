@@ -30,6 +30,7 @@ This project explores homicide records to identify statistical and geographical 
 - `CMPD_Homicide.csv` – Original dataset
 - `CMPD_Homicide_Cleaned.csv` – Cleaned dataset
 - `Charlotte_Homicide_Analysis.ipynb` – Jupyter Notebook containing the analysis and visualizations
+- `requirements.txt` – Required Python libraries.
 
 ## How to Run
 
@@ -37,7 +38,7 @@ This project explores homicide records to identify statistical and geographical 
 2. Install the required libraries:
 
 ```bash
-pip install pandas numpy matplotlib folium jupyter
+pip install -r requirements.txt
 ```
 
 3. Open the notebook using Jupyter Notebook.
