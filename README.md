@@ -46,6 +46,10 @@ pip install -r requirements.txt
 
 ## Author
 
-Parnia Alipour Haghighi
+## Author
+
+**Parnia Alipour Haghighi**
+
 B.Sc. Computer Engineering Student
+
 Islamic Azad University, Tehran West Branch
