@@ -46,8 +46,6 @@ pip install -r requirements.txt
 
 ## Author
 
-## Author
-
 **Parnia Alipour Haghighi**
 
 B.Sc. Computer Engineering Student
